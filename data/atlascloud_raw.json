@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T09:39:28",
+  "fetched_at": "2026-11-30T10:48:38",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -612,13 +612,13 @@
         "avgLatency": "0.36",
         "display_console": false,
         "price": {
-          "discount": "40",
+          "discount": "100",
           "actual": {
             "type": "flat",
-            "input_price": "1.6",
-            "output_price": "8",
-            "cache_creation_price": "0.15",
-            "cache_price": "0.08"
+            "input_price": "4",
+            "output_price": "20",
+            "cache_creation_price": "0.375",
+            "cache_price": "0.2"
           },
           "origin": {
             "type": "flat",
@@ -725,6 +725,85 @@
           "Capability exploration tasks",
           "Release preparation activities"
         ]
+      },
+      {
+        "uuid": "ms-igllifk8rxj8",
+        "model": "zai-org/glm-5.4",
+        "type": "Text",
+        "displayName": "GLM 5.4",
+        "profile": "Next-generation agentic model built for autonomous coding, complex tool orchestration, and end-to-end task execution.",
+        "logo": "https://static.atlascloud.ai/model/logo/zai-org-glm-4.6.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/ZHIPUAI.png",
+        "background": "https://static.atlascloud.ai/model/background/zai-org-glm-5.4.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/d1838851-b8af-480f-bc9b-1ee715ab5e5b.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/zai-org-glm-5.4.json",
+        "readme": "https://static.atlascloud.ai/model/readme/zai-org-glm-5.2.md",
+        "organization": "ZHIPUAI",
+        "example": "https://static.atlascloud.ai/model/example/zai-org-glm-4.6.json",
+        "priority": 190025,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM",
+          "NEW",
+          "HOT"
+        ],
+        "contextLength": 1048576,
+        "maxCompletionTokens": 131072,
+        "avgTotalTPS": "34.49",
+        "avgLatency": "0.70",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "type": "flat",
+            "input_price": "1.4",
+            "output_price": "4.4",
+            "cache_price": "0.26"
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "1.4",
+            "output_price": "4.4",
+            "cache_price": "0.26"
+          }
+        },
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_sampling_parameters": [
+          "temperature",
+          "top_p",
+          "top_k",
+          "min_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "stop",
+          "seed",
+          "max_tokens",
+          "logit_bias"
+        ],
+        "supported_features": [
+          "json_mode",
+          "tools",
+          "reasoning",
+          "structured_outputs"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ],
+        "totalParameters": "744B",
+        "activeParameters": "40B",
+        "architectureType": "Hybrid Transformer with high-sparsity MoE",
+        "knowledgeCutoff": "June 2025"
       },
       {
         "uuid": "ms-d58a83a791ep",
@@ -15949,6 +16028,159 @@
         "architectureType": "Mixture-of-Experts (MoE)"
       },
       {
+        "uuid": "ms-ca1a32d65f92",
+        "model": "mureka/mureka-v9.5/text-to-song",
+        "type": "Audio",
+        "displayName": "Mureka V9.5 Text-to-Song",
+        "profile": "Generate a complete song with vocals from your own lyrics or a short description, with optional genre, vocal gender, length and reference music.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-mureka-v9.5-text-to-song.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-mureka-v9.5-text-to-song.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-mureka-v9.5-text-to-song.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-mureka-v9.5-text-to-song.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-mureka-v9.5-text-to-song.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-mureka-v9.5-text-to-song.json",
+        "priority": 2500,
+        "categories": [
+          "TEXT-TO-AUDIO"
+        ],
+        "tags": [
+          "TEXT-TO-AUDIO",
+          "MUSIC",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4gj6rsfehk",
+        "familyName": "mureka-v9.5",
+        "familyDisplayName": "Mureka 9.5",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.15"
+          },
+          "origin": {
+            "base_price": "0.15"
+          }
+        }
+      },
+      {
+        "uuid": "ms-2b8e5327d2c6",
+        "model": "mureka/mureka-v9.5/text-to-instrumental",
+        "type": "Audio",
+        "displayName": "Mureka V9.5 Text-to-Instrumental",
+        "profile": "Generate instrumental music with no vocals from a short description, or a new track in the style of a reference piece.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-mureka-v9.5-text-to-instrumental.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-mureka-v9.5-text-to-instrumental.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-mureka-v9.5-text-to-instrumental.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-mureka-v9.5-text-to-instrumental.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-mureka-v9.5-text-to-instrumental.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-mureka-v9.5-text-to-instrumental.json",
+        "priority": 2500,
+        "categories": [
+          "TEXT-TO-AUDIO"
+        ],
+        "tags": [
+          "TEXT-TO-AUDIO",
+          "MUSIC",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4gj6rsfehk",
+        "familyName": "mureka-v9.5",
+        "familyDisplayName": "Mureka 9.5",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.15"
+          },
+          "origin": {
+            "base_price": "0.15"
+          }
+        }
+      },
+      {
+        "uuid": "ms-f61899237316",
+        "model": "mureka/mureka-v9.5/soundtrack",
+        "type": "Audio",
+        "displayName": "Mureka V9.5 Soundtrack",
+        "profile": "Score an image or a video: get background music that matches its mood and, for a video, its length.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-mureka-v9.5-soundtrack.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-mureka-v9.5-soundtrack.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-mureka-v9.5-soundtrack.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-mureka-v9.5-soundtrack.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-mureka-v9.5-soundtrack.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-mureka-v9.5-soundtrack.json",
+        "priority": 2500,
+        "categories": null,
+        "tags": [
+          "IMAGE-TO-AUDIO",
+          "VIDEO-TO-AUDIO",
+          "MUSIC",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4gj6rsfehk",
+        "familyName": "mureka-v9.5",
+        "familyDisplayName": "Mureka 9.5",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.1"
+          },
+          "origin": {
+            "base_price": "0.1"
+          }
+        }
+      },
+      {
+        "uuid": "ms-94842c55c59a",
+        "model": "mureka/mureka-v9.5/song-remix",
+        "type": "Audio",
+        "displayName": "Mureka V9.5 Song Remix",
+        "profile": "Remake an existing song with new lyrics and a new genre, mood, arrangement or vocal style.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-mureka-v9.5-song-remix.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-mureka-v9.5-song-remix.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-mureka-v9.5-song-remix.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-mureka-v9.5-song-remix.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-mureka-v9.5-song-remix.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-mureka-v9.5-song-remix.json",
+        "priority": 2500,
+        "categories": null,
+        "tags": [
+          "AUDIO-TO-AUDIO",
+          "MUSIC",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4gj6rsfehk",
+        "familyName": "mureka-v9.5",
+        "familyDisplayName": "Mureka 9.5",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.5"
+          },
+          "origin": {
+            "base_price": "0.5"
+          }
+        }
+      },
+      {
         "uuid": "ms-97726826cf9b",
         "model": "elevenlabs/sfx-v3/text-to-sound-effects",
         "type": "Audio",
@@ -25095,6 +25327,257 @@
           },
           "origin": {
             "base_price": "0.4"
+          }
+        }
+      },
+      {
+        "uuid": "ms-njo4pd1zhzt8",
+        "model": "bytedance/seed-audio-1.5/image-to-audio",
+        "type": "Audio",
+        "displayName": "Seed Audio 1.5 Image-to-Audio",
+        "profile": "ByteDance Seed Audio 1.5 generates speech, sound effects, and music that fit the characters and scene in one reference image, up to about 6 minutes.",
+        "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-image-to-audio.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
+        "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-image-to-audio.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/bytedance-seed-audio-1.5-image-to-audio.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/bytedance-seed-audio-1.5-image-to-audio.json",
+        "readme": "https://static.atlascloud.ai/model/readme/bytedance-seed-audio-1.5-image-to-audio.md",
+        "organization": "BYTEDANCE",
+        "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-image-to-audio.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-AUDIO"
+        ],
+        "tags": [
+          "TEXT-TO-AUDIO",
+          "IMAGE-TO-AUDIO",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4caoxq4rle",
+        "familyName": "seed-audio-1.5",
+        "familyDisplayName": "Seed Audio 1.5 Multimodal Audio Creation",
+        "parentFamilyUUID": "mf-2brf8kb6xlq0",
+        "parentFamilyName": "bytedance",
+        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.072"
+          },
+          "origin": {
+            "base_price": "0.24"
+          }
+        }
+      },
+      {
+        "uuid": "ms-a6oe2izkdrrg",
+        "model": "bytedance/seed-audio-1.5/audio-separate",
+        "type": "Audio",
+        "displayName": "Seed Audio 1.5 Audio Separate",
+        "profile": "ByteDance Seed Audio 1.5 splits one existing audio into separate tracks such as voice, sound effects, and music.",
+        "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-audio-separate.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
+        "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-audio-separate.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/bytedance-seed-audio-1.5-audio-separate.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/bytedance-seed-audio-1.5-audio-separate.json",
+        "readme": "https://static.atlascloud.ai/model/readme/bytedance-seed-audio-1.5-audio-separate.md",
+        "organization": "BYTEDANCE",
+        "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-audio-separate.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-AUDIO"
+        ],
+        "tags": [
+          "TEXT-TO-AUDIO",
+          "AUDIO-SEPARATE",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4caoxq4rle",
+        "familyName": "seed-audio-1.5",
+        "familyDisplayName": "Seed Audio 1.5 Multimodal Audio Creation",
+        "parentFamilyUUID": "mf-2brf8kb6xlq0",
+        "parentFamilyName": "bytedance",
+        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.024"
+          },
+          "origin": {
+            "base_price": "0.08"
+          }
+        }
+      },
+      {
+        "uuid": "ms-y0tn7z1usevx",
+        "model": "bytedance/seed-audio-1.5/video-dubbing",
+        "type": "Audio",
+        "displayName": "Seed Audio 1.5 Video Dubbing",
+        "profile": "ByteDance Seed Audio 1.5 replaces the voice of one source video in the target language and returns the dubbed video plus subtitles. One charge covers the whole call.",
+        "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-video-dubbing.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
+        "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-video-dubbing.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/bytedance-seed-audio-1.5-video-dubbing.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/bytedance-seed-audio-1.5-video-dubbing.json",
+        "readme": "https://static.atlascloud.ai/model/readme/bytedance-seed-audio-1.5-video-dubbing.md",
+        "organization": "BYTEDANCE",
+        "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-video-dubbing.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-AUDIO"
+        ],
+        "tags": [
+          "TEXT-TO-AUDIO",
+          "VIDEO-DUBBING",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4caoxq4rle",
+        "familyName": "seed-audio-1.5",
+        "familyDisplayName": "Seed Audio 1.5 Multimodal Audio Creation",
+        "parentFamilyUUID": "mf-2brf8kb6xlq0",
+        "parentFamilyName": "bytedance",
+        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.288"
+          },
+          "origin": {
+            "base_price": "0.96"
+          }
+        }
+      },
+      {
+        "uuid": "ms-j1ut4x3vmdj9",
+        "model": "bytedance/seed-audio-1.5/voice-clone",
+        "type": "Audio",
+        "displayName": "Seed Audio 1.5 Voice Clone",
+        "profile": "ByteDance Seed Audio 1.5 speaks a prompt in the voices of one to six reference audios, up to about 6 minutes.",
+        "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-voice-clone.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
+        "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-voice-clone.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/bytedance-seed-audio-1.5-voice-clone.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/bytedance-seed-audio-1.5-voice-clone.json",
+        "readme": "https://static.atlascloud.ai/model/readme/bytedance-seed-audio-1.5-voice-clone.md",
+        "organization": "BYTEDANCE",
+        "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-voice-clone.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-SPEECH"
+        ],
+        "tags": [
+          "TEXT-TO-SPEECH",
+          "VOICE-CLONE",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4caoxq4rle",
+        "familyName": "seed-audio-1.5",
+        "familyDisplayName": "Seed Audio 1.5 Multimodal Audio Creation",
+        "parentFamilyUUID": "mf-2brf8kb6xlq0",
+        "parentFamilyName": "bytedance",
+        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.072"
+          },
+          "origin": {
+            "base_price": "0.24"
+          }
+        }
+      },
+      {
+        "uuid": "ms-hoi5z8fazwvv",
+        "model": "bytedance/seed-audio-1.5/text-to-audio",
+        "type": "Audio",
+        "displayName": "Seed Audio 1.5 Text-to-Audio",
+        "profile": "ByteDance Seed Audio 1.5 turns a text prompt into one audio clip, up to about 6 minutes. Timestamps and stem instructions stay inside the prompt.",
+        "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-text-to-audio.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
+        "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-text-to-audio.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/bytedance-seed-audio-1.5-text-to-audio.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/bytedance-seed-audio-1.5-text-to-audio.json",
+        "readme": "https://static.atlascloud.ai/model/readme/bytedance-seed-audio-1.5-text-to-audio.md",
+        "organization": "BYTEDANCE",
+        "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-text-to-audio.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-AUDIO"
+        ],
+        "tags": [
+          "TEXT-TO-AUDIO",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4caoxq4rle",
+        "familyName": "seed-audio-1.5",
+        "familyDisplayName": "Seed Audio 1.5 Multimodal Audio Creation",
+        "parentFamilyUUID": "mf-2brf8kb6xlq0",
+        "parentFamilyName": "bytedance",
+        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.072"
+          },
+          "origin": {
+            "base_price": "0.24"
+          }
+        }
+      },
+      {
+        "uuid": "ms-mr5vxdnx5n5i",
+        "model": "bytedance/seed-audio-1.5/video-to-audio",
+        "type": "Audio",
+        "displayName": "Seed Audio 1.5 Video-to-Audio",
+        "profile": "ByteDance Seed Audio 1.5 scores one reference video, with up to six optional reference audios. TV2A and TVA2A share this model.",
+        "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-video-to-audio.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
+        "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-video-to-audio.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/bytedance-seed-audio-1.5-video-to-audio.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/bytedance-seed-audio-1.5-video-to-audio.json",
+        "readme": "https://static.atlascloud.ai/model/readme/bytedance-seed-audio-1.5-video-to-audio.md",
+        "organization": "BYTEDANCE",
+        "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-video-to-audio.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-AUDIO"
+        ],
+        "tags": [
+          "TEXT-TO-AUDIO",
+          "VIDEO-TO-AUDIO",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4caoxq4rle",
+        "familyName": "seed-audio-1.5",
+        "familyDisplayName": "Seed Audio 1.5 Multimodal Audio Creation",
+        "parentFamilyUUID": "mf-2brf8kb6xlq0",
+        "parentFamilyName": "bytedance",
+        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.432"
+          },
+          "origin": {
+            "base_price": "1.44"
           }
         }
       },

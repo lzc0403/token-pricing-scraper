@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29 09:44:17",
+  "generated_at": "2026-11-30 10:53:27",
   "stats": {
     "total": 73,
-    "suspects": 24,
+    "suspects": 26,
     "high": 4,
-    "med": 18,
+    "med": 20,
     "low": 2,
-    "tier1": 20,
+    "tier1": 22,
     "tier2": 4,
     "tier1_high": 0,
     "gate": "pass"
@@ -63,6 +63,33 @@
         "input_rmb": 0.4893,
         "output_rmb": 9.8,
         "canonical": "GLM-5.3",
+        "is_lowest_input": "yes"
+      }
+    },
+    {
+      "tier": 1,
+      "code": "CACHE_SUSPECT",
+      "severity": "med",
+      "source": "openrouter",
+      "canonical": "GLM-5.3-Flash",
+      "msg": "缓存命中价(0.03) 接近输入价(0.0356)，异常偏高",
+      "record": {
+        "source": "openrouter",
+        "model_raw": "GLM-5.3-Flash",
+        "input": 0.0356,
+        "output": 0.0815,
+        "cache_hit": 0.03,
+        "cache_write": null,
+        "context": "1.04858M",
+        "condition": null,
+        "unit": "1M tokens",
+        "currency": "USD",
+        "openrouter_id": "z-ai/glm-5.3-flash",
+        "openrouter_prompt_per_token": "0.0000000356",
+        "openrouter_completion_per_token": "0.0000000815",
+        "input_rmb": 0.2492,
+        "output_rmb": 0.5705,
+        "canonical": "GLM-5.3-Flash",
         "is_lowest_input": "yes"
       }
     },
@@ -219,11 +246,11 @@
       "severity": "med",
       "source": "openrouter",
       "canonical": "DeepSeek V4 Pro",
-      "msg": "缓存/输入比率(22%) 偏离同模型基准(8%) 超 15%，疑似缓存价缺失/估算口径不一致",
+      "msg": "缓存/输入比率(23%) 偏离同模型基准(8%) 超 15%，疑似缓存价缺失/估算口径不一致",
       "record": {
         "source": "openrouter",
         "model_raw": "DeepSeek V4 Pro",
-        "input": 0.89,
+        "input": 0.888188,
         "output": 1.5069,
         "cache_hit": 0.2,
         "cache_write": null,
@@ -232,9 +259,9 @@
         "unit": "1M tokens",
         "currency": "USD",
         "openrouter_id": "deepseek/deepseek-v4-pro",
-        "openrouter_prompt_per_token": "0.00000089",
+        "openrouter_prompt_per_token": "0.000000888188",
         "openrouter_completion_per_token": "0.0000015069",
-        "input_rmb": 6.23,
+        "input_rmb": 6.217316,
         "output_rmb": 10.5483,
         "canonical": "DeepSeek V4 Pro",
         "is_lowest_input": "yes"
@@ -387,6 +414,33 @@
         "input_rmb": 0.4893,
         "output_rmb": 9.8,
         "canonical": "GLM-5.3",
+        "is_lowest_input": "yes"
+      }
+    },
+    {
+      "tier": 1,
+      "code": "CACHE_RATIO_ANOMALY",
+      "severity": "med",
+      "source": "openrouter",
+      "canonical": "GLM-5.3-Flash",
+      "msg": "缓存/输入比率(84%) 偏离同模型基准(20%) 超 15%，疑似缓存价缺失/估算口径不一致",
+      "record": {
+        "source": "openrouter",
+        "model_raw": "GLM-5.3-Flash",
+        "input": 0.0356,
+        "output": 0.0815,
+        "cache_hit": 0.03,
+        "cache_write": null,
+        "context": "1.04858M",
+        "condition": null,
+        "unit": "1M tokens",
+        "currency": "USD",
+        "openrouter_id": "z-ai/glm-5.3-flash",
+        "openrouter_prompt_per_token": "0.0000000356",
+        "openrouter_completion_per_token": "0.0000000815",
+        "input_rmb": 0.2492,
+        "output_rmb": 0.5705,
+        "canonical": "GLM-5.3-Flash",
         "is_lowest_input": "yes"
       }
     },
