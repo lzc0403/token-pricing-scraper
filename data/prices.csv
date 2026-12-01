@@ -14,12 +14,10 @@ zai,GLM-4.5-X,2.2,8.9,0.45,,,,,1M tokens,USD,15.4,62.3,
 zai,GLM-4.5-Air,0.2,1.1,0.03,,,,,1M tokens,USD,1.4,7.7,
 zai,GLM-4.5-AirX,1.1,4.5,0.22,,,,,1M tokens,USD,7.7,31.5,
 zai,GLM-4-32B-0414-128K,0.1,0.1,,,,,,1M tokens,USD,0.7,0.7,
-deepseek,deepseek-flash,2.0,8.0,0.04,,,1M,峰谷计费,1M tokens,CNY,2.0,8.0,DeepSeek V4.1 Flash
-deepseek,deepseek-v4-pro,9.0,27.0,0.3,,,1M,峰谷计费,1M tokens,CNY,9.0,27.0,DeepSeek V4 Pro
 deepseek_us,deepseek-flash,0.3,1.2,0.006,,,1M,峰谷计费,1M tokens,USD,2.1,8.4,DeepSeek V4.1 Flash
 deepseek_us,deepseek-v4-pro,1.32,3.96,0.044,,,1M,峰谷计费,1M tokens,USD,9.24,27.72,DeepSeek V4 Pro
-grok,grok-4.6,2.0,6.0,0.5,,,500K,default,1M tokens,USD,14.0,42.0,Grok 4.6
-grok,grok-4.6,4.0,12.0,1.0,,,500K,长上下文 · ≥200K,1M tokens,USD,28.0,84.0,Grok 4.6
+deepseek,deepseek-flash,2.0,8.0,0.04,,,1M,峰谷计费,1M tokens,CNY,2.0,8.0,DeepSeek V4.1 Flash
+deepseek,deepseek-v4-pro,9.0,27.0,0.3,,,1M,峰谷计费,1M tokens,CNY,9.0,27.0,DeepSeek V4 Pro
 openrouter,GPT-6 Astra,10.0,50.0,1.0,12.5,,1.05M,,1M tokens,USD,70.0,350.0,GPT-6 Astra
 openrouter,GPT-6 Astra Pro,10.0,50.0,1.0,12.5,,1.05M,,1M tokens,USD,70.0,350.0,GPT-6 Astra Pro
 openrouter,GPT-5,1.25,10.0,0.125,,,400K,,1M tokens,USD,8.75,70.0,GPT-5
@@ -41,35 +39,37 @@ openrouter,Gemini 3.8 Flash,0.825,4.125,0.0825,0.041667,,1.04858M,,1M tokens,USD
 openrouter,Gemini 3.6 Flash,0.75,3.75,0.075,0.041667,,1.04858M,,1M tokens,USD,5.25,26.25,Gemini 3.6 Flash
 openrouter,Gemini 3.7 Flash,0.75,3.75,0.075,0.041667,,1.04858M,,1M tokens,USD,5.25,26.25,Gemini 3.7 Flash
 openrouter,Grok 4.6,2.0,6.0,0.5,,,500K,,1M tokens,USD,14.0,42.0,Grok 4.6
-openrouter,DeepSeek V4 Pro,0.888188,1.5069,0.2,,,1.04858M,,1M tokens,USD,6.217316,10.5483,DeepSeek V4 Pro
-openrouter,DeepSeek V4 Pro 0813,0.0999,5.0,0.0999,,,1.04858M,,1M tokens,USD,0.6993,35.0,DeepSeek V4 Pro 0813
+openrouter,DeepSeek V4 Pro,0.84683,1.5228,0.2,,,1.04858M,,1M tokens,USD,5.92781,10.6596,DeepSeek V4 Pro
+openrouter,DeepSeek V4 Pro 0813,0.111,4.3,0.097,,,1.04858M,,1M tokens,USD,0.777,30.1,DeepSeek V4 Pro 0813
 openrouter,DeepSeek V4 Flash,0.09,0.18,0.018,,,1.04858M,,1M tokens,USD,0.63,1.26,DeepSeek V4 Flash
 openrouter,MiniMax M3,0.3,1.2,0.06,,,1.04858M,,1M tokens,USD,2.1,8.4,MiniMax M3
 openrouter,Kimi K2.6,0.65,3.41,0.15,,,262K,,1M tokens,USD,4.55,23.87,Kimi K2.6
 openrouter,Kimi K3,0.192,16.0,0.182,,,1.04858M,,1M tokens,USD,1.344,112.0,Kimi K3
 openrouter,GLM-5.3,0.0699,1.4,0.0689,,,1.04858M,,1M tokens,USD,0.4893,9.8,GLM-5.3
 openrouter,GLM-5.3-Flash,0.0356,0.0815,0.03,,,1.04858M,,1M tokens,USD,0.2492,0.5705,GLM-5.3-Flash
-openrouter,DeepSeek V4.1 Flash 1017,0.15,0.6,0.003,,,1.04858M,OpenRouter 峰谷计费,1M tokens,USD,1.05,4.2,
-openrouter,Hy4 flash,0.035,0.1405,0.0015,,,1.04858M,,1M tokens,USD,0.245,0.9835,
+openrouter,DeepSeek V4.1 Flash 1017,0.02,0.2,0.001,,,1.04858M,,1M tokens,USD,0.14,1.4,
+openrouter,Hy4 flash,0.07,0.281,0.003,,,1.04858M,,1M tokens,USD,0.49,1.967,
 openrouter,DeepSeek V4.1 Flash,0.051,0.567,0.018,,,1.04858M,,1M tokens,USD,0.357,3.969,DeepSeek V4.1 Flash
 openrouter,GPT-6 Luna,0.1,0.5,0.01,0.125,,1.05M,,1M tokens,USD,0.7,3.5,
 openrouter,Claude Opus 5.5,4.0,20.0,0.2,5.0,,1M,,1M tokens,USD,28.0,140.0,
-openrouter,MiniMax M3.1 Flash,0.15,0.6,0.015,,,1.04858M,OpenRouter 峰谷计费,1M tokens,USD,1.05,4.2,
+openrouter,MiniMax M3.1 Flash,0.075,0.3,0.0075,,,1.04858M,OpenRouter 峰谷计费,1M tokens,USD,0.525,2.1,
 openrouter,Kimi K3.1 Pro,0.253,8.8,0.18,,,1.04858M,,1M tokens,USD,1.771,61.6,
 openrouter,Muse Spark 1.3 Contributor,0.1,0.2,0.002,,,1.04858M,,1M tokens,USD,0.7,1.4,
 openrouter,Gemini 4 Neon,3.0,15.0,0.15,0.083333,,1.04858M,,1M tokens,USD,21.0,105.0,
 openrouter,Claude Haiku 5.5,0.1,0.5,0.01,0.125,,1M,,1M tokens,USD,0.7,3.5,
 openrouter,DeepSeek V4 Flash 0731,0.0456,0.27,0.035,,,1.04858M,,1M tokens,USD,0.3192,1.89,
 openrouter,MiMo-V2.6-Flash,0.14,0.28,0.0028,,,1.04858M,,1M tokens,USD,0.98,1.96,
+grok,grok-4.6,2.0,6.0,0.5,,,500K,default,1M tokens,USD,14.0,42.0,Grok 4.6
+grok,grok-4.6,4.0,12.0,1.0,,,500K,长上下文 · ≥200K,1M tokens,USD,28.0,84.0,Grok 4.6
 atlascloud,Hy4,0.417,1.25,0.021,,,1.04858M,,1M tokens,USD,2.919,8.75,
 atlascloud,Gemini 4 Neon Developer,3.0,15.0,0.15,,,1.04858M,,1M tokens,USD,21.0,105.0,
 atlascloud,Gemini 4 Hydrogen,1.5,7.5,0.075,,,1.04858M,,1M tokens,USD,10.5,52.5,
-atlascloud,Gemini 4 Carbon Developer,1.2,6.0,0.06,,,1.04858M,,1M tokens,USD,8.4,42.0,
+atlascloud,Gemini 4 Carbon Developer,2.4,12.0,0.12,,,1.04858M,,1M tokens,USD,16.8,84.0,
 atlascloud,DeepSeek V4.1 Flash 1017,0.3,1.2,0.006,,,1.04858M,,1M tokens,USD,2.1,8.4,
 atlascloud,Kimi K3.1 Pro HighSpeed,4.0,20.0,0.2,,,1.04858M,,1M tokens,USD,28.0,140.0,
 atlascloud,Kimi K3.1 Pro,2.0,10.0,0.2,,,1.04858M,,1M tokens,USD,14.0,70.0,
-atlascloud,Gemini 4 Argon,4.0,20.0,0.2,,,1.04858M,,1M tokens,USD,28.0,140.0,
-atlascloud,Gemini 4 Argon Developer,1.2,6.0,0.06,,,1.04858M,,1M tokens,USD,8.4,42.0,
+atlascloud,Gemini 4 Argon,3.2,16.0,0.16,,,1.04858M,,1M tokens,USD,22.4,112.0,
+atlascloud,Gemini 4 Argon Developer,2.4,12.0,0.12,,,1.04858M,,1M tokens,USD,16.8,84.0,
 atlascloud,GLM 5.4,1.4,4.4,0.26,,,1.04858M,,1M tokens,USD,9.8,30.8,
 atlascloud,Hunyuan 4 Preview,0.834,2.501,0.042,,,1.04858M,,1M tokens,USD,5.838,17.507,
 atlascloud,DeepSeek V4.1 Flash,0.3,1.2,0.03,,,1.04858M,,1M tokens,USD,2.1,8.4,DeepSeek V4.1 Flash

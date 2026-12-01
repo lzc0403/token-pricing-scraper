@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T10:48:38",
+  "fetched_at": "2026-12-01T18:20:11",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -269,13 +269,13 @@
         "avgLatency": "0.36",
         "display_console": true,
         "price": {
-          "discount": "30",
+          "discount": "60",
           "actual": {
             "type": "flat",
-            "input_price": "1.2",
-            "output_price": "6",
-            "cache_creation_price": "0.112",
-            "cache_price": "0.06"
+            "input_price": "2.4",
+            "output_price": "12",
+            "cache_creation_price": "0.225",
+            "cache_price": "0.12"
           },
           "origin": {
             "type": "flat",
@@ -612,13 +612,13 @@
         "avgLatency": "0.36",
         "display_console": false,
         "price": {
-          "discount": "100",
+          "discount": "80",
           "actual": {
             "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "0.375",
-            "cache_price": "0.2"
+            "input_price": "3.2",
+            "output_price": "16",
+            "cache_creation_price": "0.3",
+            "cache_price": "0.16"
           },
           "origin": {
             "type": "flat",
@@ -684,13 +684,13 @@
         "avgLatency": "0.36",
         "display_console": true,
         "price": {
-          "discount": "30",
+          "discount": "60",
           "actual": {
             "type": "flat",
-            "input_price": "1.2",
-            "output_price": "6",
-            "cache_creation_price": "0.112",
-            "cache_price": "0.06"
+            "input_price": "2.4",
+            "output_price": "12",
+            "cache_creation_price": "0.225",
+            "cache_price": "0.12"
           },
           "origin": {
             "type": "flat",
@@ -1562,9 +1562,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "65",
+          "discount": "70",
           "actual": {
-            "base_price": "0.109"
+            "base_price": "0.117"
           },
           "origin": {
             "base_price": "0.167"
@@ -1603,9 +1603,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "65",
+          "discount": "70",
           "actual": {
-            "base_price": "0.109"
+            "base_price": "0.117"
           },
           "origin": {
             "base_price": "0.167"
@@ -1644,9 +1644,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "65",
+          "discount": "70",
           "actual": {
-            "base_price": "0.109"
+            "base_price": "0.117"
           },
           "origin": {
             "base_price": "0.167"
@@ -16054,15 +16054,15 @@
         ],
         "familyUUID": "mf-2s4gj6rsfehk",
         "familyName": "mureka-v9.5",
-        "familyDisplayName": "Mureka 9.5",
+        "familyDisplayName": "Mureka 9.5: Complete Songs with Vocals",
         "display_console": true,
         "price": {
           "discount": "100",
           "actual": {
-            "base_price": "0.15"
+            "base_price": "0.165"
           },
           "origin": {
-            "base_price": "0.15"
+            "base_price": "0.165"
           }
         }
       },
@@ -16093,15 +16093,15 @@
         ],
         "familyUUID": "mf-2s4gj6rsfehk",
         "familyName": "mureka-v9.5",
-        "familyDisplayName": "Mureka 9.5",
+        "familyDisplayName": "Mureka 9.5: Complete Songs with Vocals",
         "display_console": true,
         "price": {
           "discount": "100",
           "actual": {
-            "base_price": "0.15"
+            "base_price": "0.165"
           },
           "origin": {
-            "base_price": "0.15"
+            "base_price": "0.165"
           }
         }
       },
@@ -16131,15 +16131,15 @@
         ],
         "familyUUID": "mf-2s4gj6rsfehk",
         "familyName": "mureka-v9.5",
-        "familyDisplayName": "Mureka 9.5",
+        "familyDisplayName": "Mureka 9.5: Complete Songs with Vocals",
         "display_console": true,
         "price": {
           "discount": "100",
           "actual": {
-            "base_price": "0.1"
+            "base_price": "0.11"
           },
           "origin": {
-            "base_price": "0.1"
+            "base_price": "0.11"
           }
         }
       },
@@ -16168,15 +16168,15 @@
         ],
         "familyUUID": "mf-2s4gj6rsfehk",
         "familyName": "mureka-v9.5",
-        "familyDisplayName": "Mureka 9.5",
+        "familyDisplayName": "Mureka 9.5: Complete Songs with Vocals",
         "display_console": true,
         "price": {
           "discount": "100",
           "actual": {
-            "base_price": "0.5"
+            "base_price": "0.55"
           },
           "origin": {
-            "base_price": "0.5"
+            "base_price": "0.55"
           }
         }
       },
