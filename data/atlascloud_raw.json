@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T18:20:11",
+  "fetched_at": "2026-12-02T23:34:48",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -17764,33 +17764,33 @@
           "tiered_price": true,
           "actual": {
             "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "5",
-            "cache_price": "0.4",
+            "input_price": "5",
+            "output_price": "30",
+            "cache_creation_price": "6.25",
+            "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
-                "input_price": "8",
-                "cache_creation_price": "10",
-                "cache_price": "0.8",
-                "output_price": "30"
+                "input_price": "10",
+                "cache_creation_price": "12.5",
+                "cache_price": "1",
+                "output_price": "45"
               }
             ]
           },
           "origin": {
             "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "5",
-            "cache_price": "0.4",
+            "input_price": "5",
+            "output_price": "30",
+            "cache_creation_price": "6.25",
+            "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
-                "input_price": "8",
-                "cache_creation_price": "10",
-                "cache_price": "0.8",
-                "output_price": "30"
+                "input_price": "10",
+                "cache_creation_price": "12.5",
+                "cache_price": "1",
+                "output_price": "45"
               }
             ]
           }
@@ -18322,33 +18322,33 @@
           "tiered_price": true,
           "actual": {
             "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "5",
-            "cache_price": "0.4",
+            "input_price": "5",
+            "output_price": "30",
+            "cache_creation_price": "6.25",
+            "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
-                "input_price": "8",
-                "cache_creation_price": "10",
-                "cache_price": "0.8",
-                "output_price": "30"
+                "input_price": "10",
+                "cache_creation_price": "12.5",
+                "cache_price": "1",
+                "output_price": "45"
               }
             ]
           },
           "origin": {
             "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "5",
-            "cache_price": "0.4",
+            "input_price": "5",
+            "output_price": "30",
+            "cache_creation_price": "6.25",
+            "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
-                "input_price": "8",
-                "cache_creation_price": "10",
-                "cache_price": "0.8",
-                "output_price": "30"
+                "input_price": "10",
+                "cache_creation_price": "12.5",
+                "cache_price": "1",
+                "output_price": "45"
               }
             ]
           }
@@ -18598,33 +18598,33 @@
           "tiered_price": true,
           "actual": {
             "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "5",
-            "cache_price": "0.4",
+            "input_price": "5",
+            "output_price": "30",
+            "cache_creation_price": "6.25",
+            "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
-                "input_price": "8",
-                "cache_creation_price": "10",
-                "cache_price": "0.8",
-                "output_price": "30"
+                "input_price": "10",
+                "cache_creation_price": "12.5",
+                "cache_price": "1",
+                "output_price": "45"
               }
             ]
           },
           "origin": {
             "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "5",
-            "cache_price": "0.4",
+            "input_price": "5",
+            "output_price": "30",
+            "cache_creation_price": "6.25",
+            "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
-                "input_price": "8",
-                "cache_creation_price": "10",
-                "cache_price": "0.8",
-                "output_price": "30"
+                "input_price": "10",
+                "cache_creation_price": "12.5",
+                "cache_price": "1",
+                "output_price": "45"
               }
             ]
           }
@@ -18780,33 +18780,33 @@
           "tiered_price": true,
           "actual": {
             "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "5",
-            "cache_price": "0.4",
+            "input_price": "5",
+            "output_price": "30",
+            "cache_creation_price": "6.25",
+            "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
-                "input_price": "8",
-                "cache_creation_price": "10",
-                "cache_price": "0.8",
-                "output_price": "30"
+                "input_price": "10",
+                "cache_creation_price": "12.5",
+                "cache_price": "1",
+                "output_price": "45"
               }
             ]
           },
           "origin": {
             "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "5",
-            "cache_price": "0.4",
+            "input_price": "5",
+            "output_price": "30",
+            "cache_creation_price": "6.25",
+            "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
-                "input_price": "8",
-                "cache_creation_price": "10",
-                "cache_price": "0.8",
-                "output_price": "30"
+                "input_price": "10",
+                "cache_creation_price": "12.5",
+                "cache_price": "1",
+                "output_price": "45"
               }
             ]
           }

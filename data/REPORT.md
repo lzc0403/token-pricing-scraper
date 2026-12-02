@@ -1,6 +1,6 @@
 # 大模型 Token 定价周报
 
-> 生成时间：2026-12-01 18:24:41
+> 生成时间：2026-12-02 23:39:14
 
 ## 一、目标模型跨源对照（已换算人民币）
 
@@ -24,13 +24,13 @@
 | DeepSeek V4 Pro | atlascloud | 11.76 ¥ | 23.66 ¥ | 0.13 USD | USD | 1.68 USD / 3.38 USD | 1.04858M |
 | DeepSeek V4 Pro | deepseek | 9 ¥ | 27 ¥ | 0.3 CNY | CNY | 9 CNY / 27 CNY | 1M |
 | DeepSeek V4 Pro | deepseek_us | 9.24 ¥ | 27.72 ¥ | 0.044 USD | USD | 1.32 USD / 3.96 USD | 1M |
-| DeepSeek V4 Pro | openrouter | 5.92781 ¥ | 10.6596 ¥ | 0.2 USD | USD | 0.84683 USD / 1.5228 USD | 1.04858M |
-| DeepSeek V4 Pro 0813 | openrouter | 0.777 ¥ | 30.1 ¥ | 0.097 USD | USD | 0.111 USD / 4.3 USD | 1.04858M |
+| DeepSeek V4 Pro | openrouter | 4.0705 ¥ | 10.6673 ¥ | 0.22 USD | USD | 0.5815 USD / 1.5239 USD | 1.04858M |
+| DeepSeek V4 Pro 0813 | openrouter | 1.925 ¥ | 30.1 ¥ | 0.274 USD | USD | 0.275 USD / 4.3 USD | 1.04858M |
 | DeepSeek V4.1 Flash | aliyun_bailian | 2 ¥ | 8 ¥ | 0.4 CNY | CNY | 2 CNY / 8 CNY | - |
 | DeepSeek V4.1 Flash | atlascloud | 2.1 ¥ | 8.4 ¥ | 0.03 USD | USD | 0.3 USD / 1.2 USD | 1.04858M |
 | DeepSeek V4.1 Flash | deepseek | 2 ¥ | 8 ¥ | 0.04 CNY | CNY | 2 CNY / 8 CNY | 1M |
 | DeepSeek V4.1 Flash | deepseek_us | 2.1 ¥ | 8.4 ¥ | 0.006 USD | USD | 0.3 USD / 1.2 USD | 1M |
-| DeepSeek V4.1 Flash | openrouter | 0.357 ¥ | 3.969 ¥ | 0.018 USD | USD | 0.051 USD / 0.567 USD | 1.04858M |
+| DeepSeek V4.1 Flash | openrouter | 0.357 ¥ | 3.36 ¥ | 0.018 USD | USD | 0.051 USD / 0.48 USD | 1.04858M |
 | Doubao Seed 2.1 Pro | atlascloud | 6.3 ¥ | 31.5 ¥ | 0.18 USD | USD | 0.9 USD / 4.5 USD | 262K |
 | Doubao Seed 2.1 Turbo | atlascloud | 3.15 ¥ | 15.75 ¥ | 0.09 USD | USD | 0.45 USD / 2.25 USD | 262K |
 | GLM-4.7 | zai | 4.2 ¥ | 15.4 ¥ | 0.11 USD | USD | 0.6 USD / 2.2 USD | - |
@@ -42,11 +42,11 @@
 | GLM-5.2 | zai | 9.8 ¥ | 30.8 ¥ | 0.26 USD | USD | 1.4 USD / 4.4 USD | - |
 | GLM-5.3 | aliyun_bailian | 8 ¥ | 28 ¥ | 1.6 CNY | CNY | 8 CNY / 28 CNY | - |
 | GLM-5.3 | atlascloud | 9.8 ¥ | 30.8 ¥ | 0.26 USD | USD | 1.4 USD / 4.4 USD | 1.04858M |
-| GLM-5.3 | openrouter | 0.4893 ¥ | 9.8 ¥ | 0.0689 USD | USD | 0.0699 USD / 1.4 USD | 1.04858M |
+| GLM-5.3 | openrouter | 0.4879 ¥ | 9.8 ¥ | 0.0689 USD | USD | 0.0697 USD / 1.4 USD | 1.04858M |
 | GLM-5.3 | zai | 9.8 ¥ | 30.8 ¥ | 0.26 USD | USD | 1.4 USD / 4.4 USD | - |
 | GLM-5.3-Flash | aliyun_bailian | 0.8 ¥ | 2.8 ¥ | 0.16 CNY | CNY | 0.8 CNY / 2.8 CNY | - |
 | GLM-5.3-Flash | atlascloud | 1.05 ¥ | 3.5 ¥ | 0.03 USD | USD | 0.15 USD / 0.5 USD | 1.04858M |
-| GLM-5.3-Flash | openrouter | 0.2492 ¥ | 0.5705 ¥ | 0.03 USD | USD | 0.0356 USD / 0.0815 USD | 1.04858M |
+| GLM-5.3-Flash | openrouter | 1.05 ¥ | 3.5 ¥ | 0.03 USD | USD | 0.15 USD / 0.5 USD | 1.04858M |
 | GLM-5.3-Flash | zai | 1.05 ¥ | 3.5 ¥ | 0.03 USD | USD | 0.15 USD / 0.5 USD | - |
 | GPT-5 | openrouter | 8.75 ¥ | 70 ¥ | 0.125 USD | USD | 1.25 USD / 10 USD | 400K |
 | GPT-5.5 | openrouter | 35 ¥ | 210 ¥ | 0.5 USD | USD | 5 USD / 30 USD | 1.05M |
@@ -84,26 +84,29 @@
 
 | 模型 | 源 | 字段 | 旧值 | 新值 | 货币 |
 | --- | --- | --- | ---: | ---: | --- |
-| DeepSeek V4 Pro | openrouter | 输入 | 0.888188 | 0.84683 | USD |
-| DeepSeek V4 Pro | openrouter | 输出 | 1.5069 | 1.5228 | USD |
-| DeepSeek V4 Pro 0813 | openrouter | 输入 | 0.0999 | 0.111 | USD |
-| DeepSeek V4 Pro 0813 | openrouter | 输出 | 5 | 4.3 | USD |
+| DeepSeek V4 Pro | openrouter | 输入 | 0.84683 | 0.5815 | USD |
+| DeepSeek V4 Pro | openrouter | 输出 | 1.5228 | 1.5239 | USD |
+| DeepSeek V4 Pro 0813 | openrouter | 输入 | 0.111 | 0.275 | USD |
+| GLM-5.3 | openrouter | 输入 | 0.0699 | 0.0697 | USD |
+| GLM-5.3-Flash | openrouter | 输入 | 0.0356 | 0.15 | USD |
+| GLM-5.3-Flash | openrouter | 输出 | 0.0815 | 0.5 | USD |
+| DeepSeek V4.1 Flash | openrouter | 输出 | 0.567 | 0.48 | USD |
 
 ## 三、抓取状态
 
 | 源 | 状态 | 记录数 | 说明 |
 | --- | --- | ---: | --- |
 | openai | 成功 | 0 | 抓取 0 条 |
-| anthropic | 成功 | 0 | 抓取 0 条 |
-| zai | 成功 | 15 | 抓取 15 条 |
+| zai | 成功 | 16 | 抓取 16 条 |
 | deepseek_us | 成功 | 2 | 抓取 2 条 |
 | deepseek | 成功 | 2 | 抓取 2 条 |
+| anthropic | 成功 | 0 | 抓取 0 条 |
 | openrouter | 成功 | 41 | 抓取 41 条 |
 | grok | 成功 | 2 | 抓取 2 条 |
-| atlascloud | 成功 | 144 | 抓取 144 条 |
-| gemini | 成功 | 0 | 抓取 0 条 |
-| aliyun_bailian | 成功 | 31 | 抓取 31 条 |
+| aliyun_bailian | 成功 | 32 | 抓取 32 条 |
 | aliyun | 成功 | 2 | 抓取 2 条 |
+| gemini | 成功 | 0 | 抓取 0 条 |
+| atlascloud | 成功 | 144 | 抓取 144 条 |
 | aliyun_intl | 成功 | 0 | 抓取 0 条 |
 | volcengine | 成功 | 0 | 抓取 0 条 |
 | volcengine_intl | 成功 | 0 | 抓取 0 条 |
@@ -119,17 +122,17 @@
 
 ## 四、新模型雷达（待人工登记）
 
-扫描 OpenRouter 全量 470 个模型，发现 **7** 个未登记候选（疑似旗舰 **4** 个）：
+扫描 OpenRouter 全量 467 个模型，发现 **7** 个未登记候选（疑似旗舰 **4** 个）：
 
 | 模型 | 厂商 | 上架 | 距今 | 输入 $/1M | 输出 $/1M | 判定 |
 |---|---|---|---|---|---|---|
-| `mistralai/pixtral-large-2502`（Pixtral Large 2502） | Mistral | 2026-11-20 | 11 天 | $2 | $6 | 疑似旗舰 |
-| `openai/gpt-6.2-astra-pro`（GPT-6.2 Astra Pro） | OpenAI | 2026-11-17 | 14 天 | $8 | $40 | 疑似旗舰 |
-| `qwen/qwen4-max`（Qwen4 Max） | 通义千问 | 2026-11-16 | 15 天 | $1.425 | $4.275 | 疑似旗舰 |
-| `anthropic/claude-fable-5.2`（Claude Fable 5.2） | Anthropic | 2026-11-09 | 21 天 | $8 | $40 | 疑似旗舰 |
-| `openai/gpt-6.2-sol-pro`（GPT-6.2 Sol Pro） | OpenAI | 2026-11-17 | 14 天 | $2 | $10 | 新增档位 |
-| `openai/gpt-6.1-terra-pro`（GPT-6.1 Terra Pro） | OpenAI | 2026-10-26 | 36 天 | $1 | $5 | 新增档位 |
-| `mistralai/mistral-large-4-0`（Mistral Large 4） | Mistral | 2026-10-06 | 56 天 | $0.7 | $2.1 | 新增档位 |
+| `mistralai/pixtral-large-2502`（Pixtral Large 2502） | Mistral | 2026-11-20 | 12 天 | $2 | $6 | 疑似旗舰 |
+| `openai/gpt-6.2-astra-pro`（GPT-6.2 Astra Pro） | OpenAI | 2026-11-17 | 15 天 | $8 | $40 | 疑似旗舰 |
+| `qwen/qwen4-max`（Qwen4 Max） | 通义千问 | 2026-11-16 | 16 天 | $1.425 | $4.275 | 疑似旗舰 |
+| `anthropic/claude-fable-5.2`（Claude Fable 5.2） | Anthropic | 2026-11-09 | 23 天 | $8 | $40 | 疑似旗舰 |
+| `openai/gpt-6.2-sol-pro`（GPT-6.2 Sol Pro） | OpenAI | 2026-11-17 | 15 天 | $2 | $10 | 新增档位 |
+| `openai/gpt-6.1-terra-pro`（GPT-6.1 Terra Pro） | OpenAI | 2026-10-26 | 37 天 | $1 | $5 | 新增档位 |
+| `mistralai/mistral-large-4-0`（Mistral Large 4） | Mistral | 2026-10-06 | 57 天 | $0.7 | $2.1 | 新增档位 |
 
 <details><summary>待登记 YAML（粘贴到 <code>config/new_models.yml</code>）</summary>
 

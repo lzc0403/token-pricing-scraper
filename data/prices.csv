@@ -1,4 +1,5 @@
 ﻿source,model_raw,input,output,cache_hit,cache_write,cache_storage,context,condition,unit,currency,input_rmb,output_rmb,canonical
+zai,GLM-5.4,1.4,4.4,0.26,,,,,1M tokens,USD,9.8,30.8,
 zai,GLM-5.3,1.4,4.4,0.26,,,,,1M tokens,USD,9.8,30.8,GLM-5.3
 zai,GLM-5.3-Flash,0.15,0.5,0.03,,,,,1M tokens,USD,1.05,3.5,GLM-5.3-Flash
 zai,GLM-5.3-FlashX,0.37,1.25,0.075,,,,,1M tokens,USD,2.59,8.75,
@@ -39,28 +40,62 @@ openrouter,Gemini 3.8 Flash,0.825,4.125,0.0825,0.041667,,1.04858M,,1M tokens,USD
 openrouter,Gemini 3.6 Flash,0.75,3.75,0.075,0.041667,,1.04858M,,1M tokens,USD,5.25,26.25,Gemini 3.6 Flash
 openrouter,Gemini 3.7 Flash,0.75,3.75,0.075,0.041667,,1.04858M,,1M tokens,USD,5.25,26.25,Gemini 3.7 Flash
 openrouter,Grok 4.6,2.0,6.0,0.5,,,500K,,1M tokens,USD,14.0,42.0,Grok 4.6
-openrouter,DeepSeek V4 Pro,0.84683,1.5228,0.2,,,1.04858M,,1M tokens,USD,5.92781,10.6596,DeepSeek V4 Pro
-openrouter,DeepSeek V4 Pro 0813,0.111,4.3,0.097,,,1.04858M,,1M tokens,USD,0.777,30.1,DeepSeek V4 Pro 0813
+openrouter,DeepSeek V4 Pro,0.5815,1.5239,0.22,,,1.04858M,,1M tokens,USD,4.0705,10.6673,DeepSeek V4 Pro
+openrouter,DeepSeek V4 Pro 0813,0.275,4.3,0.274,,,1.04858M,,1M tokens,USD,1.925,30.1,DeepSeek V4 Pro 0813
 openrouter,DeepSeek V4 Flash,0.09,0.18,0.018,,,1.04858M,,1M tokens,USD,0.63,1.26,DeepSeek V4 Flash
 openrouter,MiniMax M3,0.3,1.2,0.06,,,1.04858M,,1M tokens,USD,2.1,8.4,MiniMax M3
 openrouter,Kimi K2.6,0.65,3.41,0.15,,,262K,,1M tokens,USD,4.55,23.87,Kimi K2.6
 openrouter,Kimi K3,0.192,16.0,0.182,,,1.04858M,,1M tokens,USD,1.344,112.0,Kimi K3
-openrouter,GLM-5.3,0.0699,1.4,0.0689,,,1.04858M,,1M tokens,USD,0.4893,9.8,GLM-5.3
-openrouter,GLM-5.3-Flash,0.0356,0.0815,0.03,,,1.04858M,,1M tokens,USD,0.2492,0.5705,GLM-5.3-Flash
+openrouter,GLM-5.3,0.0697,1.4,0.0689,,,1.04858M,,1M tokens,USD,0.4879,9.8,GLM-5.3
+openrouter,GLM-5.3-Flash,0.15,0.5,0.03,,,1.04858M,,1M tokens,USD,1.05,3.5,GLM-5.3-Flash
 openrouter,DeepSeek V4.1 Flash 1017,0.02,0.2,0.001,,,1.04858M,,1M tokens,USD,0.14,1.4,
 openrouter,Hy4 flash,0.07,0.281,0.003,,,1.04858M,,1M tokens,USD,0.49,1.967,
-openrouter,DeepSeek V4.1 Flash,0.051,0.567,0.018,,,1.04858M,,1M tokens,USD,0.357,3.969,DeepSeek V4.1 Flash
-openrouter,GPT-6 Luna,0.1,0.5,0.01,0.125,,1.05M,,1M tokens,USD,0.7,3.5,
+openrouter,DeepSeek V4.1 Flash,0.051,0.48,0.018,,,1.04858M,,1M tokens,USD,0.357,3.36,DeepSeek V4.1 Flash
 openrouter,Claude Opus 5.5,4.0,20.0,0.2,5.0,,1M,,1M tokens,USD,28.0,140.0,
+openrouter,GPT-6 Luna,0.1,0.5,0.01,0.125,,1.05M,,1M tokens,USD,0.7,3.5,
 openrouter,MiniMax M3.1 Flash,0.075,0.3,0.0075,,,1.04858M,OpenRouter 峰谷计费,1M tokens,USD,0.525,2.1,
 openrouter,Kimi K3.1 Pro,0.253,8.8,0.18,,,1.04858M,,1M tokens,USD,1.771,61.6,
-openrouter,Muse Spark 1.3 Contributor,0.1,0.2,0.002,,,1.04858M,,1M tokens,USD,0.7,1.4,
 openrouter,Gemini 4 Neon,3.0,15.0,0.15,0.083333,,1.04858M,,1M tokens,USD,21.0,105.0,
+openrouter,Muse Spark 1.3 Contributor,0.1,0.2,0.002,,,1.04858M,,1M tokens,USD,0.7,1.4,
 openrouter,Claude Haiku 5.5,0.1,0.5,0.01,0.125,,1M,,1M tokens,USD,0.7,3.5,
-openrouter,DeepSeek V4 Flash 0731,0.0456,0.27,0.035,,,1.04858M,,1M tokens,USD,0.3192,1.89,
-openrouter,MiMo-V2.6-Flash,0.14,0.28,0.0028,,,1.04858M,,1M tokens,USD,0.98,1.96,
+openrouter,Claude Sonnet 5.5,2.0,10.0,0.1,2.5,,1M,,1M tokens,USD,14.0,70.0,
+openrouter,DeepSeek V4 Flash 0731,0.13,0.23,0.125,,,1.04858M,,1M tokens,USD,0.91,1.61,
 grok,grok-4.6,2.0,6.0,0.5,,,500K,default,1M tokens,USD,14.0,42.0,Grok 4.6
 grok,grok-4.6,4.0,12.0,1.0,,,500K,长上下文 · ≥200K,1M tokens,USD,28.0,84.0,Grok 4.6
+aliyun_bailian,qwen3.8-flash,0.8,2.7,0.16,,,,,1M tokens,CNY,0.8,2.7,Qwen3.8 Flash
+aliyun_bailian,deepseek-v4-pro,12.0,24.0,2.4,,,,阿里云自部署,1M tokens,CNY,12.0,24.0,DeepSeek V4 Pro
+aliyun_bailian,deepseek-v3.2,2.0,3.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,3.0,DeepSeek V3.2
+aliyun_bailian,deepseek-v3.1-terminus,4.0,12.0,0.8,,,,阿里云自部署,1M tokens,CNY,4.0,12.0,
+aliyun_bailian,deepseek-r1,4.0,16.0,0.8,,,,阿里云自部署,1M tokens,CNY,4.0,16.0,
+aliyun_bailian,deepseek-v3,2.0,8.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,8.0,
+aliyun_bailian,deepseek-v3.2-think,2.0,3.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,3.0,
+aliyun_bailian,deepseek-ocr,0.216,0.216,0.0432,,,,阿里云自部署,1M tokens,CNY,0.216,0.216,
+aliyun_bailian,deepseek-v4.1-flash,2.0,8.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,8.0,DeepSeek V4.1 Flash
+aliyun_bailian,kimi-k3,20.0,100.0,4.0,,,,,1M tokens,CNY,20.0,100.0,Kimi K3
+aliyun_bailian,kimi-k2.7-code,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,Kimi K2.7 Code
+aliyun_bailian,kimi-k2.6,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,Kimi K2.6
+aliyun_bailian,kimi-k2.5,4.0,21.0,0.8,,,,,1M tokens,CNY,4.0,21.0,
+aliyun_bailian,kimi-k3上下文缓存享有折扣,20.0,100.0,4.0,,,,,1M tokens,CNY,20.0,100.0,
+aliyun_bailian,kimi-k2.7-code上下文缓存享有折扣,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,
+aliyun_bailian,kimi-k3.1-pro-highspeed上下文缓存享有折扣,26.0,136.0,5.2,,,,,1M tokens,CNY,26.0,136.0,
+aliyun_bailian,kimi-k3.1-pro上下文缓存享有折扣,13.0,68.0,2.6,,,,,1M tokens,CNY,13.0,68.0,
+aliyun_bailian,kimi-k2.7-code-highspeed上下文缓存享有折扣,13.0,54.0,2.6,,,,,1M tokens,CNY,13.0,54.0,
+aliyun_bailian,kimi-k2.6上下文缓存享有折扣,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,
+aliyun_bailian,kimi-k2.5上下文缓存享有折扣,4.0,21.0,0.8,,,,,1M tokens,CNY,4.0,21.0,
+aliyun_bailian,glm-5.3,8.0,28.0,1.6,,,,,1M tokens,CNY,8.0,28.0,GLM-5.3
+aliyun_bailian,glm-5.2,8.0,28.0,1.6,,,,,1M tokens,CNY,8.0,28.0,GLM-5.2
+aliyun_bailian,glm-5.3-prime,16.0,56.0,3.2,,,,,1M tokens,CNY,16.0,56.0,
+aliyun_bailian,glm-5.1,6.0,24.0,1.2,,,,,1M tokens,CNY,6.0,24.0,GLM-5.1
+aliyun_bailian,glm-5,4.0,18.0,0.8,,,,,1M tokens,CNY,4.0,18.0,
+aliyun_bailian,glm-5.4,8.0,28.0,1.6,,,,,1M tokens,CNY,8.0,28.0,
+aliyun_bailian,glm-5.3-flash,0.8,2.8,0.16,,,,,1M tokens,CNY,0.8,2.8,GLM-5.3-Flash
+aliyun_bailian,glm-5.3-flashx,2.0,7.0,0.4,,,,,1M tokens,CNY,2.0,7.0,
+aliyun_bailian,minimax-m2.5,2.1,8.4,0.42,,,,,1M tokens,CNY,2.1,8.4,
+aliyun_bailian,minimax-m3.1-flash,1.0,4.0,0.2,,,,,1M tokens,CNY,1.0,4.0,
+aliyun_bailian,minimax-m2.7,2.1,8.4,0.42,,,,,1M tokens,CNY,2.1,8.4,MiniMax M2.7
+aliyun_bailian,minimax-m2.1,2.1,8.4,0.42,,,,,1M tokens,CNY,2.1,8.4,
+aliyun,Qwen3.7-Max,14.4,43.2,2.88,,,,,1M tokens,CNY,14.4,43.2,Qwen3.7 Max
+aliyun,Qwen3.7-Plus,2.4,9.6,0.48,,,,,1M tokens,CNY,2.4,9.6,Qwen3.7 Plus
 atlascloud,Hy4,0.417,1.25,0.021,,,1.04858M,,1M tokens,USD,2.919,8.75,
 atlascloud,Gemini 4 Neon Developer,3.0,15.0,0.15,,,1.04858M,,1M tokens,USD,21.0,105.0,
 atlascloud,Gemini 4 Hydrogen,1.5,7.5,0.075,,,1.04858M,,1M tokens,USD,10.5,52.5,
@@ -153,13 +188,13 @@ atlascloud,GPT 6.2 Astra,8.0,40.0,0.4,,,1.05M,,1M tokens,USD,56.0,280.0,
 atlascloud,GPT 6.2 Astra Codex,8.0,40.0,0.4,,,1.05M,,1M tokens,USD,56.0,280.0,
 atlascloud,GPT 6.1 Terra,1.0,5.0,0.05,,,1.05M,,1M tokens,USD,7.0,35.0,
 atlascloud,GPT 6 Sol Z,2.0,10.0,0.2,,,1.05M,,1M tokens,USD,14.0,70.0,
-atlascloud,GPT 5.6 Sol Z,4.0,20.0,0.4,,,1.05M,,1M tokens,USD,28.0,140.0,
+atlascloud,GPT 5.6 Sol Z,5.0,30.0,0.5,,,1.05M,,1M tokens,USD,35.0,210.0,
 atlascloud,GPT 6 Astra Z,10.0,50.0,1.0,,,1.05M,,1M tokens,USD,70.0,350.0,
 atlascloud,GPT 6 Astra OAI,10.0,50.0,1.0,,,1.05M,,1M tokens,USD,70.0,350.0,
 atlascloud,GPT 6 Luna OAI,0.1,0.5,0.01,,,1.05M,,1M tokens,USD,0.7,3.5,
 atlascloud,GPT 6 Sol OAI,2.0,10.0,0.2,,,1.05M,,1M tokens,USD,14.0,70.0,
 atlascloud,GPT 6.1 Terra Codex,1.0,5.0,0.05,,,1.05M,,1M tokens,USD,7.0,35.0,
-atlascloud,GPT 5.6 Sol,4.0,20.0,0.4,,,1.05M,,1M tokens,USD,28.0,140.0,
+atlascloud,GPT 5.6 Sol,5.0,30.0,0.5,,,1.05M,,1M tokens,USD,35.0,210.0,
 atlascloud,GPT 5.6 Terra,2.0,12.0,0.2,,,1.05M,,1M tokens,USD,14.0,84.0,
 atlascloud,GPT 5.6 Luna,0.2,1.2,0.02,,,1.05M,,1M tokens,USD,1.4,8.4,
 atlascloud,GPT 6 Astra,10.0,50.0,1.0,,,1.05M,,1M tokens,USD,70.0,350.0,
@@ -205,36 +240,3 @@ atlascloud,Claude Haiku 4.5 20251001 Coding,1.0,5.0,0.1,,,200K,,1M tokens,USD,7.
 atlascloud,Claude Sonnet 4.5 20250929 Coding,3.0,15.0,0.3,,,200K,,1M tokens,USD,21.0,105.0,
 atlascloud,Claude Opus 4.5 20251101 Coding,5.0,25.0,0.5,,,200K,,1M tokens,USD,35.0,175.0,
 atlascloud,LongCat 2.0,0.3,1.2,0.006,,,1.04876M,,1M tokens,USD,2.1,8.4,
-aliyun_bailian,qwen3.8-flash,0.8,2.7,0.16,,,,,1M tokens,CNY,0.8,2.7,Qwen3.8 Flash
-aliyun_bailian,deepseek-v4-pro,12.0,24.0,2.4,,,,阿里云自部署,1M tokens,CNY,12.0,24.0,DeepSeek V4 Pro
-aliyun_bailian,deepseek-v3.2,2.0,3.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,3.0,DeepSeek V3.2
-aliyun_bailian,deepseek-v3.1-terminus,4.0,12.0,0.8,,,,阿里云自部署,1M tokens,CNY,4.0,12.0,
-aliyun_bailian,deepseek-r1,4.0,16.0,0.8,,,,阿里云自部署,1M tokens,CNY,4.0,16.0,
-aliyun_bailian,deepseek-v3,2.0,8.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,8.0,
-aliyun_bailian,deepseek-v3.2-think,2.0,3.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,3.0,
-aliyun_bailian,deepseek-ocr,0.216,0.216,0.0432,,,,阿里云自部署,1M tokens,CNY,0.216,0.216,
-aliyun_bailian,deepseek-v4.1-flash,2.0,8.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,8.0,DeepSeek V4.1 Flash
-aliyun_bailian,kimi-k3,20.0,100.0,4.0,,,,,1M tokens,CNY,20.0,100.0,Kimi K3
-aliyun_bailian,kimi-k2.7-code,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,Kimi K2.7 Code
-aliyun_bailian,kimi-k2.6,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,Kimi K2.6
-aliyun_bailian,kimi-k2.5,4.0,21.0,0.8,,,,,1M tokens,CNY,4.0,21.0,
-aliyun_bailian,kimi-k3上下文缓存享有折扣,20.0,100.0,4.0,,,,,1M tokens,CNY,20.0,100.0,
-aliyun_bailian,kimi-k2.7-code上下文缓存享有折扣,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,
-aliyun_bailian,kimi-k3.1-pro-highspeed上下文缓存享有折扣,26.0,136.0,5.2,,,,,1M tokens,CNY,26.0,136.0,
-aliyun_bailian,kimi-k3.1-pro上下文缓存享有折扣,13.0,68.0,2.6,,,,,1M tokens,CNY,13.0,68.0,
-aliyun_bailian,kimi-k2.7-code-highspeed上下文缓存享有折扣,13.0,54.0,2.6,,,,,1M tokens,CNY,13.0,54.0,
-aliyun_bailian,kimi-k2.6上下文缓存享有折扣,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,
-aliyun_bailian,kimi-k2.5上下文缓存享有折扣,4.0,21.0,0.8,,,,,1M tokens,CNY,4.0,21.0,
-aliyun_bailian,glm-5.3,8.0,28.0,1.6,,,,,1M tokens,CNY,8.0,28.0,GLM-5.3
-aliyun_bailian,glm-5.2,8.0,28.0,1.6,,,,,1M tokens,CNY,8.0,28.0,GLM-5.2
-aliyun_bailian,glm-5.3-prime,16.0,56.0,3.2,,,,,1M tokens,CNY,16.0,56.0,
-aliyun_bailian,glm-5.1,6.0,24.0,1.2,,,,,1M tokens,CNY,6.0,24.0,GLM-5.1
-aliyun_bailian,glm-5,4.0,18.0,0.8,,,,,1M tokens,CNY,4.0,18.0,
-aliyun_bailian,glm-5.3-flash,0.8,2.8,0.16,,,,,1M tokens,CNY,0.8,2.8,GLM-5.3-Flash
-aliyun_bailian,glm-5.3-flashx,2.0,7.0,0.4,,,,,1M tokens,CNY,2.0,7.0,
-aliyun_bailian,minimax-m2.5,2.1,8.4,0.42,,,,,1M tokens,CNY,2.1,8.4,
-aliyun_bailian,minimax-m3.1-flash,1.0,4.0,0.2,,,,,1M tokens,CNY,1.0,4.0,
-aliyun_bailian,minimax-m2.7,2.1,8.4,0.42,,,,,1M tokens,CNY,2.1,8.4,MiniMax M2.7
-aliyun_bailian,minimax-m2.1,2.1,8.4,0.42,,,,,1M tokens,CNY,2.1,8.4,
-aliyun,Qwen3.7-Max,14.4,43.2,2.88,,,,,1M tokens,CNY,14.4,43.2,Qwen3.7 Max
-aliyun,Qwen3.7-Plus,2.4,9.6,0.48,,,,,1M tokens,CNY,2.4,9.6,Qwen3.7 Plus
