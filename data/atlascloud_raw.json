@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T23:34:48",
+  "fetched_at": "2026-12-04T02:41:57",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -5255,7 +5255,9 @@
           }
         },
         "input_modalities": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output_modalities": [
           "text"
@@ -5315,7 +5317,9 @@
           }
         },
         "input_modalities": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output_modalities": [
           "text"
@@ -9305,85 +9309,9 @@
           }
         },
         "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-f4ipru3l1zdk",
-        "model": "bytedance/doubao-seed-2.0-code-preview-260215",
-        "type": "Text",
-        "displayName": "Doubao Seed 2.0 Code Preview",
-        "profile": "Developer-focused model specialized in coding agents, repository understanding, and software engineering.",
-        "logo": "https://static.atlascloud.ai/uploads/models/b034dded-e25f-471e-b1f6-140d92bb0b2f.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/DOUBAO.png",
-        "background": "https://static.atlascloud.ai/model/background/bytedance-doubao-seed-2.0-code-preview-260215.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/e0135145-255d-46c8-b97c-72cf571ff2f5.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/bytedance-doubao-seed-2.0-code-preview-260215.json",
-        "readme": "https://static.atlascloud.ai/model/readme/bytedance-doubao-seed-2.0-code-preview-260215.md",
-        "organization": "DOUBAO",
-        "example": "https://static.atlascloud.ai/model/example/bytedance-doubao-seed-2.0-code-preview-260215.json",
-        "priority": 43674,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "NEW",
-          "CODE"
-        ],
-        "familyUUID": "mf-2lhweudcrktv",
-        "familyName": "doubao",
-        "familyDisplayName": "Doubao Seed API for Reasoning and Coding",
-        "parentFamilyUUID": "mf-2brf8kb6xlq0",
-        "parentFamilyName": "bytedance",
-        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
-        "contextLength": 262144,
-        "maxCompletionTokens": 131072,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "tiered_price": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "0.5",
-            "output_price": "3",
-            "cache_price": "0.1",
-            "prompt_thresholds": [
-              {
-                "threshold": 131072,
-                "input_price": "1",
-                "cache_price": "0.2",
-                "output_price": "6"
-              }
-            ]
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.5",
-            "output_price": "3",
-            "cache_price": "0.1",
-            "prompt_thresholds": [
-              {
-                "threshold": 131072,
-                "input_price": "1",
-                "cache_price": "0.2",
-                "output_price": "6"
-              }
-            ]
-          }
-        },
-        "input_modalities": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output_modalities": [
           "text"
@@ -9460,7 +9388,10 @@
           }
         },
         "input_modalities": [
-          "text"
+          "text",
+          "image",
+          "video",
+          "audio"
         ],
         "output_modalities": [
           "text"
@@ -9537,238 +9468,10 @@
           }
         },
         "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-yhf1tpcpbbgr",
-        "model": "bytedance/doubao-seed-1.8-251228",
-        "type": "Text",
-        "displayName": "Doubao Seed 1.8",
-        "profile": "Next-generation assistant model with improved instruction following and deeper contextual understanding.",
-        "logo": "https://static.atlascloud.ai/uploads/models/2b8fdf8c-d5c2-4f7a-8a9a-d2dc06afdc39.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/DOUBAO.png",
-        "background": "https://static.atlascloud.ai/model/background/bytedance-doubao-seed-1.8-251228.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/874d2cf9-d4ee-4ac7-ac34-ed0b3133d7bf.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/bytedance-doubao-seed-1.8-251228.json",
-        "readme": "https://static.atlascloud.ai/model/readme/bytedance-doubao-seed-1.8-251228.md",
-        "organization": "DOUBAO",
-        "example": "https://static.atlascloud.ai/model/example/bytedance-doubao-seed-1.8-251228.json",
-        "priority": 43674,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "NEW"
-        ],
-        "familyUUID": "mf-2lhweudcrktv",
-        "familyName": "doubao",
-        "familyDisplayName": "Doubao Seed API for Reasoning and Coding",
-        "parentFamilyUUID": "mf-2brf8kb6xlq0",
-        "parentFamilyName": "bytedance",
-        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
-        "contextLength": 262144,
-        "maxCompletionTokens": 65536,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "tiered_price": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "0.25",
-            "output_price": "2",
-            "cache_price": "0.05",
-            "prompt_thresholds": [
-              {
-                "threshold": 131072,
-                "input_price": "0.5",
-                "cache_price": "0.05",
-                "output_price": "4"
-              }
-            ]
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.25",
-            "output_price": "2",
-            "cache_price": "0.05",
-            "prompt_thresholds": [
-              {
-                "threshold": 131072,
-                "input_price": "0.5",
-                "cache_price": "0.05",
-                "output_price": "4"
-              }
-            ]
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-6z8qs88b83mp",
-        "model": "bytedance/doubao-seed-1.6-flash-250828",
-        "type": "Text",
-        "displayName": "Doubao Seed 1.6 Flash",
-        "profile": "High-speed model engineered for instant responses, real-time interaction, and massive request workloads.",
-        "logo": "https://static.atlascloud.ai/uploads/models/ef3f8ab6-333c-44c0-8d20-4fc8e64668ee.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/DOUBAO.png",
-        "background": "https://static.atlascloud.ai/model/background/bytedance-doubao-seed-1.6-flash-250828.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/3e960c56-902f-4437-b638-e221c004b76c.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/bytedance-doubao-seed-1.6-flash-250828.json",
-        "readme": "https://static.atlascloud.ai/model/readme/bytedance-doubao-seed-1.6-flash-250828.md",
-        "organization": "DOUBAO",
-        "example": "https://static.atlascloud.ai/model/example/bytedance-doubao-seed-1.6-flash-250828.json",
-        "priority": 43674,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "NEW"
-        ],
-        "familyUUID": "mf-2lhweudcrktv",
-        "familyName": "doubao",
-        "familyDisplayName": "Doubao Seed API for Reasoning and Coding",
-        "parentFamilyUUID": "mf-2brf8kb6xlq0",
-        "parentFamilyName": "bytedance",
-        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
-        "contextLength": 262144,
-        "maxCompletionTokens": 32768,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "tiered_price": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "0.075",
-            "output_price": "0.3",
-            "cache_price": "0.015",
-            "prompt_thresholds": [
-              {
-                "threshold": 131072,
-                "input_price": "0.1",
-                "cache_price": "0.015",
-                "output_price": "0.8"
-              }
-            ]
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.075",
-            "output_price": "0.3",
-            "cache_price": "0.015",
-            "prompt_thresholds": [
-              {
-                "threshold": 131072,
-                "input_price": "0.1",
-                "cache_price": "0.015",
-                "output_price": "0.8"
-              }
-            ]
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-un2dem9z7f41",
-        "model": "bytedance/doubao-seed-1.6-251015",
-        "type": "Text",
-        "displayName": "Doubao Seed 1.6",
-        "profile": "Versatile foundation model providing reliable conversation, knowledge understanding, and content creation.",
-        "logo": "https://static.atlascloud.ai/uploads/models/8ec2b434-222a-42bc-9d4b-2fcbafac6c82.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/DOUBAO.png",
-        "background": "https://static.atlascloud.ai/model/background/bytedance-doubao-seed-1.6-251015.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/32862650-d553-46d8-90de-182bd0eb4303.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/bytedance-doubao-seed-1.6-251015.json",
-        "readme": "https://static.atlascloud.ai/model/readme/bytedance-doubao-seed-1.6-251015.md",
-        "organization": "DOUBAO",
-        "example": "https://static.atlascloud.ai/model/example/bytedance-doubao-seed-1.6-251015.json",
-        "priority": 43674,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "NEW"
-        ],
-        "familyUUID": "mf-2lhweudcrktv",
-        "familyName": "doubao",
-        "familyDisplayName": "Doubao Seed API for Reasoning and Coding",
-        "parentFamilyUUID": "mf-2brf8kb6xlq0",
-        "parentFamilyName": "bytedance",
-        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
-        "contextLength": 262144,
-        "maxCompletionTokens": 65536,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "tiered_price": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "0.25",
-            "output_price": "2",
-            "cache_price": "0.05",
-            "prompt_thresholds": [
-              {
-                "threshold": 131072,
-                "input_price": "0.5",
-                "cache_price": "0.05",
-                "output_price": "4"
-              }
-            ]
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.25",
-            "output_price": "2",
-            "cache_price": "0.05",
-            "prompt_thresholds": [
-              {
-                "threshold": 131072,
-                "input_price": "0.5",
-                "cache_price": "0.05",
-                "output_price": "4"
-              }
-            ]
-          }
-        },
-        "input_modalities": [
-          "text"
+          "text",
+          "image",
+          "video",
+          "audio"
         ],
         "output_modalities": [
           "text"
@@ -25832,7 +25535,7 @@
         "model": "sand-ai/magi-2/text-to-video",
         "type": "Video",
         "displayName": "MAGI-2 Text-to-Video",
-        "profile": "Sand AI's MAGI-2 turns a text prompt into a 4-30 second 1080p video with synchronized audio.",
+        "profile": "Sand AI's MAGI-2 turns a text prompt into a 5-30 second 1080p video with synchronized audio.",
         "logo": "https://static.atlascloud.ai/model/logo/sand-ai-magi-2-text-to-video.png",
         "avatar": "https://static.atlascloud.ai/model/avatar/SAND-AI.png",
         "background": "https://static.atlascloud.ai/model/background/sand-ai-magi-2-text-to-video.png",
@@ -25872,7 +25575,7 @@
         "model": "sand-ai/magi-2/image-to-video",
         "type": "Video",
         "displayName": "MAGI-2 Image-to-Video",
-        "profile": "Sand AI's MAGI-2 animates a first frame, with an optional last frame, into a 4-30 second 1080p video with synchronized audio.",
+        "profile": "Sand AI's MAGI-2 animates a first frame, with an optional last frame, into a 5-30 second 1080p video with synchronized audio.",
         "logo": "https://static.atlascloud.ai/model/logo/sand-ai-magi-2-image-to-video.png",
         "avatar": "https://static.atlascloud.ai/model/avatar/SAND-AI.png",
         "background": "https://static.atlascloud.ai/model/background/sand-ai-magi-2-image-to-video.png",
@@ -25912,7 +25615,7 @@
         "model": "sand-ai/magi-2/reference-to-video",
         "type": "Video",
         "displayName": "MAGI-2 Reference-to-Video",
-        "profile": "Sand AI's MAGI-2 directs a 4-30 second 1080p video with synchronized audio from up to 10 reference images, 5 videos and 5 audio clips.",
+        "profile": "Sand AI's MAGI-2 directs a 5-30 second 1080p video with synchronized audio from up to 10 reference images, 5 videos and 5 audio clips.",
         "logo": "https://static.atlascloud.ai/model/logo/sand-ai-magi-2-reference-to-video.png",
         "avatar": "https://static.atlascloud.ai/model/avatar/SAND-AI.png",
         "background": "https://static.atlascloud.ai/model/background/sand-ai-magi-2-reference-to-video.png",
@@ -26657,6 +26360,162 @@
         }
       },
       {
+        "uuid": "ms-29ab6da137ff",
+        "model": "heygen/avatar-6/image-to-video",
+        "type": "Video",
+        "displayName": "HeyGen Avatar 6 Image to Video",
+        "profile": "HeyGen Avatar 6 animates a photo of a person into a 1080p talking video lip-synced to your speech audio, with an optional motion prompt and motion expressiveness. The audio sets the video length.",
+        "logo": "https://static.atlascloud.ai/model/logo/heygen-avatar-6-image-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/HEYGEN.png",
+        "background": "https://static.atlascloud.ai/model/background/heygen-avatar-6-image-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/heygen-avatar-6-image-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/heygen-avatar-6-image-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/heygen-avatar-6-image-to-video.md",
+        "organization": "HEYGEN",
+        "example": "https://static.atlascloud.ai/model/example/heygen-avatar-6-image-to-video.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-VIDEO",
+          "AUDIO-TO-VIDEO"
+        ],
+        "tags": [
+          "IMAGE-TO-VIDEO",
+          "AUDIO-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s9rach78wn5",
+        "familyName": "heygen-avatar-6",
+        "familyDisplayName": "HeyGen Avatar ",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.11"
+          },
+          "origin": {
+            "base_price": "0.11"
+          }
+        }
+      },
+      {
+        "uuid": "ms-cc019ba13c18",
+        "model": "heygen/avatar-6-turbo/image-to-video",
+        "type": "Video",
+        "displayName": "HeyGen Avatar 6 Turbo Image to Video",
+        "profile": "HeyGen Avatar 6 Turbo, the faster and lower-cost Avatar 6, animates a photo of a person into a 1080p talking video lip-synced to your speech audio, with an optional motion prompt. The audio sets the video length.",
+        "logo": "https://static.atlascloud.ai/model/logo/heygen-avatar-6-turbo-image-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/HEYGEN.png",
+        "background": "https://static.atlascloud.ai/model/background/heygen-avatar-6-turbo-image-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/heygen-avatar-6-turbo-image-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/heygen-avatar-6-turbo-image-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/heygen-avatar-6-turbo-image-to-video.md",
+        "organization": "HEYGEN",
+        "example": "https://static.atlascloud.ai/model/example/heygen-avatar-6-turbo-image-to-video.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-VIDEO",
+          "AUDIO-TO-VIDEO"
+        ],
+        "tags": [
+          "IMAGE-TO-VIDEO",
+          "AUDIO-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s9rach78wn5",
+        "familyName": "heygen-avatar-6",
+        "familyDisplayName": "HeyGen Avatar ",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.055"
+          },
+          "origin": {
+            "base_price": "0.055"
+          }
+        }
+      },
+      {
+        "uuid": "ms-3b6c6ce062e5",
+        "model": "heygen/avatar-6/reference-to-video",
+        "type": "Video",
+        "displayName": "HeyGen Avatar 6 Reference to Video",
+        "profile": "HeyGen Avatar 6 animates an animated or illustrated character from a reference video into a 1080p talking video lip-synced to your speech audio, with an optional reference photo of the same character. The audio sets the video length.",
+        "logo": "https://static.atlascloud.ai/model/logo/heygen-avatar-6-reference-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/HEYGEN.png",
+        "background": "https://static.atlascloud.ai/model/background/heygen-avatar-6-reference-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/heygen-avatar-6-reference-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/heygen-avatar-6-reference-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/heygen-avatar-6-reference-to-video.md",
+        "organization": "HEYGEN",
+        "example": "https://static.atlascloud.ai/model/example/heygen-avatar-6-reference-to-video.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO",
+          "AUDIO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "AUDIO-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s9rach78wn5",
+        "familyName": "heygen-avatar-6",
+        "familyDisplayName": "HeyGen Avatar ",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.11"
+          },
+          "origin": {
+            "base_price": "0.11"
+          }
+        }
+      },
+      {
+        "uuid": "ms-37552876d432",
+        "model": "heygen/avatar-6-turbo/reference-to-video",
+        "type": "Video",
+        "displayName": "HeyGen Avatar 6 Turbo Reference to Video",
+        "profile": "HeyGen Avatar 6 Turbo animates an animated or illustrated character from a reference video into a 1080p talking video lip-synced to your speech audio, with an optional reference photo. The audio sets the video length.",
+        "logo": "https://static.atlascloud.ai/model/logo/heygen-avatar-6-turbo-reference-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/HEYGEN.png",
+        "background": "https://static.atlascloud.ai/model/background/heygen-avatar-6-turbo-reference-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/heygen-avatar-6-turbo-reference-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/heygen-avatar-6-turbo-reference-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/heygen-avatar-6-turbo-reference-to-video.md",
+        "organization": "HEYGEN",
+        "example": "https://static.atlascloud.ai/model/example/heygen-avatar-6-turbo-reference-to-video.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO",
+          "AUDIO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "AUDIO-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s9rach78wn5",
+        "familyName": "heygen-avatar-6",
+        "familyDisplayName": "HeyGen Avatar ",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.055"
+          },
+          "origin": {
+            "base_price": "0.055"
+          }
+        }
+      },
+      {
         "uuid": "ms-d0543053befc",
         "model": "bria/rmbg-2.0/remove-background",
         "type": "Image",
@@ -26727,6 +26586,123 @@
           },
           "origin": {
             "base_price": "0.002"
+          }
+        }
+      },
+      {
+        "uuid": "ms-d5737ff10b03",
+        "model": "heygen/avatar-6",
+        "type": "Video",
+        "displayName": "HeyGen Avatar 6",
+        "profile": "HeyGen Avatar 6 presenter videos: pick a HeyGen avatar, give it a script or an audio track, and get HeyGen's most realistic lip-synced video in 1080p, with prompt-driven gestures, adjustable motion expressiveness, voice speed and accent, burned-in captions, backgrounds and transparent WebM output.",
+        "logo": "https://static.atlascloud.ai/model/logo/heygen-avatar-6.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/HEYGEN.png",
+        "background": "https://static.atlascloud.ai/model/background/heygen-avatar-6.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/heygen-avatar-6.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/heygen-avatar-6.json",
+        "readme": "https://static.atlascloud.ai/model/readme/heygen-avatar-6.md",
+        "organization": "HEYGEN",
+        "example": "https://static.atlascloud.ai/model/example/heygen-avatar-6.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-VIDEO",
+          "AUDIO-TO-VIDEO"
+        ],
+        "tags": [
+          "TEXT-TO-VIDEO",
+          "AUDIO-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s9rach78wn5",
+        "familyName": "heygen-avatar-6",
+        "familyDisplayName": "HeyGen Avatar ",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.11"
+          },
+          "origin": {
+            "base_price": "0.11"
+          }
+        }
+      },
+      {
+        "uuid": "ms-37f38fe588c0",
+        "model": "heygen/avatar-6-turbo",
+        "type": "Video",
+        "displayName": "HeyGen Avatar 6 Turbo",
+        "profile": "HeyGen Avatar 6 Turbo presenter videos: the faster, lower-cost Avatar 6. Pick a HeyGen avatar, give it a script or an audio track, and get a lip-synced 1080p video with prompt-driven gestures, adjustable motion expressiveness, voice speed and accent, burned-in captions, backgrounds and transparent WebM output.",
+        "logo": "https://static.atlascloud.ai/model/logo/heygen-avatar-6-turbo.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/HEYGEN.png",
+        "background": "https://static.atlascloud.ai/model/background/heygen-avatar-6-turbo.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/heygen-avatar-6-turbo.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/heygen-avatar-6-turbo.json",
+        "readme": "https://static.atlascloud.ai/model/readme/heygen-avatar-6-turbo.md",
+        "organization": "HEYGEN",
+        "example": "https://static.atlascloud.ai/model/example/heygen-avatar-6-turbo.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-VIDEO",
+          "AUDIO-TO-VIDEO"
+        ],
+        "tags": [
+          "TEXT-TO-VIDEO",
+          "AUDIO-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s9rach78wn5",
+        "familyName": "heygen-avatar-6",
+        "familyDisplayName": "HeyGen Avatar ",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.055"
+          },
+          "origin": {
+            "base_price": "0.055"
+          }
+        }
+      },
+      {
+        "uuid": "ms-9d5f8cd46520",
+        "model": "heygen/avatar-v",
+        "type": "Video",
+        "displayName": "HeyGen Avatar V",
+        "profile": "HeyGen Avatar V presenter videos: pick a HeyGen avatar, give it a script or an audio track, and get a natural lip-synced video with prompt-driven gestures, adjustable voice speed and accent, burned-in captions, backgrounds, background removal and transparent WebM output.",
+        "logo": "https://static.atlascloud.ai/model/logo/heygen-avatar-v.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/HEYGEN.png",
+        "background": "https://static.atlascloud.ai/model/background/heygen-avatar-v.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/heygen-avatar-v.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/heygen-avatar-v.json",
+        "readme": "https://static.atlascloud.ai/model/readme/heygen-avatar-v.md",
+        "organization": "HEYGEN",
+        "example": "https://static.atlascloud.ai/model/example/heygen-avatar-v.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-VIDEO",
+          "AUDIO-TO-VIDEO"
+        ],
+        "tags": [
+          "TEXT-TO-VIDEO",
+          "AUDIO-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s9rach78wn5",
+        "familyName": "heygen-avatar-6",
+        "familyDisplayName": "HeyGen Avatar ",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.132"
+          },
+          "origin": {
+            "base_price": "0.132"
           }
         }
       },
@@ -28716,45 +28692,6 @@
           "origin": {
             "base_price": "0.02",
             "unit": "1k characters"
-          }
-        }
-      },
-      {
-        "uuid": "ms-457316f7f47e",
-        "model": "heygen/avatar-5/digital-twin",
-        "type": "Video",
-        "displayName": "HeyGen Avatar V Digital Twin",
-        "profile": "HeyGen Avatar V digital twin videos: pick a stock avatar, give it a script or an audio track, and get a natural lip-synced presenter video with optional backgrounds, background removal and transparent WebM output, up to 4K.",
-        "logo": "https://static.atlascloud.ai/uploads/models/7e4189a6-7caf-430f-bffe-c285e9e164d6.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/HEYGEN.png",
-        "background": "https://static.atlascloud.ai/model/background/heygen-avatar-5-digital-twin.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/heygen-avatar-5-digital-twin.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/heygen-avatar-5-digital-twin.json",
-        "readme": "https://static.atlascloud.ai/model/readme/heygen-avatar-5-digital-twin.md",
-        "organization": "HEYGEN",
-        "example": "https://static.atlascloud.ai/model/example/heygen-avatar-5-digital-twin.json",
-        "priority": 100,
-        "categories": [
-          "TEXT-TO-VIDEO",
-          "AUDIO-TO-VIDEO"
-        ],
-        "tags": [
-          "TEXT-TO-VIDEO",
-          "AUDIO-TO-VIDEO",
-          "NEW"
-        ],
-        "familyUUID": "mf-2qur1lhjx512",
-        "familyName": "heygen-avatar-v-digital-twin",
-        "familyDisplayName": "HeyGen Avatar V Digital Twin Background Removal",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.1"
-          },
-          "origin": {
-            "base_price": "0.1"
           }
         }
       },

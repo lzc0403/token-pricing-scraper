@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02 23:39:14",
+  "generated_at": "2026-12-04 02:46:54",
   "enabled": true,
   "lookback_days": 60,
-  "scanned": 467,
-  "known_count": 225,
+  "scanned": 468,
+  "known_count": 222,
   "candidates": [
     {
       "id": "mistralai/pixtral-large-2502",
@@ -12,13 +12,13 @@
       "family": "Mistral",
       "region": "overseas",
       "created": "2026-11-20",
-      "age_days": 12,
+      "age_days": 14,
       "input_usd_per_m": 2.0,
       "output_usd_per_m": 6.0,
       "context": "128K",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 12 天 · Mistral 系候选最高价档"
+      "reason": "新上架 14 天 · Mistral 系候选最高价档"
     },
     {
       "id": "openai/gpt-6.2-astra-pro",
@@ -27,13 +27,13 @@
       "family": "OpenAI",
       "region": "overseas",
       "created": "2026-11-17",
-      "age_days": 15,
+      "age_days": 16,
       "input_usd_per_m": 8.0,
       "output_usd_per_m": 40.0,
       "context": "1.05M",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 15 天 · OpenAI 系候选最高价档"
+      "reason": "新上架 16 天 · OpenAI 系候选最高价档"
     },
     {
       "id": "qwen/qwen4-max",
@@ -42,13 +42,13 @@
       "family": "通义千问",
       "region": "domestic",
       "created": "2026-11-16",
-      "age_days": 16,
+      "age_days": 18,
       "input_usd_per_m": 1.425,
       "output_usd_per_m": 4.275,
       "context": "1M",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 16 天 · 通义千问 系候选最高价档"
+      "reason": "新上架 18 天 · 通义千问 系候选最高价档"
     },
     {
       "id": "anthropic/claude-fable-5.2",
@@ -57,13 +57,13 @@
       "family": "Anthropic",
       "region": "overseas",
       "created": "2026-11-09",
-      "age_days": 23,
+      "age_days": 24,
       "input_usd_per_m": 8.0,
       "output_usd_per_m": 40.0,
       "context": "1M",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 23 天 · Anthropic 系候选最高价档"
+      "reason": "新上架 24 天 · Anthropic 系候选最高价档"
     },
     {
       "id": "openai/gpt-6.2-sol-pro",
@@ -72,13 +72,13 @@
       "family": "OpenAI",
       "region": "overseas",
       "created": "2026-11-17",
-      "age_days": 15,
+      "age_days": 16,
       "input_usd_per_m": 2.0,
       "output_usd_per_m": 10.0,
       "context": "1.05M",
       "flagship": false,
       "registered": false,
-      "reason": "新上架 15 天 · OpenAI 系新增次级档"
+      "reason": "新上架 16 天 · OpenAI 系新增次级档"
     },
     {
       "id": "openai/gpt-6.1-terra-pro",
@@ -87,13 +87,13 @@
       "family": "OpenAI",
       "region": "overseas",
       "created": "2026-10-26",
-      "age_days": 37,
+      "age_days": 38,
       "input_usd_per_m": 1.0,
       "output_usd_per_m": 5.0,
       "context": "1.05M",
       "flagship": false,
       "registered": false,
-      "reason": "新上架 37 天 · OpenAI 系新增次级档"
+      "reason": "新上架 38 天 · OpenAI 系新增次级档"
     },
     {
       "id": "mistralai/mistral-large-4-0",
@@ -102,13 +102,13 @@
       "family": "Mistral",
       "region": "overseas",
       "created": "2026-10-06",
-      "age_days": 57,
+      "age_days": 58,
       "input_usd_per_m": 0.7,
       "output_usd_per_m": 2.1,
       "context": "1.04858M",
       "flagship": false,
       "registered": false,
-      "reason": "新上架 57 天 · Mistral 系新增次级档"
+      "reason": "新上架 58 天 · Mistral 系新增次级档"
     }
   ],
   "flagship_count": 4
