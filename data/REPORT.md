@@ -1,6 +1,6 @@
 # 大模型 Token 定价周报
 
-> 生成时间：2026-12-04 02:46:54
+> 生成时间：2026-12-05 10:03:06
 
 ## 一、目标模型跨源对照（已换算人民币）
 
@@ -24,13 +24,13 @@
 | DeepSeek V4 Pro | atlascloud | 11.76 ¥ | 23.66 ¥ | 0.13 USD | USD | 1.68 USD / 3.38 USD | 1.04858M |
 | DeepSeek V4 Pro | deepseek | 9 ¥ | 27 ¥ | 0.3 CNY | CNY | 9 CNY / 27 CNY | 1M |
 | DeepSeek V4 Pro | deepseek_us | 9.24 ¥ | 27.72 ¥ | 0.044 USD | USD | 1.32 USD / 3.96 USD | 1M |
-| DeepSeek V4 Pro | openrouter | 6.23 ¥ | 10.5483 ¥ | 0.2 USD | USD | 0.89 USD / 1.5069 USD | 1.04858M |
-| DeepSeek V4 Pro 0813 | openrouter | 1.9754 ¥ | 30.8 ¥ | 0.28 USD | USD | 0.2822 USD / 4.4 USD | 1.04858M |
+| DeepSeek V4 Pro | openrouter | 2.31966 ¥ | 10.5518 ¥ | 0.24 USD | USD | 0.33138 USD / 1.5074 USD | 1.04858M |
+| DeepSeek V4 Pro 0813 | openrouter | 0.9149 ¥ | 30.8 ¥ | 0.13 USD | USD | 0.1307 USD / 4.4 USD | 1.04858M |
 | DeepSeek V4.1 Flash | aliyun_bailian | 2 ¥ | 8 ¥ | 0.4 CNY | CNY | 2 CNY / 8 CNY | - |
 | DeepSeek V4.1 Flash | atlascloud | 2.1 ¥ | 8.4 ¥ | 0.03 USD | USD | 0.3 USD / 1.2 USD | 1.04858M |
 | DeepSeek V4.1 Flash | deepseek | 2 ¥ | 8 ¥ | 0.04 CNY | CNY | 2 CNY / 8 CNY | 1M |
 | DeepSeek V4.1 Flash | deepseek_us | 2.1 ¥ | 8.4 ¥ | 0.006 USD | USD | 0.3 USD / 1.2 USD | 1M |
-| DeepSeek V4.1 Flash | openrouter | 0.3535 ¥ | 3.36 ¥ | 0.018 USD | USD | 0.0505 USD / 0.48 USD | 1.04858M |
+| DeepSeek V4.1 Flash | openrouter | 0.3521 ¥ | 3.36 ¥ | 0.018 USD | USD | 0.0503 USD / 0.48 USD | 1.04858M |
 | Doubao Seed 2.1 Pro | atlascloud | 6.3 ¥ | 31.5 ¥ | 0.18 USD | USD | 0.9 USD / 4.5 USD | 262K |
 | Doubao Seed 2.1 Turbo | atlascloud | 3.15 ¥ | 15.75 ¥ | 0.09 USD | USD | 0.45 USD / 2.25 USD | 262K |
 | GLM-4.7 | zai | 4.2 ¥ | 15.4 ¥ | 0.11 USD | USD | 0.6 USD / 2.2 USD | - |
@@ -63,14 +63,12 @@
 | Grok 4.6 | openrouter | 14 ¥ | 42 ¥ | 0.5 USD | USD | 2 USD / 6 USD | 500K |
 | Kimi K2.6 | aliyun_bailian | 6.5 ¥ | 27 ¥ | 1.3 CNY | CNY | 6.5 CNY / 27 CNY | - |
 | Kimi K2.6 | atlascloud | 6.65 ¥ | 28 ¥ | 0.16 USD | USD | 0.95 USD / 4 USD | 262K |
-| Kimi K2.6 | openrouter | 4.55 ¥ | 23.87 ¥ | 0.15 USD | USD | 0.65 USD / 3.41 USD | 262K |
+| Kimi K2.6 | openrouter | 6.65 ¥ | 28 ¥ | 0.16 USD | USD | 0.95 USD / 4 USD | 262K |
 | Kimi K2.7 Code | aliyun_bailian | 6.5 ¥ | 27 ¥ | 1.3 CNY | CNY | 6.5 CNY / 27 CNY | - |
 | Kimi K2.7 Code | atlascloud | 6.65 ¥ | 28 ¥ | 0.16 USD | USD | 0.95 USD / 4 USD | 262K |
 | Kimi K3 | aliyun_bailian | 20 ¥ | 100 ¥ | 4 CNY | CNY | 20 CNY / 100 CNY | - |
 | Kimi K3 | atlascloud | 21 ¥ | 105 ¥ | 0.3 USD | USD | 3 USD / 15 USD | 1.04858M |
-| Kimi K3 | openrouter | 1.344 ¥ | 112 ¥ | 0.182 USD | USD | 0.192 USD / 16 USD | 1.04858M |
-| MiMo V2.5 | atlascloud | 0.98 ¥ | 1.96 ¥ | 0.003 USD | USD | 0.14 USD / 0.28 USD | 1.024M |
-| MiMo V2.5 Pro | atlascloud | 3.045 ¥ | 6.09 ¥ | 0.004 USD | USD | 0.435 USD / 0.87 USD | 1.024M |
+| Kimi K3 | openrouter | 1.344 ¥ | 111.3 ¥ | 0.182 USD | USD | 0.192 USD / 15.9 USD | 1.04858M |
 | MiniMax M2.7 | aliyun_bailian | 2.1 ¥ | 8.4 ¥ | 0.42 CNY | CNY | 2.1 CNY / 8.4 CNY | - |
 | MiniMax M3 | openrouter | 2.1 ¥ | 8.4 ¥ | 0.06 USD | USD | 0.3 USD / 1.2 USD | 1.04858M |
 | Qwen3.7 Max | aliyun | 14.4 ¥ | 43.2 ¥ | 2.88 CNY | CNY | 14.4 CNY / 43.2 CNY | - |
@@ -84,11 +82,13 @@
 
 | 模型 | 源 | 字段 | 旧值 | 新值 | 货币 |
 | --- | --- | --- | ---: | ---: | --- |
-| DeepSeek V4 Pro | openrouter | 输入 | 0.5815 | 0.89 | USD |
-| DeepSeek V4 Pro | openrouter | 输出 | 1.5239 | 1.5069 | USD |
-| DeepSeek V4 Pro 0813 | openrouter | 输入 | 0.275 | 0.2822 | USD |
-| DeepSeek V4 Pro 0813 | openrouter | 输出 | 4.3 | 4.4 | USD |
-| DeepSeek V4.1 Flash | openrouter | 输入 | 0.051 | 0.0505 | USD |
+| DeepSeek V4 Pro | openrouter | 输入 | 0.89 | 0.33138 | USD |
+| DeepSeek V4 Pro | openrouter | 输出 | 1.5069 | 1.5074 | USD |
+| DeepSeek V4 Pro 0813 | openrouter | 输入 | 0.2822 | 0.1307 | USD |
+| Kimi K2.6 | openrouter | 输入 | 0.65 | 0.95 | USD |
+| Kimi K2.6 | openrouter | 输出 | 3.41 | 4 | USD |
+| Kimi K3 | openrouter | 输出 | 16 | 15.9 | USD |
+| DeepSeek V4.1 Flash | openrouter | 输入 | 0.0505 | 0.0503 | USD |
 
 ## 三、抓取状态
 
@@ -96,15 +96,15 @@
 | --- | --- | ---: | --- |
 | openai | 成功 | 0 | 抓取 0 条 |
 | zai | 成功 | 16 | 抓取 16 条 |
-| anthropic | 成功 | 0 | 抓取 0 条 |
-| deepseek_us | 成功 | 2 | 抓取 2 条 |
 | deepseek | 成功 | 2 | 抓取 2 条 |
+| deepseek_us | 成功 | 2 | 抓取 2 条 |
 | openrouter | 成功 | 41 | 抓取 41 条 |
 | grok | 成功 | 2 | 抓取 2 条 |
+| anthropic | 成功 | 0 | 抓取 0 条 |
 | gemini | 成功 | 0 | 抓取 0 条 |
-| aliyun_bailian | 成功 | 32 | 抓取 32 条 |
-| atlascloud | 成功 | 140 | 抓取 140 条 |
+| atlascloud | 成功 | 134 | 抓取 134 条 |
 | aliyun | 成功 | 2 | 抓取 2 条 |
+| aliyun_bailian | 成功 | 33 | 抓取 33 条 |
 | aliyun_intl | 成功 | 0 | 抓取 0 条 |
 | volcengine | 成功 | 0 | 抓取 0 条 |
 | volcengine_intl | 成功 | 0 | 抓取 0 条 |
@@ -120,17 +120,21 @@
 
 ## 四、新模型雷达（待人工登记）
 
-扫描 OpenRouter 全量 468 个模型，发现 **7** 个未登记候选（疑似旗舰 **4** 个）：
+扫描 OpenRouter 全量 472 个模型，发现 **11** 个未登记候选（疑似旗舰 **7** 个）：
 
 | 模型 | 厂商 | 上架 | 距今 | 输入 $/1M | 输出 $/1M | 判定 |
 |---|---|---|---|---|---|---|
-| `mistralai/pixtral-large-2502`（Pixtral Large 2502） | Mistral | 2026-11-20 | 14 天 | $2 | $6 | 疑似旗舰 |
-| `openai/gpt-6.2-astra-pro`（GPT-6.2 Astra Pro） | OpenAI | 2026-11-17 | 16 天 | $8 | $40 | 疑似旗舰 |
-| `qwen/qwen4-max`（Qwen4 Max） | 通义千问 | 2026-11-16 | 18 天 | $1.425 | $4.275 | 疑似旗舰 |
-| `anthropic/claude-fable-5.2`（Claude Fable 5.2） | Anthropic | 2026-11-09 | 24 天 | $8 | $40 | 疑似旗舰 |
-| `openai/gpt-6.2-sol-pro`（GPT-6.2 Sol Pro） | OpenAI | 2026-11-17 | 16 天 | $2 | $10 | 新增档位 |
-| `openai/gpt-6.1-terra-pro`（GPT-6.1 Terra Pro） | OpenAI | 2026-10-26 | 38 天 | $1 | $5 | 新增档位 |
-| `mistralai/mistral-large-4-0`（Mistral Large 4） | Mistral | 2026-10-06 | 58 天 | $0.7 | $2.1 | 新增档位 |
+| `mistralai/pixtral-large-2502`（Pixtral Large 2502） | Mistral | 2026-11-20 | 15 天 | $2 | $6 | 疑似旗舰 |
+| `qwen/qwen4-max`（Qwen4 Max） | 通义千问 | 2026-11-16 | 19 天 | $1.425 | $4.275 | 疑似旗舰 |
+| `anthropic/claude-fable-5.2`（Claude Fable 5.2） | Anthropic | 2026-11-09 | 25 天 | $8 | $40 | 疑似旗舰 |
+| `anthropic/claude-mythos-5.2`（Claude Mythos 5.2） | Anthropic | 2026-11-09 | 26 天 | $8 | $40 | 疑似旗舰 |
+| `anthropic/claude-mythos-5`（Claude Mythos 5） | Anthropic | 2026-10-29 | 36 天 | $10 | $50 | 疑似旗舰 |
+| `anthropic/claude-mythos-5.1`（Claude Mythos 5.1） | Anthropic | 2026-10-29 | 36 天 | $10 | $50 | 疑似旗舰 |
+| `openai/gpt-5.6-cyber`（GPT-5.6 Cyber） | OpenAI | 2026-10-29 | 36 天 | $12.5 | $75 | 疑似旗舰 |
+| `openai/gpt-6.2-astra-pro`（GPT-6.2 Astra Pro） | OpenAI | 2026-11-17 | 17 天 | $8 | $40 | 新增档位 |
+| `openai/gpt-6.2-sol-pro`（GPT-6.2 Sol Pro） | OpenAI | 2026-11-17 | 17 天 | $2 | $10 | 新增档位 |
+| `openai/gpt-6.1-terra-pro`（GPT-6.1 Terra Pro） | OpenAI | 2026-10-26 | 39 天 | $1 | $5 | 新增档位 |
+| `mistralai/mistral-large-4-0`（Mistral Large 4） | Mistral | 2026-10-06 | 59 天 | $0.7 | $2.1 | 新增档位 |
 
 <details><summary>待登记 YAML（粘贴到 <code>config/new_models.yml</code>）</summary>
 
@@ -143,13 +147,6 @@ models:
     priority: high
     aliases: [Pixtral Large 2502, pixtral-large-2502, mistralai/pixtral-large-2502]
     note: 雷达自动发现（OpenRouter 2026-11-20 上架，$2/$6）；确认后补官网抓取/白名单并转 active
-  - canonical: GPT-6.2 Astra Pro
-    family: OpenAI
-    region: overseas
-    status: tracking
-    priority: high
-    aliases: [GPT-6.2 Astra Pro, gpt-6.2-astra-pro, openai/gpt-6.2-astra-pro]
-    note: 雷达自动发现（OpenRouter 2026-11-17 上架，$8/$40）；确认后补官网抓取/白名单并转 active
   - canonical: Qwen4 Max
     family: 通义千问
     region: domestic
@@ -164,6 +161,34 @@ models:
     priority: high
     aliases: [Claude Fable 5.2, claude-fable-5.2, anthropic/claude-fable-5.2]
     note: 雷达自动发现（OpenRouter 2026-11-09 上架，$8/$40）；确认后补官网抓取/白名单并转 active
+  - canonical: Claude Mythos 5.2
+    family: Anthropic
+    region: overseas
+    status: tracking
+    priority: high
+    aliases: [Claude Mythos 5.2, claude-mythos-5.2, anthropic/claude-mythos-5.2]
+    note: 雷达自动发现（OpenRouter 2026-11-09 上架，$8/$40）；确认后补官网抓取/白名单并转 active
+  - canonical: Claude Mythos 5
+    family: Anthropic
+    region: overseas
+    status: tracking
+    priority: high
+    aliases: [Claude Mythos 5, claude-mythos-5, anthropic/claude-mythos-5]
+    note: 雷达自动发现（OpenRouter 2026-10-29 上架，$10/$50）；确认后补官网抓取/白名单并转 active
+  - canonical: Claude Mythos 5.1
+    family: Anthropic
+    region: overseas
+    status: tracking
+    priority: high
+    aliases: [Claude Mythos 5.1, claude-mythos-5.1, anthropic/claude-mythos-5.1]
+    note: 雷达自动发现（OpenRouter 2026-10-29 上架，$10/$50）；确认后补官网抓取/白名单并转 active
+  - canonical: GPT-5.6 Cyber
+    family: OpenAI
+    region: overseas
+    status: tracking
+    priority: high
+    aliases: [GPT-5.6 Cyber, gpt-5.6-cyber, openai/gpt-5.6-cyber]
+    note: 雷达自动发现（OpenRouter 2026-10-29 上架，$12.5/$75）；确认后补官网抓取/白名单并转 active
 ```
 
 </details>

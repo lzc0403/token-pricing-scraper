@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "fetched_at": "2026-12-04T02:41:56.255453+00:00",
-  "generated_at": "2026-12-04 02:46:59",
+  "fetched_at": "2026-12-05T09:58:11.175019+00:00",
+  "generated_at": "2026-12-05 10:03:11",
   "stats": {
-    "raw_models": 468,
+    "raw_models": 472,
     "parsed": 41,
     "whitelist": 30,
     "missing_whitelist": 0,

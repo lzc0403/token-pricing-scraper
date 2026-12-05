@@ -1,9 +1,333 @@
 {
-  "fetched_at": "2026-12-04T02:41:57",
+  "fetched_at": "2026-12-05T09:58:12",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
     "data": [
+      {
+        "uuid": "ms-7k2vq9mp4x8a",
+        "model": "xiaomi/mimo-v2.6-pro",
+        "type": "Text",
+        "displayName": "MiMo V2.6 Pro",
+        "profile": "Flagship MiMo model for deep reasoning, complex coding, and autonomous task execution.",
+        "logo": "https://static.atlascloud.ai/model/avatar/xiaomi.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/XIAOMI.png",
+        "background": "https://static.atlascloud.ai/model/background/xiaomi-mimo-v2.6-pro.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/824e71b0-a19d-483c-9893-b4cb001a8d25.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/xiaomi-mimo-v2.6-pro.json",
+        "readme": "https://static.atlascloud.ai/model/readme/xiaomi-mimo-v2.6-pro.md",
+        "organization": "XIAOMI",
+        "example": "https://static.atlascloud.ai/model/example/xiaomi-mimo-v2.6-pro.json",
+        "priority": 688891,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM"
+        ],
+        "contextLength": 1048576,
+        "maxCompletionTokens": 131072,
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "type": "flat",
+            "input_price": "0.435",
+            "output_price": "0.87",
+            "cache_price": "0.004"
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "0.435",
+            "output_price": "0.87",
+            "cache_price": "0.004"
+          }
+        },
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_sampling_parameters": [
+          "temperature",
+          "top_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "stop",
+          "max_tokens"
+        ],
+        "supported_features": [
+          "json_mode",
+          "tools",
+          "reasoning"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ]
+      },
+      {
+        "uuid": "ms-2f9wj6rc8n3b",
+        "model": "xiaomi/mimo-v2.6-flash",
+        "type": "Text",
+        "displayName": "MiMo V2.6 Flash",
+        "profile": "Lightweight model optimized for instant responses, efficient inference, and high-volume tasks.",
+        "logo": "https://static.atlascloud.ai/model/avatar/xiaomi.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/XIAOMI.png",
+        "background": "https://static.atlascloud.ai/model/background/xiaomi-mimo-v2.6-flash.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/824e71b0-a19d-483c-9893-b4cb001a8d25.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/xiaomi-mimo-v2.6-flash.json",
+        "readme": "https://static.atlascloud.ai/model/readme/xiaomi-mimo-v2.6-flash.md",
+        "organization": "XIAOMI",
+        "example": "https://static.atlascloud.ai/model/example/xiaomi-mimo-v2.6-flash.json",
+        "priority": 688891,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM"
+        ],
+        "contextLength": 1048576,
+        "maxCompletionTokens": 131072,
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "type": "flat",
+            "input_price": "0.14",
+            "output_price": "0.28",
+            "cache_price": "0.003"
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "0.14",
+            "output_price": "0.28",
+            "cache_price": "0.003"
+          }
+        },
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_sampling_parameters": [
+          "temperature",
+          "top_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "stop",
+          "max_tokens"
+        ],
+        "supported_features": [
+          "json_mode",
+          "structured_outputs",
+          "tools",
+          "reasoning"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ]
+      },
+      {
+        "uuid": "ms-5h3xt8kd7p2c",
+        "model": "xiaomi/mimo-v2.6-pro-ultraspeed",
+        "type": "Text",
+        "displayName": "MiMo V2.6 Pro Ultraspeed",
+        "profile": "High-speed flagship model built for rapid reasoning, responsive coding, and real-time agents.",
+        "logo": "https://static.atlascloud.ai/model/avatar/xiaomi.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/XIAOMI.png",
+        "background": "https://static.atlascloud.ai/model/background/xiaomi-mimo-v2.6-pro-ultraspeed.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/824e71b0-a19d-483c-9893-b4cb001a8d25.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/xiaomi-mimo-v2.6-pro-ultraspeed.json",
+        "readme": "https://static.atlascloud.ai/model/readme/xiaomi-mimo-v2.6-pro-ultraspeed.md",
+        "organization": "XIAOMI",
+        "example": "https://static.atlascloud.ai/model/example/xiaomi-mimo-v2.6-pro-ultraspeed.json",
+        "priority": 688891,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM"
+        ],
+        "contextLength": 1048576,
+        "maxCompletionTokens": 131072,
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "type": "flat",
+            "input_price": "4.35",
+            "output_price": "8.7",
+            "cache_price": "0.036"
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "4.35",
+            "output_price": "8.7",
+            "cache_price": "0.036"
+          }
+        },
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_sampling_parameters": [
+          "temperature",
+          "top_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "stop",
+          "max_tokens"
+        ],
+        "supported_features": [
+          "json_mode",
+          "structured_outputs",
+          "tools",
+          "reasoning"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ]
+      },
+      {
+        "uuid": "ms-8n4yb2qv6r5d",
+        "model": "anthropic/claude-fable-5.2-aws",
+        "type": "Text",
+        "displayName": "Claude Fable 5.2 AWS",
+        "profile": "Advanced Claude model for nuanced reasoning, sophisticated coding, and autonomous agentic workflows.",
+        "logo": "https://static.atlascloud.ai/model/logo/anthropic-claude-fable-5.2-aws.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
+        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-fable-5.2-aws.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/anthropic-claude-fable-5.2-aws.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-fable-5.2-aws.json",
+        "readme": "https://static.atlascloud.ai/model/readme/anthropic-claude-fable-5.2-aws.md",
+        "organization": "ANTHROPIC",
+        "example": "https://static.atlascloud.ai/model/example/anthropic-claude-fable-5.2-aws.json",
+        "priority": 688891,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM"
+        ],
+        "contextLength": 1000000,
+        "maxCompletionTokens": 128000,
+        "display_console": false,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "type": "flat",
+            "input_price": "8",
+            "output_price": "40",
+            "cache_creation_price": "10",
+            "cache_creation_1h_price": "16",
+            "cache_price": "0.2"
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "8",
+            "output_price": "40",
+            "cache_creation_price": "10",
+            "cache_creation_1h_price": "16",
+            "cache_price": "0.2"
+          }
+        },
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ]
+      },
+      {
+        "uuid": "ms-3p7zc5mw9t4e",
+        "model": "amazon/ergo-1.0",
+        "type": "Text",
+        "displayName": "Ergo 1.0",
+        "profile": "AWS-oriented model for practical reasoning, reliable assistance, and enterprise workflows.",
+        "logo": "https://static.atlascloud.ai/uploads/models/da1bbf05-5973-43e5-b3f1-417712a95723.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/AMAZON.png",
+        "background": "https://static.atlascloud.ai/model/background/amazon-ergo-1.0.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/02acbb25-3f16-48aa-8937-df140d76b314.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/amazon-ergo-1.0.json",
+        "readme": "https://static.atlascloud.ai/model/readme/amazon-ergo-1.0.md",
+        "organization": "AMAZON",
+        "example": "https://static.atlascloud.ai/model/example/amazon-ergo-1.0.json",
+        "priority": 688891,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM"
+        ],
+        "contextLength": 1048576,
+        "maxCompletionTokens": 131072,
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "type": "flat",
+            "input_price": "1",
+            "output_price": "3",
+            "cache_price": "0.03"
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "1",
+            "output_price": "3",
+            "cache_price": "0.03"
+          }
+        },
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_sampling_parameters": [
+          "temperature",
+          "top_p",
+          "top_k",
+          "min_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "stop",
+          "seed",
+          "max_tokens",
+          "logit_bias"
+        ],
+        "supported_features": [
+          "json_mode",
+          "structured_outputs",
+          "tools",
+          "reasoning"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ]
+      },
       {
         "uuid": "ms-vsxjzt5dd1bg",
         "model": "tencent/hy4",
@@ -83,79 +407,6 @@
         ]
       },
       {
-        "uuid": "ms-hf9b6jfiqi2z",
-        "model": "google/gemini-4-neon-developer",
-        "type": "Text",
-        "displayName": "Gemini 4 Neon Developer",
-        "profile": "Flagship Gemini model for advanced reasoning, multimodal intelligence, and complex AI workloads.",
-        "logo": "https://static.atlascloud.ai/model/logo/gemini-2.5-flash-lite-enterprise.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
-        "background": "https://static.atlascloud.ai/model/background/google-gemini-4-neon-developer.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/9f98b418-5aef-4603-8775-a0906b1c9edf.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/google-gemini-4-neon-developer.json",
-        "readme": "https://static.atlascloud.ai/model/readme/google-gemini-4-neon-developer.md",
-        "organization": "GOOGLE",
-        "example": "https://static.atlascloud.ai/model/example/gemini-2.5-flash-lite-enterprise.json",
-        "priority": 398890,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT"
-        ],
-        "contextLength": 1048576,
-        "maxCompletionTokens": 65536,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "3",
-            "output_price": "15",
-            "cache_creation_price": "0.083",
-            "cache_price": "0.15"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "3",
-            "output_price": "15",
-            "cache_creation_price": "0.083",
-            "cache_price": "0.15"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "audio",
-          "pdf"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "gemini.generate",
-          "openai.chat.completions"
-        ],
-        "coreStrengths": [
-          "Preview experimental features",
-          "Performance testing capabilities",
-          "Early integration opportunities",
-          "Development feedback channel"
-        ],
-        "useCases": [
-          "Preview testing environments",
-          "Migration planning workflows",
-          "Capability exploration tasks",
-          "Release preparation activities"
-        ]
-      },
-      {
         "uuid": "ms-cjbon5oltmmi",
         "model": "google/gemini-4-hydrogen",
         "type": "Text",
@@ -205,84 +456,6 @@
             "output_price": "7.5",
             "cache_creation_price": "0.083",
             "cache_price": "0.075"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "gemini.generate",
-          "openai.chat.completions"
-        ],
-        "coreStrengths": [
-          "Preview experimental features",
-          "Performance testing capabilities",
-          "Early integration opportunities",
-          "Development feedback channel"
-        ],
-        "useCases": [
-          "Preview testing environments",
-          "Migration planning workflows",
-          "Capability exploration tasks",
-          "Release preparation activities"
-        ]
-      },
-      {
-        "uuid": "ms-jgc6m43qfucu",
-        "model": "google/gemini-4-carbon-developer",
-        "type": "Text",
-        "displayName": "Gemini 4 Carbon Developer",
-        "profile": "Flagship Gemini model for advanced reasoning, multimodal intelligence, and complex AI workloads.",
-        "logo": "https://static.atlascloud.ai/model/logo/gemini-2.5-flash-lite-enterprise.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
-        "background": "https://static.atlascloud.ai/model/background/google-gemini-4-carbon-developer.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/9f98b418-5aef-4603-8775-a0906b1c9edf.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/google-gemini-4-carbon-developer.json",
-        "readme": "https://static.atlascloud.ai/model/readme/google-gemini-4-carbon-developer.md",
-        "organization": "GOOGLE",
-        "example": "https://static.atlascloud.ai/model/example/gemini-2.5-flash-lite-enterprise.json",
-        "priority": 398890,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT"
-        ],
-        "familyUUID": "mf-2refau27ktrg",
-        "familyName": "gemini-4-carbon",
-        "familyDisplayName": "Gemini 4 Carbon",
-        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
-        "parentFamilyName": "google",
-        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
-        "contextLength": 1048576,
-        "maxCompletionTokens": 1048576,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "60",
-          "actual": {
-            "type": "flat",
-            "input_price": "2.4",
-            "output_price": "12",
-            "cache_creation_price": "0.225",
-            "cache_price": "0.12"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "0.375",
-            "cache_price": "0.2"
           }
         },
         "input_modalities": [
@@ -619,78 +792,6 @@
             "output_price": "16",
             "cache_creation_price": "0.3",
             "cache_price": "0.16"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "0.375",
-            "cache_price": "0.2"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "gemini.generate",
-          "openai.chat.completions"
-        ],
-        "coreStrengths": [
-          "Preview experimental features",
-          "Performance testing capabilities",
-          "Early integration opportunities",
-          "Development feedback channel"
-        ],
-        "useCases": [
-          "Preview testing environments",
-          "Migration planning workflows",
-          "Capability exploration tasks",
-          "Release preparation activities"
-        ]
-      },
-      {
-        "uuid": "ms-pwth8m0of5nd",
-        "model": "google/gemini-4-argon-developer",
-        "type": "Text",
-        "displayName": "Gemini 4 Argon Developer",
-        "profile": "Flagship Gemini model for advanced reasoning, multimodal intelligence, and complex AI workloads.",
-        "logo": "https://static.atlascloud.ai/model/logo/gemini-2.5-flash-lite-enterprise.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
-        "background": "https://static.atlascloud.ai/model/background/google-gemini-4-argon-developer.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/9f98b418-5aef-4603-8775-a0906b1c9edf.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/google-gemini-4-argon-developer.json",
-        "readme": "https://static.atlascloud.ai/model/readme/google-gemini-4-argon-developer.md",
-        "organization": "GOOGLE",
-        "example": "https://static.atlascloud.ai/model/example/gemini-2.5-flash-lite-enterprise.json",
-        "priority": 198890,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT"
-        ],
-        "contextLength": 1048576,
-        "maxCompletionTokens": 65536,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "60",
-          "actual": {
-            "type": "flat",
-            "input_price": "2.4",
-            "output_price": "12",
-            "cache_creation_price": "0.225",
-            "cache_price": "0.12"
           },
           "origin": {
             "type": "flat",
@@ -4578,191 +4679,6 @@
         ]
       },
       {
-        "uuid": "ms-795d715ecddc",
-        "model": "midjourney/v8.2/image-to-video",
-        "type": "Video",
-        "displayName": "Midjourney V8.2 Image-to-Video",
-        "profile": "Midjourney V8.2 animates an input image into four 5-second videos at 480p or 720p.",
-        "logo": "https://static.atlascloud.ai/uploads/models/65a6b380-69d4-4e57-b1df-d58d79298c11.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.2-image-to-video.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/d4924553-b904-4a4b-9bd2-e4dfe01319d8.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.2-image-to-video.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.2-image-to-video.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.2-image-to-video.json",
-        "priority": 90035,
-        "categories": [
-          "IMAGE-TO-VIDEO"
-        ],
-        "tags": [
-          "IMAGE-TO-VIDEO",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.086"
-          },
-          "origin": {
-            "base_price": "0.086"
-          }
-        }
-      },
-      {
-        "uuid": "ms-4b25a1e59d0c",
-        "model": "midjourney/v8.2/remove-background",
-        "type": "Image",
-        "displayName": "Midjourney V8.2 Remove Background",
-        "profile": "Midjourney automatically removes the background from an input image, returning one transparent-background result.",
-        "logo": "https://static.atlascloud.ai/uploads/models/b91299db-0b93-4ea7-80ea-6a7864932e68.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.2-remove-background.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/a42a5d6c-7cc8-49da-b698-d0653b27119a.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.2-remove-background.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.2-remove-background.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.2-remove-background.json",
-        "priority": 90035,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.086"
-          },
-          "origin": {
-            "base_price": "0.086"
-          }
-        }
-      },
-      {
-        "uuid": "ms-d767a95a6d33",
-        "model": "midjourney/v8.2/style-transfer",
-        "type": "Image",
-        "displayName": "Midjourney V8.2 Style Transfer",
-        "profile": "Midjourney retexture changes the artistic style of an input image while preserving its composition, returning four restyled results.",
-        "logo": "https://static.atlascloud.ai/uploads/models/d5c59281-b486-408d-91a7-bfc8e4fe9fe6.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.2-style-transfer.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/c131796f-f718-4270-9199-259327cff4f4.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.2-style-transfer.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.2-style-transfer.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.2-style-transfer.json",
-        "priority": 90035,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.129"
-          },
-          "origin": {
-            "base_price": "0.129"
-          }
-        }
-      },
-      {
-        "uuid": "ms-be298c3e2981",
-        "model": "midjourney/v8.2/blend",
-        "type": "Image",
-        "displayName": "Midjourney V8.2 Blend",
-        "profile": "Midjourney V8.2 blends two to five input images into four fused results, with an optional guiding prompt and native 2K HD.",
-        "logo": "https://static.atlascloud.ai/uploads/models/5d15567e-55f6-481c-9e76-6179147a5460.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.2-blend.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/7fe4f8e9-22e6-4234-b4f2-bba2f14092e1.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.2-blend.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.2-blend.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.2-blend.json",
-        "priority": 90035,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.086"
-          },
-          "origin": {
-            "base_price": "0.086"
-          }
-        }
-      },
-      {
-        "uuid": "ms-80d6823ab6da",
-        "model": "midjourney/v8.2/image-to-image",
-        "type": "Image",
-        "displayName": "Midjourney V8.2 Image-to-Image",
-        "profile": "Midjourney V8.2 re-imagines an input image guided by a text prompt, returning four variations. Supports native 2K HD, style reference, and aspect-ratio / stylize / chaos / weird controls.",
-        "logo": "https://static.atlascloud.ai/uploads/models/f910ef6c-d0a8-4321-bbb7-045aeb84f005.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.2-image-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/ceb1bdcc-3790-4eba-b4f6-a2cd783d3368.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.2-image-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.2-image-to-image.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.2-image-to-image.json",
-        "priority": 90035,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.086"
-          },
-          "origin": {
-            "base_price": "0.086"
-          }
-        }
-      },
-      {
         "uuid": "ms-sd5flash0002",
         "model": "bytedance/seedream-v5.0-flash/edit",
         "type": "Image",
@@ -6496,154 +6412,6 @@
         }
       },
       {
-        "uuid": "ms-w45nvr6xyxe1",
-        "model": "midjourney/v8.1/remove-background",
-        "type": "Image",
-        "displayName": "Midjourney V8.1 Remove Background",
-        "profile": "Midjourney automatically removes the background from an input image, returning one transparent-background result.",
-        "logo": "https://static.atlascloud.ai/model/logo/midjourney-v8.1-remove-background.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.1-remove-background.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/youchuan-v8.1-remove-background.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.1-remove-background.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.1-remove-background.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.1-remove-background.json",
-        "priority": 88900,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.086"
-          },
-          "origin": {
-            "base_price": "0.086"
-          }
-        }
-      },
-      {
-        "uuid": "ms-fr4s52xv530q",
-        "model": "midjourney/v8.1/style-transfer",
-        "type": "Image",
-        "displayName": "Midjourney V8.1 Style Transfer",
-        "profile": "Midjourney retexture changes the artistic style of an input image while preserving its composition, returning four restyled results.",
-        "logo": "https://static.atlascloud.ai/model/logo/midjourney-v8.1-style-transfer.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.1-style-transfer.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/youchuan-v8.1-style-transfer.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.1-style-transfer.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.1-style-transfer.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.1-style-transfer.json",
-        "priority": 88899,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.129"
-          },
-          "origin": {
-            "base_price": "0.129"
-          }
-        }
-      },
-      {
-        "uuid": "ms-ixctszzoextu",
-        "model": "midjourney/v8.1/blend",
-        "type": "Image",
-        "displayName": "Midjourney V8.1 Blend",
-        "profile": "Midjourney V8.1 blends two to five input images into four fused results, with an optional guiding prompt and native 2K HD.",
-        "logo": "https://static.atlascloud.ai/model/logo/midjourney-v8.1-blend.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.1-blend.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/youchuan-v8.1-blend.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.1-blend.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.1-blend.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.1-blend.json",
-        "priority": 88898,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.086"
-          },
-          "origin": {
-            "base_price": "0.086"
-          }
-        }
-      },
-      {
-        "uuid": "ms-8gcfizw7l8n5",
-        "model": "midjourney/v8.1/image-to-image",
-        "type": "Image",
-        "displayName": "Midjourney V8.1 Image-to-Image",
-        "profile": "Midjourney V8.1 re-imagines an input image guided by a text prompt, returning four variations. Supports native 2K HD, style reference, and aspect-ratio / stylize / chaos / weird controls.",
-        "logo": "https://static.atlascloud.ai/model/logo/midjourney-v8.1-image-to-image.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.1-image-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/youchuan-v8.1-image-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.1-image-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.1-image-to-image.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.1-image-to-image.json",
-        "priority": 88897,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.086"
-          },
-          "origin": {
-            "base_price": "0.086"
-          }
-        }
-      },
-      {
         "uuid": "ms-6506552b6856",
         "model": "bytedance/seed3d-v2.0/image-to-3d",
         "type": "Image",
@@ -6838,117 +6606,6 @@
         "supported_protocols": [
           "openai.chat.completions"
         ]
-      },
-      {
-        "uuid": "ms-wb2d2epta95m",
-        "model": "midjourney/v8.1/image-to-video",
-        "type": "Video",
-        "displayName": "Midjourney V8.1 Image-to-Video",
-        "profile": "Midjourney V8.1 animates an input image into four 5-second videos at 480p or 720p.",
-        "logo": "https://static.atlascloud.ai/model/logo/midjourney-v8.1-image-to-video.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.1-image-to-video.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/youchuan-v8.1-image-to-video.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.1-image-to-video.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.1-image-to-video.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.1-image-to-video.json",
-        "priority": 88893,
-        "categories": [
-          "IMAGE-TO-VIDEO"
-        ],
-        "tags": [
-          "IMAGE-TO-VIDEO",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.086"
-          },
-          "origin": {
-            "base_price": "0.086"
-          }
-        }
-      },
-      {
-        "uuid": "ms-c5mrda1tyarc",
-        "model": "midjourney/v8.1/text-to-image",
-        "type": "Image",
-        "displayName": "Midjourney V8.1 Text-to-Image",
-        "profile": "Midjourney V8.1 generates four images from a text prompt, with optional native 2K HD, a style reference, and aspect-ratio / stylize / chaos / weird controls.",
-        "logo": "https://static.atlascloud.ai/model/logo/midjourney-v8.1-text-to-image.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.1-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/youchuan-v8.1-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.1-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.1-text-to-image.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.1-text-to-image.json",
-        "priority": 88892,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2ltc5tdc9rb3",
-        "familyName": "youchuan",
-        "familyDisplayName": "Youchuan API for Native 2K Stills and Motion",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.086"
-          },
-          "origin": {
-            "base_price": "0.086"
-          }
-        }
-      },
-      {
-        "uuid": "ms-d1927ec1c0c0",
-        "model": "midjourney/v8.2/text-to-image",
-        "type": "Image",
-        "displayName": "Midjourney V8.2 Text-to-Image",
-        "profile": "Midjourney V8.2 generates four images from a text prompt, with optional native 2K HD, a style reference, and aspect-ratio / stylize / chaos / weird controls.",
-        "logo": "https://static.atlascloud.ai/uploads/models/e021cb17-3e7d-4671-8b69-45ae96204cc2.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MIDJOURNEY.png",
-        "background": "https://static.atlascloud.ai/model/background/midjourney-v8.2-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/midjourney-v8.2-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/midjourney-v8.2-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/midjourney-v8.2-text-to-image.md",
-        "organization": "MIDJOURNEY",
-        "example": "https://static.atlascloud.ai/model/example/midjourney-v8.2-text-to-image.json",
-        "priority": 88892,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2q258017s0tp",
-        "familyName": "midjourney-8.2",
-        "familyDisplayName": "Midjourney 8.2 Image and Video Creation",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.086"
-          },
-          "origin": {
-            "base_price": "0.086"
-          }
-        }
       },
       {
         "uuid": "ms-dyasv25133u6",
@@ -7187,64 +6844,6 @@
         ]
       },
       {
-        "uuid": "ms-mlq2nqf3guv1",
-        "model": "anthropic/claude-opus-4.8-aws",
-        "type": "Text",
-        "displayName": "Claude Opus 4.8 AWS",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-opus-4.8-aws.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/e23784cc-aca5-436e-b4fd-35b49f3d92c5.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-opus-4.8-aws.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 88891,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 1000000,
-        "maxCompletionTokens": 128000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
         "uuid": "ms-0lobzq8wo52c",
         "model": "dots-studio/dots-3-note-prev-free",
         "type": "Text",
@@ -7416,65 +7015,6 @@
         ]
       },
       {
-        "uuid": "ms-yvea94r2nrly",
-        "model": "anthropic/claude-fable-5",
-        "type": "Text",
-        "displayName": "Claude Fable 5",
-        "profile": "Anthropic's most capable model, built for advanced reasoning, complex workflows, deep analysis, and high-quality content generation.",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-fable-5.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/e23784cc-aca5-436e-b4fd-35b49f3d92c5.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-fable-5.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 88891,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 1000000,
-        "maxCompletionTokens": 128000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "10",
-            "output_price": "50",
-            "cache_creation_price": "12.5",
-            "cache_creation_1h_price": "20",
-            "cache_price": "1"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "10",
-            "output_price": "50",
-            "cache_creation_price": "12.5",
-            "cache_creation_1h_price": "20",
-            "cache_price": "1"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
         "uuid": "ms-mmr8qksvofp8",
         "model": "anthropic/claude-fable-5-aws",
         "type": "Text",
@@ -7525,70 +7065,6 @@
         "input_modalities": [
           "text",
           "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-y0hvtvqnlhn3",
-        "model": "anthropic/claude-opus-4.8",
-        "type": "Text",
-        "displayName": "Claude Opus 4.8",
-        "profile": "Anthropic's most capable model, built for advanced reasoning, complex workflows, deep analysis, and high-quality content generation.",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-opus-4.8.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/e23784cc-aca5-436e-b4fd-35b49f3d92c5.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-opus-4.8.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 88891,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "familyUUID": "mf-2bsnpby5v320",
-        "familyName": "anthropic",
-        "familyDisplayName": "Anthropic Claude LLM Models",
-        "parentFamilyUUID": "mf-2ll3jas614e7",
-        "parentFamilyName": "anthropic-api",
-        "parentFamilyDisplayName": "Anthropic Claude LLM API",
-        "contextLength": 1000000,
-        "maxCompletionTokens": 128000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          }
-        },
-        "input_modalities": [
-          "text"
         ],
         "output_modalities": [
           "text"
@@ -7701,14 +7177,14 @@
         "avgLatency": "0.36",
         "display_console": true,
         "price": {
-          "discount": "100",
+          "discount": "50",
           "actual": {
             "type": "flat",
-            "input_price": "1.5",
-            "output_price": "7.5",
-            "cache_creation_price": "0.083",
-            "cache_creation_1h_price": "1",
-            "cache_price": "0.15"
+            "input_price": "0.75",
+            "output_price": "3.75",
+            "cache_creation_price": "0.042",
+            "cache_creation_1h_price": "0.5",
+            "cache_price": "0.075"
           },
           "origin": {
             "type": "flat",
@@ -8017,78 +7493,6 @@
             "output_price": "7.5",
             "cache_creation_price": "0.083",
             "cache_creation_1h_price": "1",
-            "cache_price": "0.15"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "gemini.generate",
-          "openai.chat.completions"
-        ],
-        "coreStrengths": [
-          "Preview experimental features",
-          "Performance testing capabilities",
-          "Early integration opportunities",
-          "Development feedback channel"
-        ],
-        "useCases": [
-          "Preview testing environments",
-          "Migration planning workflows",
-          "Capability exploration tasks",
-          "Release preparation activities"
-        ]
-      },
-      {
-        "uuid": "ms-hl2lt4n1qz2f",
-        "model": "google/gemini-3.8-flash-developer",
-        "type": "Text",
-        "displayName": "Gemini 3.8 Flash Developer",
-        "profile": "Fast and cost-efficient multimodal model designed for high-throughput applications, real-time interactions, and everyday AI tasks.",
-        "logo": "https://static.atlascloud.ai/model/logo/gemini-2.5-flash-lite-enterprise.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
-        "background": "https://static.atlascloud.ai/model/background/google-gemini-3.8-flash-developer.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/9f98b418-5aef-4603-8775-a0906b1c9edf.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/google-gemini-3.8-flash-developer.json",
-        "readme": "https://static.atlascloud.ai/model/readme/google-gemini-3.8-flash-developer.md",
-        "organization": "GOOGLE",
-        "example": "https://static.atlascloud.ai/model/example/gemini-2.5-flash-lite-enterprise.json",
-        "priority": 88890,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT"
-        ],
-        "contextLength": 1048576,
-        "maxCompletionTokens": 65536,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "50",
-          "actual": {
-            "type": "flat",
-            "input_price": "0.75",
-            "output_price": "3.75",
-            "cache_creation_price": "0.042",
-            "cache_price": "0.075"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "1.5",
-            "output_price": "7.5",
-            "cache_creation_price": "0.083",
             "cache_price": "0.15"
           }
         },
@@ -8540,114 +7944,6 @@
             "base_price": "0.044"
           }
         }
-      },
-      {
-        "uuid": "ms-a67rve039m3m",
-        "model": "xiaomi/mimo-v2.5",
-        "type": "Text",
-        "displayName": "MiMo V2.5",
-        "profile": "Processes text, image, audio, and video to text. Delivers strong agentic performance with high token efficiency and low inference cost.",
-        "logo": "https://static.atlascloud.ai/model/avatar/xiaomi.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/XIAOMI.png",
-        "background": "https://static.atlascloud.ai/model/background/xiaomi-mimo-v2.5.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/824e71b0-a19d-483c-9893-b4cb001a8d25.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/xiaomi-mimo-v2.5.json",
-        "readme": "https://static.atlascloud.ai/model/readme/xiaomi-mimo-v2-flash.md",
-        "organization": "XIAOMI",
-        "example": "https://static.atlascloud.ai/model/example/xiaomi-mimo-v2-flash.json",
-        "priority": 66599,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "NEW"
-        ],
-        "contextLength": 1024000,
-        "maxCompletionTokens": 131072,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "0.14",
-            "output_price": "0.28",
-            "cache_price": "0.003"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.14",
-            "output_price": "0.28",
-            "cache_price": "0.003"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-z9kgmq4mnw8k",
-        "model": "xiaomi/mimo-v2.5-pro",
-        "type": "Text",
-        "displayName": "MiMo V2.5 Pro",
-        "profile": "Optimized for complex reasoning, software engineering, and long-horizon agentic tasks. Supports autonomous execution of extensive tool-calling workflows.",
-        "logo": "https://static.atlascloud.ai/model/avatar/xiaomi.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/XIAOMI.png",
-        "background": "https://static.atlascloud.ai/model/background/xiaomi-mimo-v2.5-pro.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/824e71b0-a19d-483c-9893-b4cb001a8d25.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/xiaomi-mimo-v2.5-pro.json",
-        "readme": "https://static.atlascloud.ai/model/readme/xiaomi-mimo-v2-flash.md",
-        "organization": "XIAOMI",
-        "example": "https://static.atlascloud.ai/model/example/xiaomi-mimo-v2-flash.json",
-        "priority": 66599,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "NEW"
-        ],
-        "contextLength": 1024000,
-        "maxCompletionTokens": 131072,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "0.435",
-            "output_price": "0.87",
-            "cache_price": "0.004"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.435",
-            "output_price": "0.87",
-            "cache_price": "0.004"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
       },
       {
         "uuid": "ms-bg843rh2b64q",
@@ -21809,6 +21105,85 @@
         }
       },
       {
+        "uuid": "ms-ibwhgh206esz",
+        "model": "anthropic/claude-haiku-5.5-aws",
+        "type": "Text",
+        "displayName": "Claude Haiku 5.5 AWS",
+        "profile": "",
+        "logo": "https://static.atlascloud.ai/model/logo/claude-haiku-4-5-20251001.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
+        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-haiku-5.5-aws.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/527b7c00-333a-4fb5-88b7-61886a5cbdd1.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-haiku-5.5-aws.json",
+        "readme": "https://static.atlascloud.ai/model/readme/claude-haiku-4-5-20251001.md",
+        "organization": "ANTHROPIC",
+        "example": "https://static.atlascloud.ai/model/example/claude-haiku-4-5-20251001.json",
+        "priority": 474,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM",
+          "HOT",
+          "CODE"
+        ],
+        "contextLength": 1000000,
+        "maxCompletionTokens": 128000,
+        "avgTotalTPS": "18.54",
+        "avgLatency": "0.36",
+        "display_console": false,
+        "price": {
+          "discount": "100",
+          "tiered_price": true,
+          "actual": {
+            "type": "flat",
+            "input_price": "0.1",
+            "output_price": "0.5",
+            "cache_creation_price": "0.125",
+            "cache_creation_1h_price": "0.2",
+            "cache_price": "0.01",
+            "prompt_thresholds": [
+              {
+                "threshold": 100000,
+                "input_price": "0.5",
+                "cache_creation_price": "0.625",
+                "cache_creation_1h_price": "1",
+                "cache_price": "0.05",
+                "output_price": "2.5"
+              }
+            ]
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "0.1",
+            "output_price": "0.5",
+            "cache_creation_price": "0.125",
+            "cache_creation_1h_price": "0.2",
+            "cache_price": "0.01",
+            "prompt_thresholds": [
+              {
+                "threshold": 100000,
+                "input_price": "0.5",
+                "cache_creation_price": "0.625",
+                "cache_creation_1h_price": "1",
+                "cache_price": "0.05",
+                "output_price": "2.5"
+              }
+            ]
+          }
+        },
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ]
+      },
+      {
         "uuid": "ms-eu4wmyfobbf9",
         "model": "anthropic/claude-sonnet-5.5-aws",
         "type": "Text",
@@ -22298,64 +21673,6 @@
         ]
       },
       {
-        "uuid": "ms-lmrqingbov76",
-        "model": "anthropic/claude-haiku-4.5-20251001-aws",
-        "type": "Text",
-        "displayName": "Claude Haiku 4.5 20251001 AWS",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-haiku-4-5-20251001.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-haiku-4.5-20251001-aws.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/527b7c00-333a-4fb5-88b7-61886a5cbdd1.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-haiku-4.5-20251001-aws.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-haiku-4-5-20251001.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-haiku-4-5-20251001.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 200000,
-        "maxCompletionTokens": 64000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "1",
-            "output_price": "5",
-            "cache_creation_price": "1.25",
-            "cache_creation_1h_price": "2",
-            "cache_price": "0.1"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "1",
-            "output_price": "5",
-            "cache_creation_price": "1.25",
-            "cache_creation_1h_price": "2",
-            "cache_price": "0.1"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
         "uuid": "ms-3rp0gnjx828c",
         "model": "anthropic/claude-haiku-5.5-ccmax",
         "type": "Text",
@@ -22426,65 +21743,6 @@
         },
         "input_modalities": [
           "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-y7e2vdjb2bfd",
-        "model": "anthropic/claude-opus-5",
-        "type": "Text",
-        "displayName": "Claude Opus 5",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-opus-5.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/a1cfccf3-b867-4340-8252-74abc27b6c60.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-opus-5.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 1000000,
-        "maxCompletionTokens": 128000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image"
         ],
         "output_modalities": [
           "text"
@@ -23075,85 +22333,6 @@
             "cache_creation_price": "1.25",
             "cache_creation_1h_price": "2",
             "cache_price": "0.1"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-a3b7c1d5e9f2",
-        "model": "anthropic/claude-sonnet-4.5-20250929",
-        "type": "Text",
-        "displayName": "Claude Sonnet 4.5 20250929",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-sonnet-4-5-20250929.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-sonnet-4.5-20250929.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/fe23a69a-8256-4384-b000-eca5091d3622.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-sonnet-4.5-20250929.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-sonnet-4-5-20250929.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-sonnet-4-5-20250929.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 200000,
-        "maxCompletionTokens": 64000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "tiered_price": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "3",
-            "output_price": "15",
-            "cache_creation_price": "3.75",
-            "cache_creation_1h_price": "6",
-            "cache_price": "0.3",
-            "prompt_thresholds": [
-              {
-                "threshold": 200000,
-                "input_price": "6",
-                "cache_creation_price": "7.5",
-                "cache_creation_1h_price": "12",
-                "cache_price": "0.6",
-                "output_price": "22.5"
-              }
-            ]
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "3",
-            "output_price": "15",
-            "cache_creation_price": "3.75",
-            "cache_creation_1h_price": "6",
-            "cache_price": "0.3",
-            "prompt_thresholds": [
-              {
-                "threshold": 200000,
-                "input_price": "6",
-                "cache_creation_price": "7.5",
-                "cache_creation_1h_price": "12",
-                "cache_price": "0.6",
-                "output_price": "22.5"
-              }
-            ]
           }
         },
         "input_modalities": [
@@ -26386,7 +25565,7 @@
         ],
         "familyUUID": "mf-2s9rach78wn5",
         "familyName": "heygen-avatar-6",
-        "familyDisplayName": "HeyGen Avatar ",
+        "familyDisplayName": "HeyGen Avatar 6 with Lifelike Lip Sync",
         "display_console": true,
         "price": {
           "discount": "100",
@@ -26425,7 +25604,7 @@
         ],
         "familyUUID": "mf-2s9rach78wn5",
         "familyName": "heygen-avatar-6",
-        "familyDisplayName": "HeyGen Avatar ",
+        "familyDisplayName": "HeyGen Avatar 6 with Lifelike Lip Sync",
         "display_console": true,
         "price": {
           "discount": "100",
@@ -26464,7 +25643,7 @@
         ],
         "familyUUID": "mf-2s9rach78wn5",
         "familyName": "heygen-avatar-6",
-        "familyDisplayName": "HeyGen Avatar ",
+        "familyDisplayName": "HeyGen Avatar 6 with Lifelike Lip Sync",
         "display_console": true,
         "price": {
           "discount": "100",
@@ -26503,7 +25682,7 @@
         ],
         "familyUUID": "mf-2s9rach78wn5",
         "familyName": "heygen-avatar-6",
-        "familyDisplayName": "HeyGen Avatar ",
+        "familyDisplayName": "HeyGen Avatar 6 with Lifelike Lip Sync",
         "display_console": true,
         "price": {
           "discount": "100",
@@ -26616,7 +25795,7 @@
         ],
         "familyUUID": "mf-2s9rach78wn5",
         "familyName": "heygen-avatar-6",
-        "familyDisplayName": "HeyGen Avatar ",
+        "familyDisplayName": "HeyGen Avatar 6 with Lifelike Lip Sync",
         "display_console": true,
         "price": {
           "discount": "100",
@@ -26655,7 +25834,7 @@
         ],
         "familyUUID": "mf-2s9rach78wn5",
         "familyName": "heygen-avatar-6",
-        "familyDisplayName": "HeyGen Avatar ",
+        "familyDisplayName": "HeyGen Avatar 6 with Lifelike Lip Sync",
         "display_console": true,
         "price": {
           "discount": "100",
@@ -26694,7 +25873,7 @@
         ],
         "familyUUID": "mf-2s9rach78wn5",
         "familyName": "heygen-avatar-6",
-        "familyDisplayName": "HeyGen Avatar ",
+        "familyDisplayName": "HeyGen Avatar 6 with Lifelike Lip Sync",
         "display_console": true,
         "price": {
           "discount": "100",
