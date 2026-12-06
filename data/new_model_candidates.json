@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05 10:03:06",
+  "generated_at": "2026-12-06 09:45:11",
   "enabled": true,
   "lookback_days": 60,
-  "scanned": 472,
+  "scanned": 464,
   "known_count": 221,
   "candidates": [
     {
@@ -12,13 +12,13 @@
       "family": "Mistral",
       "region": "overseas",
       "created": "2026-11-20",
-      "age_days": 15,
+      "age_days": 16,
       "input_usd_per_m": 2.0,
       "output_usd_per_m": 6.0,
       "context": "128K",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 15 天 · Mistral 系候选最高价档"
+      "reason": "新上架 16 天 · Mistral 系候选最高价档"
     },
     {
       "id": "qwen/qwen4-max",
@@ -27,32 +27,17 @@
       "family": "通义千问",
       "region": "domestic",
       "created": "2026-11-16",
-      "age_days": 19,
+      "age_days": 20,
       "input_usd_per_m": 1.425,
       "output_usd_per_m": 4.275,
       "context": "1M",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 19 天 · 通义千问 系候选最高价档"
+      "reason": "新上架 20 天 · 通义千问 系候选最高价档"
     },
     {
       "id": "anthropic/claude-fable-5.2",
       "name": "Claude Fable 5.2",
-      "provider": "anthropic",
-      "family": "Anthropic",
-      "region": "overseas",
-      "created": "2026-11-09",
-      "age_days": 25,
-      "input_usd_per_m": 8.0,
-      "output_usd_per_m": 40.0,
-      "context": "1M",
-      "flagship": true,
-      "registered": false,
-      "reason": "新上架 25 天 · Anthropic 系候选最高价档"
-    },
-    {
-      "id": "anthropic/claude-mythos-5.2",
-      "name": "Claude Mythos 5.2",
       "provider": "anthropic",
       "family": "Anthropic",
       "region": "overseas",
@@ -66,19 +51,34 @@
       "reason": "新上架 26 天 · Anthropic 系候选最高价档"
     },
     {
+      "id": "anthropic/claude-mythos-5.2",
+      "name": "Claude Mythos 5.2",
+      "provider": "anthropic",
+      "family": "Anthropic",
+      "region": "overseas",
+      "created": "2026-11-09",
+      "age_days": 27,
+      "input_usd_per_m": 8.0,
+      "output_usd_per_m": 40.0,
+      "context": "1M",
+      "flagship": true,
+      "registered": false,
+      "reason": "新上架 27 天 · Anthropic 系候选最高价档"
+    },
+    {
       "id": "anthropic/claude-mythos-5",
       "name": "Claude Mythos 5",
       "provider": "anthropic",
       "family": "Anthropic",
       "region": "overseas",
       "created": "2026-10-29",
-      "age_days": 36,
+      "age_days": 37,
       "input_usd_per_m": 10.0,
       "output_usd_per_m": 50.0,
       "context": "1M",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 36 天 · Anthropic 系候选最高价档"
+      "reason": "新上架 37 天 · Anthropic 系候选最高价档"
     },
     {
       "id": "anthropic/claude-mythos-5.1",
@@ -87,13 +87,13 @@
       "family": "Anthropic",
       "region": "overseas",
       "created": "2026-10-29",
-      "age_days": 36,
+      "age_days": 37,
       "input_usd_per_m": 10.0,
       "output_usd_per_m": 50.0,
       "context": "1M",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 36 天 · Anthropic 系候选最高价档"
+      "reason": "新上架 37 天 · Anthropic 系候选最高价档"
     },
     {
       "id": "openai/gpt-5.6-cyber",
@@ -102,13 +102,13 @@
       "family": "OpenAI",
       "region": "overseas",
       "created": "2026-10-29",
-      "age_days": 36,
+      "age_days": 37,
       "input_usd_per_m": 12.5,
       "output_usd_per_m": 75.0,
       "context": "400K",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 36 天 · OpenAI 系候选最高价档"
+      "reason": "新上架 37 天 · OpenAI 系候选最高价档"
     },
     {
       "id": "openai/gpt-6.2-astra-pro",
@@ -117,13 +117,13 @@
       "family": "OpenAI",
       "region": "overseas",
       "created": "2026-11-17",
-      "age_days": 17,
+      "age_days": 18,
       "input_usd_per_m": 8.0,
       "output_usd_per_m": 40.0,
       "context": "1.05M",
       "flagship": false,
       "registered": false,
-      "reason": "新上架 17 天 · OpenAI 系新增次级档"
+      "reason": "新上架 18 天 · OpenAI 系新增次级档"
     },
     {
       "id": "openai/gpt-6.2-sol-pro",
@@ -132,13 +132,13 @@
       "family": "OpenAI",
       "region": "overseas",
       "created": "2026-11-17",
-      "age_days": 17,
+      "age_days": 18,
       "input_usd_per_m": 2.0,
       "output_usd_per_m": 10.0,
       "context": "1.05M",
       "flagship": false,
       "registered": false,
-      "reason": "新上架 17 天 · OpenAI 系新增次级档"
+      "reason": "新上架 18 天 · OpenAI 系新增次级档"
     },
     {
       "id": "openai/gpt-6.1-terra-pro",
@@ -147,13 +147,13 @@
       "family": "OpenAI",
       "region": "overseas",
       "created": "2026-10-26",
-      "age_days": 39,
+      "age_days": 40,
       "input_usd_per_m": 1.0,
       "output_usd_per_m": 5.0,
       "context": "1.05M",
       "flagship": false,
       "registered": false,
-      "reason": "新上架 39 天 · OpenAI 系新增次级档"
+      "reason": "新上架 40 天 · OpenAI 系新增次级档"
     },
     {
       "id": "mistralai/mistral-large-4-0",
@@ -162,13 +162,13 @@
       "family": "Mistral",
       "region": "overseas",
       "created": "2026-10-06",
-      "age_days": 59,
+      "age_days": 60,
       "input_usd_per_m": 0.7,
       "output_usd_per_m": 2.1,
       "context": "1.04858M",
       "flagship": false,
       "registered": false,
-      "reason": "新上架 59 天 · Mistral 系新增次级档"
+      "reason": "新上架 60 天 · Mistral 系新增次级档"
     }
   ],
   "flagship_count": 7
