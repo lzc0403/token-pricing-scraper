@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T09:40:15",
+  "fetched_at": "2026-12-07T10:45:59",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -905,76 +905,6 @@
         "activeParameters": "40B",
         "architectureType": "Hybrid Transformer with high-sparsity MoE",
         "knowledgeCutoff": "June 2025"
-      },
-      {
-        "uuid": "ms-d58a83a791ep",
-        "model": "tencent/hy4-preview",
-        "type": "Text",
-        "displayName": "Hunyuan 4 Preview",
-        "profile": "Next-generation Hunyuan model exploring frontier reasoning, advanced agent capabilities, and complex task execution.",
-        "logo": "https://static.atlascloud.ai/uploads/models/451534c8-335e-43b1-86f3-a9ef537fec50.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/TENCENT.png",
-        "background": "https://static.atlascloud.ai/model/background/tencent-hy4-preview.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/dfd6eb5c-19af-4a04-9bfc-29328f1cc98f.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/tencent-hy4-preview.json",
-        "readme": "https://static.atlascloud.ai/model/readme/tencent-hy4-preview.md",
-        "organization": "TENCENT",
-        "example": "https://static.atlascloud.ai/model/example/tencent-hy3.json",
-        "priority": 160039,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT"
-        ],
-        "contextLength": 1048576,
-        "maxCompletionTokens": 64000,
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "0.834",
-            "output_price": "2.501",
-            "cache_price": "0.042"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.834",
-            "output_price": "2.501",
-            "cache_price": "0.042"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_sampling_parameters": [
-          "temperature",
-          "top_p",
-          "top_k",
-          "min_p",
-          "frequency_penalty",
-          "presence_penalty",
-          "repetition_penalty",
-          "seed",
-          "max_tokens",
-          "logit_bias"
-        ],
-        "supported_features": [
-          "json_mode",
-          "structured_outputs",
-          "tools",
-          "reasoning"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
       },
       {
         "uuid": "ms-jafzm1q0kvky",
@@ -1946,9 +1876,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "67",
           "actual": {
-            "base_price": "0.134"
+            "base_price": "0.112"
           },
           "origin": {
             "base_price": "0.167"
@@ -1987,9 +1917,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "67",
           "actual": {
-            "base_price": "0.134"
+            "base_price": "0.112"
           },
           "origin": {
             "base_price": "0.167"
@@ -3259,9 +3189,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "67",
           "actual": {
-            "base_price": "0.263"
+            "base_price": "0.22"
           },
           "origin": {
             "base_price": "0.329"
@@ -3653,9 +3583,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "67",
           "actual": {
-            "base_price": "0.134"
+            "base_price": "0.112"
           },
           "origin": {
             "base_price": "0.167"
@@ -9528,9 +9458,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "68",
           "actual": {
-            "base_price": "0.09"
+            "base_price": "0.076"
           },
           "origin": {
             "base_price": "0.112"
@@ -9569,9 +9499,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "68",
           "actual": {
-            "base_price": "0.09"
+            "base_price": "0.076"
           },
           "origin": {
             "base_price": "0.112"
@@ -9610,9 +9540,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "68",
           "actual": {
-            "base_price": "0.09"
+            "base_price": "0.076"
           },
           "origin": {
             "base_price": "0.112"
@@ -26044,9 +25974,9 @@
         ],
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "62",
           "actual": {
-            "base_price": "0.006",
+            "base_price": "0.005",
             "unit": "call"
           },
           "origin": {
@@ -27606,9 +27536,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "70",
           "actual": {
-            "base_price": "0.016",
+            "base_price": "0.014",
             "unit": "image"
           },
           "origin": {
@@ -27649,9 +27579,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "70",
           "actual": {
-            "base_price": "0.016",
+            "base_price": "0.014",
             "unit": "image"
           },
           "origin": {
@@ -27692,9 +27622,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "70",
           "actual": {
-            "base_price": "0.016",
+            "base_price": "0.014",
             "unit": "image"
           },
           "origin": {
@@ -27993,9 +27923,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "62",
           "actual": {
-            "base_price": "0.11",
+            "base_price": "0.097",
             "unit": "second"
           },
           "origin": {
@@ -28036,9 +27966,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "62",
           "actual": {
-            "base_price": "0.11",
+            "base_price": "0.097",
             "unit": "second"
           },
           "origin": {
@@ -28078,9 +28008,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "62",
           "actual": {
-            "base_price": "0.11",
+            "base_price": "0.097",
             "unit": "second"
           },
           "origin": {
@@ -28120,9 +28050,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "62",
           "actual": {
-            "base_price": "0.11",
+            "base_price": "0.097",
             "unit": "second"
           },
           "origin": {

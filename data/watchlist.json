@@ -141,7 +141,7 @@
     "input_rmb": 0.8,
     "output_rmb": 2.8,
     "canonical": "GLM-5.3-Flash",
-    "is_lowest_input": "yes"
+    "is_lowest_input": "no"
   },
   {
     "source": "aliyun_bailian",
@@ -856,18 +856,18 @@
   {
     "source": "openrouter",
     "model_raw": "DeepSeek V4 Pro 0813",
-    "input": 0.1307,
+    "input": 0.3,
     "output": 4.4,
-    "cache_hit": 0.13,
+    "cache_hit": 0.3,
     "cache_write": null,
     "context": "1.04858M",
     "condition": null,
     "unit": "1M tokens",
     "currency": "USD",
     "openrouter_id": "deepseek/deepseek-v4-pro-0813",
-    "openrouter_prompt_per_token": "0.0000001307",
+    "openrouter_prompt_per_token": "0.0000003",
     "openrouter_completion_per_token": "0.0000044",
-    "input_rmb": 0.9149,
+    "input_rmb": 2.1,
     "output_rmb": 30.8,
     "canonical": "DeepSeek V4 Pro 0813",
     "is_lowest_input": "yes"
@@ -913,8 +913,8 @@
   {
     "source": "openrouter",
     "model_raw": "GLM-5.3-Flash",
-    "input": 0.15,
-    "output": 0.5,
+    "input": 0.0356,
+    "output": 0.0815,
     "cache_hit": 0.03,
     "cache_write": null,
     "context": "1.04858M",
@@ -922,12 +922,12 @@
     "unit": "1M tokens",
     "currency": "USD",
     "openrouter_id": "z-ai/glm-5.3-flash",
-    "openrouter_prompt_per_token": "0.00000015",
-    "openrouter_completion_per_token": "0.0000005",
-    "input_rmb": 1.05,
-    "output_rmb": 3.5,
+    "openrouter_prompt_per_token": "0.0000000356",
+    "openrouter_completion_per_token": "0.0000000815",
+    "input_rmb": 0.2492,
+    "output_rmb": 0.5705,
     "canonical": "GLM-5.3-Flash",
-    "is_lowest_input": "no"
+    "is_lowest_input": "yes"
   },
   {
     "source": "openrouter",
