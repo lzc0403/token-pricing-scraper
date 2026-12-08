@@ -50,7 +50,7 @@ openrouter,DeepSeek V4 Pro,0.89,1.5069,0.2,,,1.04858M,,1M tokens,USD,6.23,10.548
 openrouter,DeepSeek V4 Pro 0813,0.3,4.4,0.3,,,1.04858M,,1M tokens,USD,2.1,30.8,DeepSeek V4 Pro 0813,yes
 openrouter,DeepSeek V4.1 Flash,0.0503,0.48,0.018,,,1.04858M,,1M tokens,USD,0.3521,3.36,DeepSeek V4.1 Flash,yes
 openrouter,GLM-5.3,0.0697,1.4,0.0689,,,1.04858M,,1M tokens,USD,0.4879,9.8,GLM-5.3,yes
-openrouter,GLM-5.3-Flash,0.0356,0.0815,0.03,,,1.04858M,,1M tokens,USD,0.2492,0.5705,GLM-5.3-Flash,yes
+openrouter,GLM-5.3-Flash,0.0399,0.0784,0.03,,,1.04858M,,1M tokens,USD,0.2793,0.5488,GLM-5.3-Flash,yes
 openrouter,GPT-5,1.25,10.0,0.125,,,400K,,1M tokens,USD,8.75,70.0,GPT-5,yes
 openrouter,GPT-5.5,5.0,30.0,0.5,,,1.05M,,1M tokens,USD,35.0,210.0,GPT-5.5,yes
 openrouter,GPT-5.5 Pro,30.0,180.0,,,,1.05M,,1M tokens,USD,210.0,1260.0,GPT-5.5 Pro,yes

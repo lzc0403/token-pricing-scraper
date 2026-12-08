@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 10:50:45",
+  "generated_at": "2026-12-08 12:41:30",
   "stats": {
     "total": 71,
     "suspects": 25,
@@ -72,12 +72,12 @@
       "severity": "med",
       "source": "openrouter",
       "canonical": "GLM-5.3-Flash",
-      "msg": "缓存命中价(0.03) 接近输入价(0.0356)，异常偏高",
+      "msg": "缓存命中价(0.03) 接近输入价(0.0399)，异常偏高",
       "record": {
         "source": "openrouter",
         "model_raw": "GLM-5.3-Flash",
-        "input": 0.0356,
-        "output": 0.0815,
+        "input": 0.0399,
+        "output": 0.0784,
         "cache_hit": 0.03,
         "cache_write": null,
         "context": "1.04858M",
@@ -85,10 +85,10 @@
         "unit": "1M tokens",
         "currency": "USD",
         "openrouter_id": "z-ai/glm-5.3-flash",
-        "openrouter_prompt_per_token": "0.0000000356",
-        "openrouter_completion_per_token": "0.0000000815",
-        "input_rmb": 0.2492,
-        "output_rmb": 0.5705,
+        "openrouter_prompt_per_token": "0.0000000399",
+        "openrouter_completion_per_token": "0.0000000784",
+        "input_rmb": 0.2793,
+        "output_rmb": 0.5488,
         "canonical": "GLM-5.3-Flash",
         "is_lowest_input": "yes"
       }
@@ -423,12 +423,12 @@
       "severity": "med",
       "source": "openrouter",
       "canonical": "GLM-5.3-Flash",
-      "msg": "缓存/输入比率(84%) 偏离同模型基准(20%) 超 15%，疑似缓存价缺失/估算口径不一致",
+      "msg": "缓存/输入比率(75%) 偏离同模型基准(20%) 超 15%，疑似缓存价缺失/估算口径不一致",
       "record": {
         "source": "openrouter",
         "model_raw": "GLM-5.3-Flash",
-        "input": 0.0356,
-        "output": 0.0815,
+        "input": 0.0399,
+        "output": 0.0784,
         "cache_hit": 0.03,
         "cache_write": null,
         "context": "1.04858M",
@@ -436,10 +436,10 @@
         "unit": "1M tokens",
         "currency": "USD",
         "openrouter_id": "z-ai/glm-5.3-flash",
-        "openrouter_prompt_per_token": "0.0000000356",
-        "openrouter_completion_per_token": "0.0000000815",
-        "input_rmb": 0.2492,
-        "output_rmb": 0.5705,
+        "openrouter_prompt_per_token": "0.0000000399",
+        "openrouter_completion_per_token": "0.0000000784",
+        "input_rmb": 0.2793,
+        "output_rmb": 0.5488,
         "canonical": "GLM-5.3-Flash",
         "is_lowest_input": "yes"
       }

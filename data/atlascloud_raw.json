@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T10:45:59",
+  "fetched_at": "2026-12-08T12:36:36",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -6760,118 +6760,6 @@
             "cache_creation_price": "12.5",
             "cache_creation_1h_price": "20",
             "cache_price": "0.25"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-0lobzq8wo52c",
-        "model": "dots-studio/dots-3-note-prev-free",
-        "type": "Text",
-        "displayName": "Dots 3 Note Preview",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/avatar/dots.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/DOTS.png",
-        "background": "https://static.atlascloud.ai/model/background/dots-studio-dots-3-note-prev-free.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/dots-studio-dots-3-note-prev-free.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/dots-studio-dots-3-note-prev-free.json",
-        "readme": "https://static.atlascloud.ai/model/readme/dots-studio-dots-3-note-prev-free.md",
-        "organization": "DOTS",
-        "example": "https://static.atlascloud.ai/model/example/dots-studio-dots-3-note-prev-free.json",
-        "priority": 88891,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 512000,
-        "maxCompletionTokens": 512000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "0",
-            "output_price": "0"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0",
-            "output_price": "0"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-kw26zkhsz9m5",
-        "model": "anthropic/claude-fable-5-ccmax",
-        "type": "Text",
-        "displayName": "Claude Fable 5 CC Max",
-        "profile": "Anthropic's most capable model, built for advanced reasoning, complex workflows, deep analysis, and high-quality content generation.",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-fable-5-ccmax.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/e23784cc-aca5-436e-b4fd-35b49f3d92c5.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-fable-5-ccmax.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 88891,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 1000000,
-        "maxCompletionTokens": 128000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "10",
-            "output_price": "50",
-            "cache_creation_price": "12.5",
-            "cache_creation_1h_price": "20",
-            "cache_price": "1"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "10",
-            "output_price": "50",
-            "cache_creation_price": "12.5",
-            "cache_creation_1h_price": "20",
-            "cache_price": "1"
           }
         },
         "input_modalities": [
@@ -21917,64 +21805,6 @@
         ]
       },
       {
-        "uuid": "ms-vbtre6soedtg",
-        "model": "anthropic/claude-opus-4.7-coding",
-        "type": "Text",
-        "displayName": "Claude Opus 4.7 Coding",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-opus-4.7-coding.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/96e9f2dd-8939-46f5-83a7-d0b6e2c43618.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-opus-4.7-coding.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 1000000,
-        "maxCompletionTokens": 128000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
         "uuid": "ms-4kv79mjapiqu",
         "model": "anthropic/claude-sonnet-4.6",
         "type": "Text",
@@ -22039,64 +21869,6 @@
         ]
       },
       {
-        "uuid": "ms-zt4gti23oibo",
-        "model": "anthropic/claude-sonnet-4.6-coding",
-        "type": "Text",
-        "displayName": "Claude Sonnet 4.6 Coding",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-sonnet-4-5-20250929.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-sonnet-4.6-coding.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/f8c6b58e-1e67-4373-aa4e-940e69bc294c.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-sonnet-4.6-coding.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-sonnet-4-5-20250929.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-sonnet-4-5-20250929.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 200000,
-        "maxCompletionTokens": 64000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "3",
-            "output_price": "15",
-            "cache_creation_price": "3.75",
-            "cache_creation_1h_price": "6",
-            "cache_price": "0.3"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "3",
-            "output_price": "15",
-            "cache_creation_price": "3.75",
-            "cache_creation_1h_price": "6",
-            "cache_price": "0.3"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
         "uuid": "ms-q0ccw4d736ho",
         "model": "anthropic/claude-opus-4.6",
         "type": "Text",
@@ -22108,64 +21880,6 @@
         "coverUrl": "https://static.atlascloud.ai/uploads/models/54e30990-2c90-4782-89a2-7bb27a28b0c2.png",
         "coverVideo": "",
         "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-opus-4.6.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 1000000,
-        "maxCompletionTokens": 128000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-xq8bbcwstx8j",
-        "model": "anthropic/claude-opus-4.6-coding",
-        "type": "Text",
-        "displayName": "Claude Opus 4.6 Coding",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-opus-4.6-coding.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/adf2c6bd-a596-4ab9-9db0-702452af8e79.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-opus-4.6-coding.json",
         "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
         "organization": "ANTHROPIC",
         "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
@@ -22277,64 +21991,6 @@
         ]
       },
       {
-        "uuid": "ms-rljytjbzlotm",
-        "model": "anthropic/claude-haiku-4.5-20251001-coding",
-        "type": "Text",
-        "displayName": "Claude Haiku 4.5 20251001 Coding",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-haiku-4-5-20251001.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-haiku-4.5-20251001-coding.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/0884bcc0-66da-4cec-9356-4b05970f9187.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-haiku-4.5-20251001-coding.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-haiku-4-5-20251001.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-haiku-4-5-20251001.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 200000,
-        "maxCompletionTokens": 64000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "1",
-            "output_price": "5",
-            "cache_creation_price": "1.25",
-            "cache_creation_1h_price": "2",
-            "cache_price": "0.1"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "1",
-            "output_price": "5",
-            "cache_creation_price": "1.25",
-            "cache_creation_1h_price": "2",
-            "cache_price": "0.1"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
         "uuid": "ms-u7i1w93nsi3x",
         "model": "anthropic/claude-sonnet-4.5-20250929-coding",
         "type": "Text",
@@ -22401,64 +22057,6 @@
                 "output_price": "22.5"
               }
             ]
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-ex94g5duhp76",
-        "model": "anthropic/claude-opus-4.5-20251101-coding",
-        "type": "Text",
-        "displayName": "Claude Opus 4.5 20251101 Coding",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-opus-4.5-20251101-coding.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/b5ff4c15-8f8e-4d69-a43d-d4d3f4ba5f1f.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-opus-4.5-20251101-coding.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 200000,
-        "maxCompletionTokens": 32000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "5",
-            "output_price": "25",
-            "cache_creation_price": "6.25",
-            "cache_creation_1h_price": "10",
-            "cache_price": "0.5"
           }
         },
         "input_modalities": [
@@ -24140,6 +23738,558 @@
           },
           "origin": {
             "base_price": "0.4"
+          }
+        }
+      },
+      {
+        "uuid": "ms-10a9ilh1maum",
+        "model": "alibaba/happywan-prime/video-extend",
+        "type": "Video",
+        "displayName": "HappyWan Prime Video-extend",
+        "profile": "HappyWan Prime, the speed-optimized edition of HappyWan, extends an input video forward, backward, or both ways with coherent new footage and native audio, with faster task completion.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-happywan-prime-video-extend.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-happywan-prime-video-extend.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/alibaba-happywan-prime-video-extend.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-happywan-prime-video-extend.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-happywan-prime-video-extend.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-happywan-prime-video-extend.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "VIDEO-EXTEND",
+          "NEW"
+        ],
+        "familyUUID": "mf-2se2cm5y5igj",
+        "familyName": "happywan",
+        "familyDisplayName": "HappyWan API: 45-Second Video in One Pass",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "95",
+          "actual": {
+            "base_price": "0.065",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.068",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-z079mzlunl46",
+        "model": "alibaba/happywan-prime/video-edit",
+        "type": "Video",
+        "displayName": "HappyWan Prime Video-edit",
+        "profile": "HappyWan Prime, the speed-optimized edition of HappyWan, edits an input video from text instructions (add, remove, or replace elements, restyle, relight, or rewrite dialogue) with optional reference images and audio, with faster task completion.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-happywan-prime-video-edit.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-happywan-prime-video-edit.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/alibaba-happywan-prime-video-edit.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-happywan-prime-video-edit.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-happywan-prime-video-edit.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-happywan-prime-video-edit.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2se2cm5y5igj",
+        "familyName": "happywan",
+        "familyDisplayName": "HappyWan API: 45-Second Video in One Pass",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "95",
+          "actual": {
+            "base_price": "0.065",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.068",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-sitcusgdd7oj",
+        "model": "alibaba/happywan-prime/reference-to-video",
+        "type": "Video",
+        "displayName": "HappyWan Prime Reference-to-video",
+        "profile": "HappyWan Prime, the speed-optimized edition of HappyWan, generates a video of up to 45 seconds from any mix of up to 50 reference images, 10 videos, and 10 audio clips, keeping subjects, scenes, and voices consistent with faster task completion.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-happywan-prime-reference-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-happywan-prime-reference-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/alibaba-happywan-prime-reference-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-happywan-prime-reference-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-happywan-prime-reference-to-video.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-happywan-prime-reference-to-video.json",
+        "priority": 100,
+        "categories": null,
+        "tags": [
+          "REFERENCE-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2se2cm5y5igj",
+        "familyName": "happywan",
+        "familyDisplayName": "HappyWan API: 45-Second Video in One Pass",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "95",
+          "actual": {
+            "base_price": "0.065",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.068",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-hgxud1ix8dm4",
+        "model": "alibaba/happywan-prime/image-to-video",
+        "type": "Video",
+        "displayName": "HappyWan Prime Image-to-video",
+        "profile": "HappyWan Prime, the speed-optimized edition of HappyWan, animates a first frame, a last frame, or both into a coherent video of up to 45 seconds with native audio, with the same capabilities as the standard edition and faster task completion.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-happywan-prime-image-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-happywan-prime-image-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/alibaba-happywan-prime-image-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-happywan-prime-image-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-happywan-prime-image-to-video.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-happywan-prime-image-to-video.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-VIDEO"
+        ],
+        "tags": [
+          "IMAGE-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2se2cm5y5igj",
+        "familyName": "happywan",
+        "familyDisplayName": "HappyWan API: 45-Second Video in One Pass",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "95",
+          "actual": {
+            "base_price": "0.065",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.068",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-rso16i6ybsl8",
+        "model": "alibaba/happywan-prime/text-to-video",
+        "type": "Video",
+        "displayName": "HappyWan Prime Text-to-video",
+        "profile": "HappyWan Prime, the speed-optimized edition of HappyWan, turns a text prompt into a cinematic video of up to 45 seconds with native audio, with the same capabilities as the standard edition and faster task completion.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-happywan-prime-text-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-happywan-prime-text-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/alibaba-happywan-prime-text-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-happywan-prime-text-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-happywan-prime-text-to-video.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-happywan-prime-text-to-video.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-VIDEO"
+        ],
+        "tags": [
+          "TEXT-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2se2cm5y5igj",
+        "familyName": "happywan",
+        "familyDisplayName": "HappyWan API: 45-Second Video in One Pass",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "95",
+          "actual": {
+            "base_price": "0.065",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.068",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-8fefefbf6e25",
+        "model": "vidu/q4-preview/text-to-video",
+        "type": "Video",
+        "displayName": "Vidu Q4 Preview Text-to-Video",
+        "profile": "Vidu's latest flagship video model turns a text prompt into a 4-15 second clip with native synchronized audio and automatic shot transitions, in 720p or 2K.",
+        "logo": "https://static.atlascloud.ai/model/logo/vidu-q4-preview-text-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/Vidu.png",
+        "background": "https://static.atlascloud.ai/model/background/vidu-q4-preview-text-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/vidu-q4-preview-text-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/vidu-q4-preview-text-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/vidu-q4-preview-text-to-video.md",
+        "organization": "Vidu",
+        "example": "https://static.atlascloud.ai/model/example/vidu-q4-preview-text-to-video.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-VIDEO"
+        ],
+        "tags": [
+          "TEXT-TO-VIDEO",
+          "VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sftimavwgia",
+        "familyName": "vidu-v4-preview",
+        "familyDisplayName": "Vidu Q4 Preview",
+        "parentFamilyUUID": "mf-2l7x67k34k92",
+        "parentFamilyName": "shengshu",
+        "parentFamilyDisplayName": "ShengShu Models on AtlasCloud |  Vidu",
+        "display_console": true,
+        "price": {
+          "discount": "80",
+          "actual": {
+            "base_price": "0.076",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.095",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-d84f757f4d50",
+        "model": "vidu/q4-preview/start-end-to-video",
+        "type": "Video",
+        "displayName": "Vidu Q4 Preview Start-End-to-Video",
+        "profile": "Vidu's latest flagship video model generates a 4-15 second transition between a start frame and an end frame, with native synchronized audio, in 720p or 2K.",
+        "logo": "https://static.atlascloud.ai/model/logo/vidu-q4-preview-start-end-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/Vidu.png",
+        "background": "https://static.atlascloud.ai/model/background/vidu-q4-preview-start-end-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/vidu-q4-preview-start-end-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/vidu-q4-preview-start-end-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/vidu-q4-preview-start-end-to-video.md",
+        "organization": "Vidu",
+        "example": "https://static.atlascloud.ai/model/example/vidu-q4-preview-start-end-to-video.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-VIDEO"
+        ],
+        "tags": [
+          "IMAGE-TO-VIDEO",
+          "VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sftimavwgia",
+        "familyName": "vidu-v4-preview",
+        "familyDisplayName": "Vidu Q4 Preview",
+        "parentFamilyUUID": "mf-2l7x67k34k92",
+        "parentFamilyName": "shengshu",
+        "parentFamilyDisplayName": "ShengShu Models on AtlasCloud |  Vidu",
+        "display_console": true,
+        "price": {
+          "discount": "80",
+          "actual": {
+            "base_price": "0.076",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.095",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-804f86b9b46f",
+        "model": "vidu/q4-preview/video-edit",
+        "type": "Video",
+        "displayName": "Vidu Q4 Preview Video Edit",
+        "profile": "Vidu's latest flagship video model creates a new 4-15 second clip from 1-3 reference videos and 1-9 reference images, keeping subjects consistent, with native synchronized audio, in 720p or 2K.",
+        "logo": "https://static.atlascloud.ai/model/logo/vidu-q4-preview-video-edit.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/Vidu.png",
+        "background": "https://static.atlascloud.ai/model/background/vidu-q4-preview-video-edit.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/vidu-q4-preview-video-edit.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/vidu-q4-preview-video-edit.json",
+        "readme": "https://static.atlascloud.ai/model/readme/vidu-q4-preview-video-edit.md",
+        "organization": "Vidu",
+        "example": "https://static.atlascloud.ai/model/example/vidu-q4-preview-video-edit.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sftimavwgia",
+        "familyName": "vidu-v4-preview",
+        "familyDisplayName": "Vidu Q4 Preview",
+        "parentFamilyUUID": "mf-2l7x67k34k92",
+        "parentFamilyName": "shengshu",
+        "parentFamilyDisplayName": "ShengShu Models on AtlasCloud |  Vidu",
+        "display_console": true,
+        "price": {
+          "discount": "80",
+          "actual": {
+            "base_price": "0.076",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.095",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-gt3wknau4vif",
+        "model": "alibaba/happywan/video-extend",
+        "type": "Video",
+        "displayName": "HappyWan Video-extend",
+        "profile": "HappyWan all-in-one video model: extends an input video forward, backward, or both ways with coherent new footage and native audio, adding up to 45 seconds.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-happywan-video-extend.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-happywan-video-extend.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/8f6dddda-1bd1-4a9e-b3db-22fdbec35382.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-happywan-video-extend.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-happywan-video-extend.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-happywan-video-extend.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "VIDEO-EXTEND",
+          "NEW",
+          "PREVIEW"
+        ],
+        "familyUUID": "mf-2se2cm5y5igj",
+        "familyName": "happywan",
+        "familyDisplayName": "HappyWan API: 45-Second Video in One Pass",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "90",
+          "actual": {
+            "base_price": "0.045",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.05",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-zf1txoss2urh",
+        "model": "alibaba/happywan/video-edit",
+        "type": "Video",
+        "displayName": "HappyWan Video-edit",
+        "profile": "HappyWan all-in-one video model: edits an input video from text instructions (add, remove, or change elements, restyle, relight, or rewrite dialogue) with optional reference images and audio.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-happywan-video-edit.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-happywan-video-edit.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/fe66a4aa-5133-4537-8ce9-3ad73da5f7d7.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-happywan-video-edit.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-happywan-video-edit.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-happywan-video-edit.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "NEW",
+          "PREVIEW"
+        ],
+        "familyUUID": "mf-2se2cm5y5igj",
+        "familyName": "happywan",
+        "familyDisplayName": "HappyWan API: 45-Second Video in One Pass",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "90",
+          "actual": {
+            "base_price": "0.045",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.05",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-mk0gtu5qw07d",
+        "model": "alibaba/happywan/reference-to-video",
+        "type": "Video",
+        "displayName": "HappyWan Reference-to-video",
+        "profile": "HappyWan all-in-one video model: generates videos of up to 45 seconds from any mix of up to 50 reference images, 10 videos, and 10 audio clips, keeping subjects, scenes, and voices consistent.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-happywan-reference-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-happywan-reference-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/2fca2095-8d70-477f-ad38-d5b0df5819f8.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-happywan-reference-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-happywan-reference-to-video.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-happywan-reference-to-video.json",
+        "priority": 100,
+        "categories": null,
+        "tags": [
+          "REFERENCE-TO-VIDEO",
+          "NEW",
+          "PREVIEW"
+        ],
+        "familyUUID": "mf-2se2cm5y5igj",
+        "familyName": "happywan",
+        "familyDisplayName": "HappyWan API: 45-Second Video in One Pass",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "90",
+          "actual": {
+            "base_price": "0.045",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.05",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-rni9khrmmac9",
+        "model": "alibaba/happywan/image-to-video",
+        "type": "Video",
+        "displayName": "HappyWan Image-to-video",
+        "profile": "HappyWan all-in-one video model: animates a first frame, a last frame, or both into a coherent clip of up to 45 seconds with native audio.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-happywan-image-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-happywan-image-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/74cc4252-e9c1-4317-8058-81217d32e16f.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-happywan-image-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-happywan-image-to-video.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-happywan-image-to-video.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-VIDEO"
+        ],
+        "tags": [
+          "IMAGE-TO-VIDEO",
+          "NEW",
+          "PREVIEW"
+        ],
+        "familyUUID": "mf-2se2cm5y5igj",
+        "familyName": "happywan",
+        "familyDisplayName": "HappyWan API: 45-Second Video in One Pass",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "90",
+          "actual": {
+            "base_price": "0.045",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.05",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-t7inctflgugz",
+        "model": "alibaba/happywan/text-to-video",
+        "type": "Video",
+        "displayName": "HappyWan Text-to-video",
+        "profile": "HappyWan all-in-one video model: generates cinematic videos of up to 45 seconds with native audio from a text prompt, at 480P, 720P, or 1080P with flexible aspect ratios and smart duration.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-happywan-text-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-happywan-text-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/800a54f9-983b-404b-8c6f-d299aed12e17.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-happywan-text-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-happywan-text-to-video.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-happywan-text-to-video.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-VIDEO"
+        ],
+        "tags": [
+          "TEXT-TO-VIDEO",
+          "NEW",
+          "PREVIEW"
+        ],
+        "familyUUID": "mf-2se2cm5y5igj",
+        "familyName": "happywan",
+        "familyDisplayName": "HappyWan API: 45-Second Video in One Pass",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "90",
+          "actual": {
+            "base_price": "0.045",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.05",
+            "unit": "second"
           }
         }
       },
@@ -25974,7 +26124,7 @@
         ],
         "display_console": true,
         "price": {
-          "discount": "62",
+          "discount": "58",
           "actual": {
             "base_price": "0.005",
             "unit": "call"
@@ -27923,9 +28073,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "62",
+          "discount": "58",
           "actual": {
-            "base_price": "0.097",
+            "base_price": "0.091",
             "unit": "second"
           },
           "origin": {
@@ -27966,9 +28116,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "62",
+          "discount": "58",
           "actual": {
-            "base_price": "0.097",
+            "base_price": "0.091",
             "unit": "second"
           },
           "origin": {
@@ -28008,9 +28158,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "62",
+          "discount": "58",
           "actual": {
-            "base_price": "0.097",
+            "base_price": "0.091",
             "unit": "second"
           },
           "origin": {
@@ -28050,9 +28200,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "62",
+          "discount": "58",
           "actual": {
-            "base_price": "0.097",
+            "base_price": "0.091",
             "unit": "second"
           },
           "origin": {
