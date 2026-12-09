@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T12:36:36",
+  "fetched_at": "2026-12-09T13:56:50",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -11427,12 +11427,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.2",
                 "output_price": "15"
               }
@@ -11443,12 +11447,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.2",
                 "output_price": "15"
               }
@@ -11521,12 +11529,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.2",
                 "output_price": "15"
               }
@@ -11537,12 +11549,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.2",
                 "output_price": "15"
               }
@@ -11615,12 +11631,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.2",
                 "output_price": "15"
               }
@@ -11631,12 +11651,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.2",
                 "output_price": "15"
               }
@@ -11709,12 +11733,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.2",
                 "output_price": "15"
               }
@@ -11725,12 +11753,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.2",
                 "output_price": "15"
               }
@@ -11803,12 +11835,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.2",
                 "output_price": "15"
               }
@@ -11819,12 +11855,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.2",
                 "output_price": "15"
               }
@@ -15868,12 +15908,16 @@
             "input_price": "8",
             "output_price": "40",
             "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
             "cache_price": "0.4",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "16",
                 "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
                 "cache_price": "0.8",
                 "output_price": "60"
               }
@@ -15884,12 +15928,16 @@
             "input_price": "8",
             "output_price": "40",
             "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
             "cache_price": "0.4",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "16",
                 "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
                 "cache_price": "0.8",
                 "output_price": "60"
               }
@@ -15956,12 +16004,16 @@
             "input_price": "10",
             "output_price": "50",
             "cache_creation_price": "12.5",
+            "cache_creation_30m_price": "12.5",
+            "cache_creation_12h_price": "25",
             "cache_price": "1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "20",
                 "cache_creation_price": "25",
+                "cache_creation_30m_price": "25",
+                "cache_creation_12h_price": "50",
                 "cache_price": "2",
                 "output_price": "75"
               }
@@ -15972,12 +16024,16 @@
             "input_price": "10",
             "output_price": "50",
             "cache_creation_price": "12.5",
+            "cache_creation_30m_price": "12.5",
+            "cache_creation_12h_price": "25",
             "cache_price": "1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "20",
                 "cache_creation_price": "25",
+                "cache_creation_30m_price": "25",
+                "cache_creation_12h_price": "50",
                 "cache_price": "2",
                 "output_price": "75"
               }
@@ -16044,12 +16100,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "15"
               }
@@ -16060,12 +16120,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "15"
               }
@@ -16132,12 +16196,16 @@
             "input_price": "0.1",
             "output_price": "0.5",
             "cache_creation_price": "0.125",
+            "cache_creation_30m_price": "0.125",
+            "cache_creation_12h_price": "0.25",
             "cache_price": "0.01",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "0.2",
                 "cache_creation_price": "0.25",
+                "cache_creation_30m_price": "0.25",
+                "cache_creation_12h_price": "0.5",
                 "cache_price": "0.02",
                 "output_price": "0.75"
               }
@@ -16148,12 +16216,16 @@
             "input_price": "0.1",
             "output_price": "0.5",
             "cache_creation_price": "0.125",
+            "cache_creation_30m_price": "0.125",
+            "cache_creation_12h_price": "0.25",
             "cache_price": "0.01",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "0.2",
                 "cache_creation_price": "0.25",
+                "cache_creation_30m_price": "0.25",
+                "cache_creation_12h_price": "0.5",
                 "cache_price": "0.02",
                 "output_price": "0.75"
               }
@@ -16226,12 +16298,16 @@
             "input_price": "8",
             "output_price": "40",
             "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
             "cache_price": "0.4",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "16",
                 "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
                 "cache_price": "0.8",
                 "output_price": "60"
               }
@@ -16242,12 +16318,16 @@
             "input_price": "8",
             "output_price": "40",
             "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
             "cache_price": "0.4",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "16",
                 "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
                 "cache_price": "0.8",
                 "output_price": "60"
               }
@@ -16320,12 +16400,16 @@
             "input_price": "8",
             "output_price": "40",
             "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
             "cache_price": "0.4",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "16",
                 "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
                 "cache_price": "0.8",
                 "output_price": "60"
               }
@@ -16336,12 +16420,16 @@
             "input_price": "8",
             "output_price": "40",
             "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
             "cache_price": "0.4",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "16",
                 "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
                 "cache_price": "0.8",
                 "output_price": "60"
               }
@@ -16408,12 +16496,16 @@
             "input_price": "1",
             "output_price": "5",
             "cache_creation_price": "1.25",
+            "cache_creation_30m_price": "1.25",
+            "cache_creation_12h_price": "2.5",
             "cache_price": "0.05",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "2",
                 "cache_creation_price": "2.5",
+                "cache_creation_30m_price": "2.5",
+                "cache_creation_12h_price": "5",
                 "cache_price": "0.1",
                 "output_price": "7.5"
               }
@@ -16424,12 +16516,16 @@
             "input_price": "1",
             "output_price": "5",
             "cache_creation_price": "1.25",
+            "cache_creation_30m_price": "1.25",
+            "cache_creation_12h_price": "2.5",
             "cache_price": "0.05",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "2",
                 "cache_creation_price": "2.5",
+                "cache_creation_30m_price": "2.5",
+                "cache_creation_12h_price": "5",
                 "cache_price": "0.1",
                 "output_price": "7.5"
               }
@@ -16496,12 +16592,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "15"
               }
@@ -16512,12 +16612,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "15"
               }
@@ -16584,12 +16688,16 @@
             "input_price": "5",
             "output_price": "30",
             "cache_creation_price": "6.25",
+            "cache_creation_30m_price": "6.25",
+            "cache_creation_12h_price": "12.5",
             "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "10",
                 "cache_creation_price": "12.5",
+                "cache_creation_30m_price": "12.5",
+                "cache_creation_12h_price": "25",
                 "cache_price": "1",
                 "output_price": "45"
               }
@@ -16600,12 +16708,16 @@
             "input_price": "5",
             "output_price": "30",
             "cache_creation_price": "6.25",
+            "cache_creation_30m_price": "6.25",
+            "cache_creation_12h_price": "12.5",
             "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "10",
                 "cache_creation_price": "12.5",
+                "cache_creation_30m_price": "12.5",
+                "cache_creation_12h_price": "25",
                 "cache_price": "1",
                 "output_price": "45"
               }
@@ -16672,12 +16784,16 @@
             "input_price": "10",
             "output_price": "50",
             "cache_creation_price": "12.5",
+            "cache_creation_30m_price": "12.5",
+            "cache_creation_12h_price": "25",
             "cache_price": "1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "20",
                 "cache_creation_price": "25",
+                "cache_creation_30m_price": "25",
+                "cache_creation_12h_price": "50",
                 "cache_price": "2",
                 "output_price": "75"
               }
@@ -16688,12 +16804,16 @@
             "input_price": "10",
             "output_price": "50",
             "cache_creation_price": "12.5",
+            "cache_creation_30m_price": "12.5",
+            "cache_creation_12h_price": "25",
             "cache_price": "1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "20",
                 "cache_creation_price": "25",
+                "cache_creation_30m_price": "25",
+                "cache_creation_12h_price": "50",
                 "cache_price": "2",
                 "output_price": "75"
               }
@@ -16766,12 +16886,16 @@
             "input_price": "10",
             "output_price": "50",
             "cache_creation_price": "12.5",
+            "cache_creation_30m_price": "12.5",
+            "cache_creation_12h_price": "25",
             "cache_price": "1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "20",
                 "cache_creation_price": "25",
+                "cache_creation_30m_price": "25",
+                "cache_creation_12h_price": "50",
                 "cache_price": "2",
                 "output_price": "75"
               }
@@ -16782,12 +16906,16 @@
             "input_price": "10",
             "output_price": "50",
             "cache_creation_price": "12.5",
+            "cache_creation_30m_price": "12.5",
+            "cache_creation_12h_price": "25",
             "cache_price": "1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "20",
                 "cache_creation_price": "25",
+                "cache_creation_30m_price": "25",
+                "cache_creation_12h_price": "50",
                 "cache_price": "2",
                 "output_price": "75"
               }
@@ -16860,12 +16988,16 @@
             "input_price": "0.1",
             "output_price": "0.5",
             "cache_creation_price": "0.125",
+            "cache_creation_30m_price": "0.125",
+            "cache_creation_12h_price": "0.25",
             "cache_price": "0.01",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "0.2",
                 "cache_creation_price": "0.25",
+                "cache_creation_30m_price": "0.25",
+                "cache_creation_12h_price": "0.5",
                 "cache_price": "0.02",
                 "output_price": "0.75"
               }
@@ -16876,12 +17008,16 @@
             "input_price": "0.1",
             "output_price": "0.5",
             "cache_creation_price": "0.125",
+            "cache_creation_30m_price": "0.125",
+            "cache_creation_12h_price": "0.25",
             "cache_price": "0.01",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "0.2",
                 "cache_creation_price": "0.25",
+                "cache_creation_30m_price": "0.25",
+                "cache_creation_12h_price": "0.5",
                 "cache_price": "0.02",
                 "output_price": "0.75"
               }
@@ -16954,12 +17090,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "15"
               }
@@ -16970,12 +17110,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "15"
               }
@@ -17048,12 +17192,16 @@
             "input_price": "1",
             "output_price": "5",
             "cache_creation_price": "1.25",
+            "cache_creation_30m_price": "1.25",
+            "cache_creation_12h_price": "2.5",
             "cache_price": "0.05",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "2",
                 "cache_creation_price": "2.5",
+                "cache_creation_30m_price": "2.5",
+                "cache_creation_12h_price": "5",
                 "cache_price": "0.1",
                 "output_price": "7.5"
               }
@@ -17064,12 +17212,16 @@
             "input_price": "1",
             "output_price": "5",
             "cache_creation_price": "1.25",
+            "cache_creation_30m_price": "1.25",
+            "cache_creation_12h_price": "2.5",
             "cache_price": "0.05",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "2",
                 "cache_creation_price": "2.5",
+                "cache_creation_30m_price": "2.5",
+                "cache_creation_12h_price": "5",
                 "cache_price": "0.1",
                 "output_price": "7.5"
               }
@@ -17142,12 +17294,16 @@
             "input_price": "5",
             "output_price": "30",
             "cache_creation_price": "6.25",
+            "cache_creation_30m_price": "6.25",
+            "cache_creation_12h_price": "12.5",
             "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "10",
                 "cache_creation_price": "12.5",
+                "cache_creation_30m_price": "12.5",
+                "cache_creation_12h_price": "25",
                 "cache_price": "1",
                 "output_price": "45"
               }
@@ -17158,12 +17314,16 @@
             "input_price": "5",
             "output_price": "30",
             "cache_creation_price": "6.25",
+            "cache_creation_30m_price": "6.25",
+            "cache_creation_12h_price": "12.5",
             "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "10",
                 "cache_creation_price": "12.5",
+                "cache_creation_30m_price": "12.5",
+                "cache_creation_12h_price": "25",
                 "cache_price": "1",
                 "output_price": "45"
               }
@@ -17236,12 +17396,16 @@
             "input_price": "2",
             "output_price": "12",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "18"
               }
@@ -17252,12 +17416,16 @@
             "input_price": "2",
             "output_price": "12",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "18"
               }
@@ -17330,12 +17498,16 @@
             "input_price": "0.2",
             "output_price": "1.2",
             "cache_creation_price": "0.25",
+            "cache_creation_30m_price": "0.25",
+            "cache_creation_12h_price": "0.5",
             "cache_price": "0.02",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "0.4",
                 "cache_creation_price": "0.5",
+                "cache_creation_30m_price": "0.5",
+                "cache_creation_12h_price": "1",
                 "cache_price": "0.04",
                 "output_price": "1.8"
               }
@@ -17346,12 +17518,16 @@
             "input_price": "0.2",
             "output_price": "1.2",
             "cache_creation_price": "0.25",
+            "cache_creation_30m_price": "0.25",
+            "cache_creation_12h_price": "0.5",
             "cache_price": "0.02",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "0.4",
                 "cache_creation_price": "0.5",
+                "cache_creation_30m_price": "0.5",
+                "cache_creation_12h_price": "1",
                 "cache_price": "0.04",
                 "output_price": "1.8"
               }
@@ -17418,12 +17594,16 @@
             "input_price": "5",
             "output_price": "30",
             "cache_creation_price": "6.25",
+            "cache_creation_30m_price": "6.25",
+            "cache_creation_12h_price": "12.5",
             "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "10",
                 "cache_creation_price": "12.5",
+                "cache_creation_30m_price": "12.5",
+                "cache_creation_12h_price": "25",
                 "cache_price": "1",
                 "output_price": "45"
               }
@@ -17434,12 +17614,16 @@
             "input_price": "5",
             "output_price": "30",
             "cache_creation_price": "6.25",
+            "cache_creation_30m_price": "6.25",
+            "cache_creation_12h_price": "12.5",
             "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "10",
                 "cache_creation_price": "12.5",
+                "cache_creation_30m_price": "12.5",
+                "cache_creation_12h_price": "25",
                 "cache_price": "1",
                 "output_price": "45"
               }
@@ -17512,12 +17696,16 @@
             "input_price": "10",
             "output_price": "50",
             "cache_creation_price": "12.5",
+            "cache_creation_30m_price": "12.5",
+            "cache_creation_12h_price": "25",
             "cache_price": "1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "20",
                 "cache_creation_price": "25",
+                "cache_creation_30m_price": "25",
+                "cache_creation_12h_price": "50",
                 "cache_price": "2",
                 "output_price": "75"
               }
@@ -17528,12 +17716,16 @@
             "input_price": "10",
             "output_price": "50",
             "cache_creation_price": "12.5",
+            "cache_creation_30m_price": "12.5",
+            "cache_creation_12h_price": "25",
             "cache_price": "1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "20",
                 "cache_creation_price": "25",
+                "cache_creation_30m_price": "25",
+                "cache_creation_12h_price": "50",
                 "cache_price": "2",
                 "output_price": "75"
               }
@@ -17600,12 +17792,16 @@
             "input_price": "5",
             "output_price": "30",
             "cache_creation_price": "6.25",
+            "cache_creation_30m_price": "6.25",
+            "cache_creation_12h_price": "12.5",
             "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "10",
                 "cache_creation_price": "12.5",
+                "cache_creation_30m_price": "12.5",
+                "cache_creation_12h_price": "25",
                 "cache_price": "1",
                 "output_price": "45"
               }
@@ -17616,12 +17812,16 @@
             "input_price": "5",
             "output_price": "30",
             "cache_creation_price": "6.25",
+            "cache_creation_30m_price": "6.25",
+            "cache_creation_12h_price": "12.5",
             "cache_price": "0.5",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "10",
                 "cache_creation_price": "12.5",
+                "cache_creation_30m_price": "12.5",
+                "cache_creation_12h_price": "25",
                 "cache_price": "1",
                 "output_price": "45"
               }
@@ -17694,12 +17894,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "15"
               }
@@ -17710,12 +17914,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "15"
               }
@@ -17788,12 +17996,16 @@
             "input_price": "10",
             "output_price": "50",
             "cache_creation_price": "12.5",
+            "cache_creation_30m_price": "12.5",
+            "cache_creation_12h_price": "25",
             "cache_price": "1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "20",
                 "cache_creation_price": "25",
+                "cache_creation_30m_price": "25",
+                "cache_creation_12h_price": "50",
                 "cache_price": "2",
                 "output_price": "75"
               }
@@ -17804,12 +18016,16 @@
             "input_price": "10",
             "output_price": "50",
             "cache_creation_price": "12.5",
+            "cache_creation_30m_price": "12.5",
+            "cache_creation_12h_price": "25",
             "cache_price": "1",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "20",
                 "cache_creation_price": "25",
+                "cache_creation_30m_price": "25",
+                "cache_creation_12h_price": "50",
                 "cache_price": "2",
                 "output_price": "75"
               }
@@ -17882,12 +18098,16 @@
             "input_price": "0.1",
             "output_price": "0.5",
             "cache_creation_price": "0.125",
+            "cache_creation_30m_price": "0.125",
+            "cache_creation_12h_price": "0.25",
             "cache_price": "0.01",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "0.2",
                 "cache_creation_price": "0.25",
+                "cache_creation_30m_price": "0.25",
+                "cache_creation_12h_price": "0.5",
                 "cache_price": "0.02",
                 "output_price": "0.75"
               }
@@ -17898,12 +18118,16 @@
             "input_price": "0.1",
             "output_price": "0.5",
             "cache_creation_price": "0.125",
+            "cache_creation_30m_price": "0.125",
+            "cache_creation_12h_price": "0.25",
             "cache_price": "0.01",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "0.2",
                 "cache_creation_price": "0.25",
+                "cache_creation_30m_price": "0.25",
+                "cache_creation_12h_price": "0.5",
                 "cache_price": "0.02",
                 "output_price": "0.75"
               }
@@ -17976,12 +18200,16 @@
             "input_price": "0.1",
             "output_price": "0.5",
             "cache_creation_price": "0.125",
+            "cache_creation_30m_price": "0.125",
+            "cache_creation_12h_price": "0.25",
             "cache_price": "0.01",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "0.2",
                 "cache_creation_price": "0.25",
+                "cache_creation_30m_price": "0.25",
+                "cache_creation_12h_price": "0.5",
                 "cache_price": "0.02",
                 "output_price": "0.75"
               }
@@ -17992,12 +18220,16 @@
             "input_price": "0.1",
             "output_price": "0.5",
             "cache_creation_price": "0.125",
+            "cache_creation_30m_price": "0.125",
+            "cache_creation_12h_price": "0.25",
             "cache_price": "0.01",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "0.2",
                 "cache_creation_price": "0.25",
+                "cache_creation_30m_price": "0.25",
+                "cache_creation_12h_price": "0.5",
                 "cache_price": "0.02",
                 "output_price": "0.75"
               }
@@ -18070,12 +18302,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "15"
               }
@@ -18086,12 +18322,16 @@
             "input_price": "2",
             "output_price": "10",
             "cache_creation_price": "2.5",
+            "cache_creation_30m_price": "2.5",
+            "cache_creation_12h_price": "5",
             "cache_price": "0.2",
             "prompt_thresholds": [
               {
                 "threshold": 272000,
                 "input_price": "4",
                 "cache_creation_price": "5",
+                "cache_creation_30m_price": "5",
+                "cache_creation_12h_price": "10",
                 "cache_price": "0.4",
                 "output_price": "15"
               }
@@ -21062,85 +21302,6 @@
         ]
       },
       {
-        "uuid": "ms-prprwj3besba",
-        "model": "anthropic/claude-sonnet-4.5-20250929-ccmax",
-        "type": "Text",
-        "displayName": "Claude Sonnet 4.5 20250929 CC Max",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-sonnet-4-5-20250929.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-sonnet-4.5-20250929-ccmax.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/ace4e330-6088-4027-9b6c-7e78e76821a9.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-sonnet-4.5-20250929-ccmax.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-sonnet-4-5-20250929.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-sonnet-4-5-20250929.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 200000,
-        "maxCompletionTokens": 64000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "tiered_price": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "3",
-            "output_price": "15",
-            "cache_creation_price": "3.75",
-            "cache_creation_1h_price": "6",
-            "cache_price": "0.3",
-            "prompt_thresholds": [
-              {
-                "threshold": 200000,
-                "input_price": "6",
-                "cache_creation_price": "7.5",
-                "cache_creation_1h_price": "12",
-                "cache_price": "0.6",
-                "output_price": "22.5"
-              }
-            ]
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "3",
-            "output_price": "15",
-            "cache_creation_price": "3.75",
-            "cache_creation_1h_price": "6",
-            "cache_price": "0.3",
-            "prompt_thresholds": [
-              {
-                "threshold": 200000,
-                "input_price": "6",
-                "cache_creation_price": "7.5",
-                "cache_creation_1h_price": "12",
-                "cache_price": "0.6",
-                "output_price": "22.5"
-              }
-            ]
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
         "uuid": "ms-wd4444wzhc9k",
         "model": "anthropic/claude-opus-5.5",
         "type": "Text",
@@ -21978,85 +22139,6 @@
             "cache_creation_price": "1.25",
             "cache_creation_1h_price": "2",
             "cache_price": "0.1"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-u7i1w93nsi3x",
-        "model": "anthropic/claude-sonnet-4.5-20250929-coding",
-        "type": "Text",
-        "displayName": "Claude Sonnet 4.5 20250929 Coding",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-sonnet-4-5-20250929.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-sonnet-4.5-20250929-coding.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/ace4e330-6088-4027-9b6c-7e78e76821a9.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-sonnet-4.5-20250929-coding.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-sonnet-4-5-20250929.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-sonnet-4-5-20250929.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 200000,
-        "maxCompletionTokens": 64000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "tiered_price": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "3",
-            "output_price": "15",
-            "cache_creation_price": "3.75",
-            "cache_creation_1h_price": "6",
-            "cache_price": "0.3",
-            "prompt_thresholds": [
-              {
-                "threshold": 200000,
-                "input_price": "6",
-                "cache_creation_price": "7.5",
-                "cache_creation_1h_price": "12",
-                "cache_price": "0.6",
-                "output_price": "22.5"
-              }
-            ]
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "3",
-            "output_price": "15",
-            "cache_creation_price": "3.75",
-            "cache_creation_1h_price": "6",
-            "cache_price": "0.3",
-            "prompt_thresholds": [
-              {
-                "threshold": 200000,
-                "input_price": "6",
-                "cache_creation_price": "7.5",
-                "cache_creation_1h_price": "12",
-                "cache_price": "0.6",
-                "output_price": "22.5"
-              }
-            ]
           }
         },
         "input_modalities": [
@@ -23976,7 +24058,7 @@
         ],
         "familyUUID": "mf-2sftimavwgia",
         "familyName": "vidu-v4-preview",
-        "familyDisplayName": "Vidu Q4 Preview",
+        "familyDisplayName": "Vidu Q4 Preview: Image Animation in 4K",
         "parentFamilyUUID": "mf-2l7x67k34k92",
         "parentFamilyName": "shengshu",
         "parentFamilyDisplayName": "ShengShu Models on AtlasCloud |  Vidu",
@@ -24019,7 +24101,7 @@
         ],
         "familyUUID": "mf-2sftimavwgia",
         "familyName": "vidu-v4-preview",
-        "familyDisplayName": "Vidu Q4 Preview",
+        "familyDisplayName": "Vidu Q4 Preview: Image Animation in 4K",
         "parentFamilyUUID": "mf-2l7x67k34k92",
         "parentFamilyName": "shengshu",
         "parentFamilyDisplayName": "ShengShu Models on AtlasCloud |  Vidu",
@@ -24062,7 +24144,7 @@
         ],
         "familyUUID": "mf-2sftimavwgia",
         "familyName": "vidu-v4-preview",
-        "familyDisplayName": "Vidu Q4 Preview",
+        "familyDisplayName": "Vidu Q4 Preview: Image Animation in 4K",
         "parentFamilyUUID": "mf-2l7x67k34k92",
         "parentFamilyName": "shengshu",
         "parentFamilyDisplayName": "ShengShu Models on AtlasCloud |  Vidu",
@@ -24576,9 +24658,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "100",
           "actual": {
-            "base_price": "0.14"
+            "base_price": "0.2"
           },
           "origin": {
             "base_price": "0.2"
@@ -24617,9 +24699,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "100",
           "actual": {
-            "base_price": "0.14"
+            "base_price": "0.2"
           },
           "origin": {
             "base_price": "0.2"
@@ -24658,9 +24740,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "100",
           "actual": {
-            "base_price": "0.14"
+            "base_price": "0.2"
           },
           "origin": {
             "base_price": "0.2"
@@ -24699,9 +24781,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "100",
           "actual": {
-            "base_price": "0.094"
+            "base_price": "0.135"
           },
           "origin": {
             "base_price": "0.135"
@@ -24740,9 +24822,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "100",
           "actual": {
-            "base_price": "0.094"
+            "base_price": "0.135"
           },
           "origin": {
             "base_price": "0.135"
@@ -24781,9 +24863,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "70",
+          "discount": "100",
           "actual": {
-            "base_price": "0.094"
+            "base_price": "0.135"
           },
           "origin": {
             "base_price": "0.135"
@@ -29753,126 +29835,6 @@
           },
           "origin": {
             "base_price": "0.03"
-          }
-        }
-      },
-      {
-        "uuid": "ms-e7d5d32ab056",
-        "model": "suno/chirp-v6",
-        "type": "Audio",
-        "displayName": "Suno chirp-v6",
-        "profile": "Suno V6 text-to-music via APIMart: inspiration mode (custom=false) turns a description into a song; custom mode (custom=true) uses your own lyrics, with variety and target duration controls. Async; returns 2 tracks per generation.",
-        "logo": "https://static.atlascloud.ai/model/logo/suno-chirp-v6.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/SUNO.png",
-        "background": "https://static.atlascloud.ai/model/background/suno-chirp-v6.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/suno-chirp-v6.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/suno-chirp-v6.json",
-        "readme": "https://static.atlascloud.ai/model/readme/suno-chirp-v6.md",
-        "organization": "SUNO",
-        "example": "https://static.atlascloud.ai/model/example/suno-chirp-v6.json",
-        "priority": 100,
-        "categories": [
-          "TEXT-TO-SPEECH"
-        ],
-        "tags": [
-          "TEXT-TO-SPEECH",
-          "MUSIC",
-          "TEXT_TO_MUSIC",
-          "AUDIO",
-          "NEW"
-        ],
-        "familyUUID": "mf-2md5mji8rknl",
-        "familyName": "suno-chirp",
-        "familyDisplayName": "Suno Chirp API for Full Songs with Vocals",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.132"
-          },
-          "origin": {
-            "base_price": "0.132"
-          }
-        }
-      },
-      {
-        "uuid": "ms-a7a24d4f4262",
-        "model": "suno/chirp-v6-wild",
-        "type": "Audio",
-        "displayName": "Suno chirp-v6-wild",
-        "profile": "Suno V6 Wild via APIMart: the experimental V6 variant with bolder, less conventional arrangements. Same modes and pricing as chirp-v6. Async; returns 2 tracks per generation.",
-        "logo": "https://static.atlascloud.ai/model/logo/suno-chirp-v6-wild.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/SUNO.png",
-        "background": "https://static.atlascloud.ai/model/background/suno-chirp-v6-wild.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/suno-chirp-v6-wild.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/suno-chirp-v6-wild.json",
-        "readme": "https://static.atlascloud.ai/model/readme/suno-chirp-v6-wild.md",
-        "organization": "SUNO",
-        "example": "https://static.atlascloud.ai/model/example/suno-chirp-v6-wild.json",
-        "priority": 100,
-        "categories": [
-          "TEXT-TO-SPEECH"
-        ],
-        "tags": [
-          "TEXT-TO-SPEECH",
-          "MUSIC",
-          "TEXT_TO_MUSIC",
-          "AUDIO",
-          "NEW"
-        ],
-        "familyUUID": "mf-2md5mji8rknl",
-        "familyName": "suno-chirp",
-        "familyDisplayName": "Suno Chirp API for Full Songs with Vocals",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.132"
-          },
-          "origin": {
-            "base_price": "0.132"
-          }
-        }
-      },
-      {
-        "uuid": "ms-895d47b27c28",
-        "model": "suno/chirp-v6-mini",
-        "type": "Audio",
-        "displayName": "Suno chirp-v6-mini",
-        "profile": "Suno V6 Mini via APIMart: the lighter, faster V6 variant for drafts and short clips. Same modes and pricing as chirp-v6. Async; returns 2 tracks per generation.",
-        "logo": "https://static.atlascloud.ai/model/logo/suno-chirp-v6-mini.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/SUNO.png",
-        "background": "https://static.atlascloud.ai/model/background/suno-chirp-v6-mini.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/suno-chirp-v6-mini.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/suno-chirp-v6-mini.json",
-        "readme": "https://static.atlascloud.ai/model/readme/suno-chirp-v6-mini.md",
-        "organization": "SUNO",
-        "example": "https://static.atlascloud.ai/model/example/suno-chirp-v6-mini.json",
-        "priority": 100,
-        "categories": [
-          "TEXT-TO-SPEECH"
-        ],
-        "tags": [
-          "TEXT-TO-SPEECH",
-          "MUSIC",
-          "TEXT_TO_MUSIC",
-          "AUDIO",
-          "NEW"
-        ],
-        "familyUUID": "mf-2md5mji8rknl",
-        "familyName": "suno-chirp",
-        "familyDisplayName": "Suno Chirp API for Full Songs with Vocals",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.132"
-          },
-          "origin": {
-            "base_price": "0.132"
           }
         }
       },
