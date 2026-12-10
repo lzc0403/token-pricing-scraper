@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T13:56:50",
+  "fetched_at": "2026-12-10T16:09:31",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -6597,65 +6597,6 @@
         ]
       },
       {
-        "uuid": "ms-w78is4l1a7mr",
-        "model": "anthropic/claude-fable-5.1",
-        "type": "Text",
-        "displayName": "Claude Fable 5.1",
-        "profile": "Anthropic's most capable model, built for advanced reasoning, complex workflows, deep analysis, and high-quality content generation.",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-fable-5.1.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/e23784cc-aca5-436e-b4fd-35b49f3d92c5.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-fable-5.1.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 88891,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 1000000,
-        "maxCompletionTokens": 128000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "10",
-            "output_price": "50",
-            "cache_creation_price": "12.5",
-            "cache_creation_1h_price": "20",
-            "cache_price": "0.25"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "10",
-            "output_price": "50",
-            "cache_creation_price": "12.5",
-            "cache_creation_1h_price": "20",
-            "cache_price": "0.25"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
         "uuid": "ms-n138h5viye7z",
         "model": "anthropic/claude-fable-5.1-ccmax",
         "type": "Text",
@@ -6715,65 +6656,6 @@
         ]
       },
       {
-        "uuid": "ms-ubi20b1fbvv2",
-        "model": "anthropic/claude-fable-5.1-z",
-        "type": "Text",
-        "displayName": "Claude Fable 5.1 Z",
-        "profile": "Anthropic's most capable model, built for advanced reasoning, complex workflows, deep analysis, and high-quality content generation.",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-fable-5.1-z.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/e23784cc-aca5-436e-b4fd-35b49f3d92c5.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-fable-5.1-z.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 88891,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 1000000,
-        "maxCompletionTokens": 128000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "10",
-            "output_price": "50",
-            "cache_creation_price": "12.5",
-            "cache_creation_1h_price": "20",
-            "cache_price": "0.25"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "10",
-            "output_price": "50",
-            "cache_creation_price": "12.5",
-            "cache_creation_1h_price": "20",
-            "cache_price": "0.25"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
         "uuid": "ms-l00216cwl0mz",
         "model": "anthropic/claude-fable-5-z",
         "type": "Text",
@@ -6785,65 +6667,6 @@
         "coverUrl": "https://static.atlascloud.ai/uploads/models/e23784cc-aca5-436e-b4fd-35b49f3d92c5.png",
         "coverVideo": "",
         "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-fable-5-z.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
-        "priority": 88891,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "contextLength": 1000000,
-        "maxCompletionTokens": 128000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "10",
-            "output_price": "50",
-            "cache_creation_price": "12.5",
-            "cache_creation_1h_price": "20",
-            "cache_price": "1"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "10",
-            "output_price": "50",
-            "cache_creation_price": "12.5",
-            "cache_creation_1h_price": "20",
-            "cache_price": "1"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-mmr8qksvofp8",
-        "model": "anthropic/claude-fable-5-aws",
-        "type": "Text",
-        "displayName": "Claude Fable 5 AWS",
-        "profile": "Anthropic's most capable model, built for advanced reasoning, complex workflows, deep analysis, and high-quality content generation.",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-opus-4-20250514.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-fable-5-aws.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/e23784cc-aca5-436e-b4fd-35b49f3d92c5.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-fable-5-aws.json",
         "readme": "https://static.atlascloud.ai/model/readme/claude-opus-4-20250514.md",
         "organization": "ANTHROPIC",
         "example": "https://static.atlascloud.ai/model/example/claude-opus-4-20250514.json",
@@ -7686,80 +7509,6 @@
           },
           "origin": {
             "base_price": "0.15"
-          }
-        }
-      },
-      {
-        "uuid": "ms-c353f848de81",
-        "model": "nvidia/cosmos-3-super/image-to-video",
-        "type": "Video",
-        "displayName": "Nvidia Cosmos 3 Super Image-to-Video",
-        "profile": "Cosmos3 is a collection of Omnimodal world models capable of generating dynamic, high-quality video, image, audio, and action commands from combinations of text, image, video, and action trajectory inputs.",
-        "logo": "https://static.atlascloud.ai/uploads/models/fc3b8b8b-04f6-443c-9047-70f92e823f92.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/.png",
-        "background": "https://static.atlascloud.ai/model/background/nvidia-cosmos-3-super-image-to-video.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/nvidia-cosmos-3-super-image-to-video.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/nvidia-cosmos-3-super-image-to-video.json",
-        "readme": "https://static.atlascloud.ai/model/readme/nvidia-cosmos-3-super-image-to-video.md",
-        "organization": "",
-        "example": "https://static.atlascloud.ai/model/example/nvidia-cosmos-3-super-image-to-video.json",
-        "priority": 80000,
-        "categories": [
-          "IMAGE-TO-VIDEO"
-        ],
-        "tags": [
-          "IMAGE-TO-VIDEO",
-          "NEW"
-        ],
-        "familyUUID": "mf-2mg02j6xc8e9",
-        "familyName": "nvidia-cosmos",
-        "familyDisplayName": "Nvidia Cosmos API",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.055"
-          },
-          "origin": {
-            "base_price": "0.055"
-          }
-        }
-      },
-      {
-        "uuid": "ms-e266db0e2c6b",
-        "model": "nvidia/cosmos-3-super/text-to-image",
-        "type": "Image",
-        "displayName": "Nvidia Cosmos 3 Super Text-to-Image",
-        "profile": "Cosmos3 is a collection of Omnimodal world models capable of generating dynamic, high-quality video, image, audio, and action commands from combinations of text, image, video, and action trajectory inputs.",
-        "logo": "https://static.atlascloud.ai/uploads/models/52400d95-bf61-46a7-9e9a-764cf0e2e58f.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/.png",
-        "background": "https://static.atlascloud.ai/model/background/nvidia-cosmos-3-super-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/nvidia-cosmos-3-super-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/nvidia-cosmos-3-super-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/nvidia-cosmos-3-super-text-to-image.md",
-        "organization": "",
-        "example": "https://static.atlascloud.ai/model/example/nvidia-cosmos-3-super-text-to-image.json",
-        "priority": 80000,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2mg02j6xc8e9",
-        "familyName": "nvidia-cosmos",
-        "familyDisplayName": "Nvidia Cosmos API",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.044"
-          },
-          "origin": {
-            "base_price": "0.044"
           }
         }
       },
@@ -23824,6 +23573,346 @@
         }
       },
       {
+        "uuid": "ms-atwip4ffp9kf",
+        "model": "google/nano-banana-3/dense-perception",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Dense Perception",
+        "profile": "Google's Nano Banana 3 turns one image into a pixel-aligned instance segmentation, metric depth or surface normal map for compositing, relighting, AR, 3D effects and dataset labeling, without a separate specialist model.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-dense-perception.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-dense-perception.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-dense-perception.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-dense-perception.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-dense-perception.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-dense-perception.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.034",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-k7r2msbfgx99",
+        "model": "google/nano-banana-3/segmentation",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Segmentation",
+        "profile": "Google's Nano Banana 3 isolates up to 100 objects you name or mark in an image and returns each one as a separate transparent RGBA cutout, kept at its original position or centered on the canvas.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-segmentation.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-segmentation.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-segmentation.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-segmentation.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-segmentation.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-segmentation.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.034",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-eb3hxulflsbj",
+        "model": "google/nano-banana-3/layer-decomposition",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Layer Decomposition",
+        "profile": "Google's Nano Banana 3 splits one flat image into 3-6 layers, an inpainted background plus transparent PNG layers kept at their original position and scale, so you can move, remove, restyle or recombine elements without regenerating the scene.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-layer-decomposition.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-layer-decomposition.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-layer-decomposition.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-layer-decomposition.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-layer-decomposition.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-layer-decomposition.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.034",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-e3nxtgc3hvw2",
+        "model": "google/nano-banana-3/svg-layering",
+        "type": "Image",
+        "displayName": "Nano Banana 3 SVG Layering",
+        "profile": "Google's Nano Banana 3 generates a poster, banner, logo or social post from a prompt and optional reference images as an editable layered SVG, with separate image layers and live, editable text, plus a flattened PNG preview.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-svg-layering.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-svg-layering.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-svg-layering.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-svg-layering.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-svg-layering.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-svg-layering.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-IMAGE"
+        ],
+        "tags": [
+          "TEXT-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.034",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-l975uqh50qil",
+        "model": "google/nano-banana-3/upscale",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Upscale",
+        "profile": "Google's Nano Banana 3 uses its dedicated upscale mode to take 1-14 existing images to 2K, 4K or 8K without a prompt, keeping each image's aspect ratio and returning one upscaled output per input.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-upscale.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-upscale.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-upscale.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-upscale.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-upscale.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-upscale.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "UPSCALE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.05",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.05",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-60p78jtac8we",
+        "model": "google/nano-banana-3/reference-to-image",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Reference-to-Image",
+        "profile": "Google's Nano Banana 3 creates a new 1K-8K image from a prompt plus any mix of up to 14 reference images, 10 video clips and 10 PDF documents, turning videos into thumbnails and posters, reports into infographics, and reference characters and styles into new artwork.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-reference-to-image.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-reference-to-image.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-reference-to-image.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-reference-to-image.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-reference-to-image.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-reference-to-image.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.034",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-9840pse0hbo2",
+        "model": "google/nano-banana-3/edit",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Edit",
+        "profile": "Google's Nano Banana 3 edits 1-14 input images from a natural-language instruction, changing only the region you pick by name, doodle or hard mask while the rest of the scene stays intact, with exact hex colors, font-guided text, transparent cutouts, 1K-8K output and consistency for up to 4 characters and 10 objects.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-edit.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-edit.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-edit.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-edit.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-edit.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-edit.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.034",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-6nse6kb8mlq0",
+        "model": "google/nano-banana-3/text-to-image",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Text-to-Image",
+        "profile": "Google's Nano Banana 3, Google DeepMind's most precise image model yet, turns a text prompt into a 1K-8K image in 14 aspect ratios, with legible quoted text, exact hex colors, font-guided typography, native transparent backgrounds, always-on adjustable thinking and optional Google Web and Image Search grounding.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-text-to-image.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-text-to-image.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-text-to-image.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-text-to-image.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-text-to-image.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-text-to-image.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-IMAGE"
+        ],
+        "tags": [
+          "TEXT-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.034",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
         "uuid": "ms-10a9ilh1maum",
         "model": "alibaba/happywan-prime/video-extend",
         "type": "Video",
@@ -30690,80 +30779,6 @@
           },
           "origin": {
             "base_price": "0.025"
-          }
-        }
-      },
-      {
-        "uuid": "ms-3d6b4585aa3c",
-        "model": "hidream-o1-1.5/text-to-image",
-        "type": "Image",
-        "displayName": "HiDream O1 1.5 Text-to-Image",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/uploads/models/f041f210-809a-4dff-b478-9e6ca1f72c01.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/OTHER.png",
-        "background": "https://static.atlascloud.ai/model/background/hidream-o1-1.5-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/hidream-o1-1.5-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/hidream-o1-1.5-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/hidream-o1-1.5-text-to-image.md",
-        "organization": "OTHER",
-        "example": "https://static.atlascloud.ai/model/example/hidream-o1-1.5-text-to-image.json",
-        "priority": 100,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2gci2b7korjw",
-        "familyName": "hidream",
-        "familyDisplayName": "HiDream O1 1.5 Image API for Pixel-Native Creation",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.044"
-          },
-          "origin": {
-            "base_price": "0.044"
-          }
-        }
-      },
-      {
-        "uuid": "ms-11249b0a379f",
-        "model": "hidream-o1-1.5/edit",
-        "type": "Image",
-        "displayName": "HiDream O1 1.5 Edit",
-        "profile": "",
-        "logo": "https://static.atlascloud.ai/uploads/models/15b8566b-7696-4d25-a06e-655bc12304b7.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/OTHER.png",
-        "background": "https://static.atlascloud.ai/model/background/hidream-o1-1.5-edit.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/hidream-o1-1.5-edit.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/hidream-o1-1.5-edit.json",
-        "readme": "https://static.atlascloud.ai/model/readme/hidream-o1-1.5-edit.md",
-        "organization": "OTHER",
-        "example": "https://static.atlascloud.ai/model/example/hidream-o1-1.5-edit.json",
-        "priority": 100,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2gci2b7korjw",
-        "familyName": "hidream",
-        "familyDisplayName": "HiDream O1 1.5 Image API for Pixel-Native Creation",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.044"
-          },
-          "origin": {
-            "base_price": "0.044"
           }
         }
       },
