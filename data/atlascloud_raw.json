@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T16:09:31",
+  "fetched_at": "2026-12-11T17:22:21",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -23569,6 +23569,211 @@
           },
           "origin": {
             "base_price": "0.4"
+          }
+        }
+      },
+      {
+        "uuid": "ms-123191ce6215",
+        "model": "topazlabs/standard-v2/image-upscale",
+        "type": "Image",
+        "displayName": "Topaz Standard V2 Image Upscale",
+        "profile": "Topaz Standard V2 is a precision image upscaler that enlarges photos up to 4x while recovering detail, reducing noise and compression artifacts, and keeping the original content intact. Optional face enhancement and subject-aware processing.",
+        "logo": "https://static.atlascloud.ai/model/logo/topazlabs-standard-v2-image-upscale.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/TOPAZLABS.png",
+        "background": "https://static.atlascloud.ai/model/background/topazlabs-standard-v2-image-upscale.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/topazlabs-standard-v2-image-upscale.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/topazlabs-standard-v2-image-upscale.json",
+        "readme": "https://static.atlascloud.ai/model/readme/topazlabs-standard-v2-image-upscale.md",
+        "organization": "TOPAZLABS",
+        "example": "https://static.atlascloud.ai/model/example/topazlabs-standard-v2-image-upscale.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE",
+          "IMAGE-TOOLS"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "IMAGE-TOOLS",
+          "UPSCALE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sk4ft849jlb",
+        "familyName": "topaz-labs",
+        "familyDisplayName": "Topaz Image and Video Detail Recovery",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.088"
+          },
+          "origin": {
+            "base_price": "0.088"
+          }
+        }
+      },
+      {
+        "uuid": "ms-2ca006a75ae9",
+        "model": "topazlabs/wonder-3.5/image-upscale",
+        "type": "Image",
+        "displayName": "Topaz Wonder 3.5 Image Upscale",
+        "profile": "Topaz Wonder 3.5 is a generative image upscaler that enlarges images up to 4x and rebuilds fine detail, textures and faces in low-resolution, blurry or AI-generated images, with adjustable enhancement strength.",
+        "logo": "https://static.atlascloud.ai/model/logo/topazlabs-wonder-3.5-image-upscale.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/TOPAZLABS.png",
+        "background": "https://static.atlascloud.ai/model/background/topazlabs-wonder-3.5-image-upscale.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/topazlabs-wonder-3.5-image-upscale.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/topazlabs-wonder-3.5-image-upscale.json",
+        "readme": "https://static.atlascloud.ai/model/readme/topazlabs-wonder-3.5-image-upscale.md",
+        "organization": "TOPAZLABS",
+        "example": "https://static.atlascloud.ai/model/example/topazlabs-wonder-3.5-image-upscale.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE",
+          "IMAGE-TOOLS"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "IMAGE-TOOLS",
+          "UPSCALE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sk4ft849jlb",
+        "familyName": "topaz-labs",
+        "familyDisplayName": "Topaz Image and Video Detail Recovery",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.088"
+          },
+          "origin": {
+            "base_price": "0.088"
+          }
+        }
+      },
+      {
+        "uuid": "ms-15e65370773f",
+        "model": "topazlabs/starlight-precise-2.6/video-upscale",
+        "type": "Video",
+        "displayName": "Topaz Starlight Precise 2.6 Video Upscale",
+        "profile": "Topaz Starlight Precise 2.6 is a diffusion-based video upscaler for GenAI and archival footage: it upscales up to 4K while rebuilding realistic faces, fabrics and textures, sharpening text and logos, and keeping detail stable across frames. Optional sharpness control from 1.0 (softer) to 5.0.",
+        "logo": "https://static.atlascloud.ai/model/logo/topazlabs-starlight-precise-2.6-video-upscale.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/TOPAZLABS.png",
+        "background": "https://static.atlascloud.ai/model/background/topazlabs-starlight-precise-2.6-video-upscale.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/topazlabs-starlight-precise-2.6-video-upscale.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/topazlabs-starlight-precise-2.6-video-upscale.json",
+        "readme": "https://static.atlascloud.ai/model/readme/topazlabs-starlight-precise-2.6-video-upscale.md",
+        "organization": "TOPAZLABS",
+        "example": "https://static.atlascloud.ai/model/example/topazlabs-starlight-precise-2.6-video-upscale.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "UPSCALE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sk4ft849jlb",
+        "familyName": "topaz-labs",
+        "familyDisplayName": "Topaz Image and Video Detail Recovery",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.11",
+            "unit": "generation"
+          },
+          "origin": {
+            "base_price": "0.11",
+            "unit": "generation"
+          }
+        }
+      },
+      {
+        "uuid": "ms-d1ceb877eb8f",
+        "model": "topazlabs/proteus/video-upscale",
+        "type": "Video",
+        "displayName": "Topaz Proteus Video Upscale",
+        "profile": "Topaz Proteus general-purpose video enhancement & upscaling (video-to-video, ~20 tuned model codes for compression repair / denoise / deinterlace / detail recovery).",
+        "logo": "https://static.atlascloud.ai/model/logo/topazlabs-proteus-video-upscale.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/TOPAZLABS.png",
+        "background": "https://static.atlascloud.ai/model/background/topazlabs-proteus-video-upscale.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/topazlabs-proteus-video-upscale.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/topazlabs-proteus-video-upscale.json",
+        "readme": "https://static.atlascloud.ai/model/readme/topazlabs-proteus-video-upscale.md",
+        "organization": "TOPAZLABS",
+        "example": "https://static.atlascloud.ai/model/example/topazlabs-proteus-video-upscale.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "UPSCALE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sk4ft849jlb",
+        "familyName": "topaz-labs",
+        "familyDisplayName": "Topaz Image and Video Detail Recovery",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.11",
+            "unit": "generation"
+          },
+          "origin": {
+            "base_price": "0.11",
+            "unit": "generation"
+          }
+        }
+      },
+      {
+        "uuid": "ms-c7d14bf517db",
+        "model": "topazlabs/apollo/frame-interpolation",
+        "type": "Video",
+        "displayName": "Topaz Apollo Frame Interpolation",
+        "profile": "Topaz Frame Interpolation (Apollo / Aion / Chronos) frame-rate conversion & smooth slow motion; resolution preserved.",
+        "logo": "https://static.atlascloud.ai/model/logo/topazlabs-apollo-frame-interpolation.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/TOPAZLABS.png",
+        "background": "https://static.atlascloud.ai/model/background/topazlabs-apollo-frame-interpolation.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/topazlabs-apollo-frame-interpolation.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/topazlabs-apollo-frame-interpolation.json",
+        "readme": "https://static.atlascloud.ai/model/readme/topazlabs-apollo-frame-interpolation.md",
+        "organization": "TOPAZLABS",
+        "example": "https://static.atlascloud.ai/model/example/topazlabs-apollo-frame-interpolation.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "FRAME-INTERPOLATION",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sk4ft849jlb",
+        "familyName": "topaz-labs",
+        "familyDisplayName": "Topaz Image and Video Detail Recovery",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.11",
+            "unit": "generation"
+          },
+          "origin": {
+            "base_price": "0.11",
+            "unit": "generation"
           }
         }
       },
