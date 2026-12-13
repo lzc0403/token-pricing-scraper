@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T16:15:53",
+  "fetched_at": "2026-12-13T15:14:47",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -1876,9 +1876,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "67",
+          "discount": "75",
           "actual": {
-            "base_price": "0.112"
+            "base_price": "0.125"
           },
           "origin": {
             "base_price": "0.167"
@@ -1917,9 +1917,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "67",
+          "discount": "75",
           "actual": {
-            "base_price": "0.112"
+            "base_price": "0.125"
           },
           "origin": {
             "base_price": "0.167"
@@ -2870,172 +2870,6 @@
         }
       },
       {
-        "uuid": "ms-zwicvlspjfdw",
-        "model": "microsoft/mai-image-2.6-flash/text-to-image",
-        "type": "Image",
-        "displayName": "MAI-Image-2.6-Flash Text-to-image",
-        "profile": "The fast, low-cost member of the MAI-Image-2.6 family, delivering the same photorealistic text-to-image quality as the flagship at less than half the cost for latency-sensitive, high-throughput production.",
-        "logo": "https://static.atlascloud.ai/model/logo/microsoft-mai-image-2.6-flash-text-to-image.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MICROSOFT.png",
-        "background": "https://static.atlascloud.ai/model/background/microsoft-mai-image-2.6-flash-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/microsoft-mai-image-2.6-flash-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/microsoft-mai-image-2.6-flash-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/microsoft-mai-image-2.6-flash-text-to-image.md",
-        "organization": "MICROSOFT",
-        "example": "https://static.atlascloud.ai/model/example/microsoft-mai-image-2.6-flash-text-to-image.json",
-        "priority": 90050,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2oxtf09zdar8",
-        "familyName": "mai-image-2.6",
-        "familyDisplayName": "MAI Image 2.6 Photorealistic Image Generation",
-        "parentFamilyUUID": "mf-2lb1533ty437",
-        "parentFamilyName": "microsoft",
-        "parentFamilyDisplayName": "Microsoft Models on AtlasCloud |  MAI Image 2.5",
-        "display_console": true,
-        "price": {
-          "discount": "90",
-          "actual": {
-            "base_price": "0.04",
-            "unit": "image"
-          },
-          "origin": {
-            "base_price": "0.044",
-            "unit": "image"
-          }
-        }
-      },
-      {
-        "uuid": "ms-vf4q01xuourq",
-        "model": "microsoft/mai-image-2.6-flash/edit",
-        "type": "Image",
-        "displayName": "MAI-Image-2.6-Flash Edit",
-        "profile": "The fast, low-cost member of the MAI-Image-2.6 family, delivering the same instruction-driven editing and multi-reference composition as the flagship at less than half the cost for latency-sensitive, high-volume workloads.",
-        "logo": "https://static.atlascloud.ai/model/logo/microsoft-mai-image-2.6-flash-edit.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MICROSOFT.png",
-        "background": "https://static.atlascloud.ai/model/background/microsoft-mai-image-2.6-flash-edit.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/microsoft-mai-image-2.6-flash-edit.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/microsoft-mai-image-2.6-flash-edit.json",
-        "readme": "https://static.atlascloud.ai/model/readme/microsoft-mai-image-2.6-flash-edit.md",
-        "organization": "MICROSOFT",
-        "example": "https://static.atlascloud.ai/model/example/microsoft-mai-image-2.6-flash-edit.json",
-        "priority": 90050,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2oxtf09zdar8",
-        "familyName": "mai-image-2.6",
-        "familyDisplayName": "MAI Image 2.6 Photorealistic Image Generation",
-        "parentFamilyUUID": "mf-2lb1533ty437",
-        "parentFamilyName": "microsoft",
-        "parentFamilyDisplayName": "Microsoft Models on AtlasCloud |  MAI Image 2.5",
-        "display_console": true,
-        "price": {
-          "discount": "90",
-          "actual": {
-            "base_price": "0.043",
-            "unit": "image"
-          },
-          "origin": {
-            "base_price": "0.047",
-            "unit": "image"
-          }
-        }
-      },
-      {
-        "uuid": "ms-btreij6sibv0",
-        "model": "microsoft/mai-image-2.6/text-to-image",
-        "type": "Image",
-        "displayName": "MAI-Image-2.6 Text-to-image",
-        "profile": "Microsoft AI's flagship text-to-image model, generating photorealistic, design-ready images from natural language with markedly improved in-image text rendering, model-directed aspect ratio selection, and optional web-grounded context.",
-        "logo": "https://static.atlascloud.ai/model/logo/microsoft-mai-image-2.6-text-to-image.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MICROSOFT.png",
-        "background": "https://static.atlascloud.ai/model/background/microsoft-mai-image-2.6-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/microsoft-mai-image-2.6-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/microsoft-mai-image-2.6-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/microsoft-mai-image-2.6-text-to-image.md",
-        "organization": "MICROSOFT",
-        "example": "https://static.atlascloud.ai/model/example/microsoft-mai-image-2.6-text-to-image.json",
-        "priority": 90050,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2oxtf09zdar8",
-        "familyName": "mai-image-2.6",
-        "familyDisplayName": "MAI Image 2.6 Photorealistic Image Generation",
-        "parentFamilyUUID": "mf-2lb1533ty437",
-        "parentFamilyName": "microsoft",
-        "parentFamilyDisplayName": "Microsoft Models on AtlasCloud |  MAI Image 2.5",
-        "display_console": true,
-        "price": {
-          "discount": "90",
-          "actual": {
-            "base_price": "0.079",
-            "unit": "image"
-          },
-          "origin": {
-            "base_price": "0.088",
-            "unit": "image"
-          }
-        }
-      },
-      {
-        "uuid": "ms-omntz68e4bmn",
-        "model": "microsoft/mai-image-2.6/edit",
-        "type": "Image",
-        "displayName": "MAI-Image-2.6 Edit",
-        "profile": "Microsoft AI's flagship image-to-image editing model, combining surgical instruction-driven edits with multi-reference composition across up to five images, ranked No. 1 for image editing on Artificial Analysis.",
-        "logo": "https://static.atlascloud.ai/model/logo/microsoft-mai-image-2.6-edit.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MICROSOFT.png",
-        "background": "https://static.atlascloud.ai/model/background/microsoft-mai-image-2.6-edit.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/microsoft-mai-image-2.6-edit.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/microsoft-mai-image-2.6-edit.json",
-        "readme": "https://static.atlascloud.ai/model/readme/microsoft-mai-image-2.6-edit.md",
-        "organization": "MICROSOFT",
-        "example": "https://static.atlascloud.ai/model/example/microsoft-mai-image-2.6-edit.json",
-        "priority": 90050,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2oxtf09zdar8",
-        "familyName": "mai-image-2.6",
-        "familyDisplayName": "MAI Image 2.6 Photorealistic Image Generation",
-        "parentFamilyUUID": "mf-2lb1533ty437",
-        "parentFamilyName": "microsoft",
-        "parentFamilyDisplayName": "Microsoft Models on AtlasCloud |  MAI Image 2.5",
-        "display_console": true,
-        "price": {
-          "discount": "90",
-          "actual": {
-            "base_price": "0.089"
-          },
-          "origin": {
-            "base_price": "0.099"
-          }
-        }
-      },
-      {
         "uuid": "ms-41c3900d4644",
         "model": "alibaba/wan-3.0/text-to-video",
         "type": "Video",
@@ -3189,136 +3023,12 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "67",
+          "discount": "75",
           "actual": {
-            "base_price": "0.22"
+            "base_price": "0.246"
           },
           "origin": {
             "base_price": "0.329"
-          }
-        }
-      },
-      {
-        "uuid": "ms-h10tyt9jrpyj",
-        "model": "microsoft/mai-image-2.5-pro/edit",
-        "type": "Image",
-        "displayName": "MAI-Image-2.5-Pro Edit",
-        "profile": "Microsoft AI's highest-fidelity image-to-image editing model, making surgical, instruction-driven edits to existing images while preserving composition, material realism, and subject identity.",
-        "logo": "https://static.atlascloud.ai/model/logo/microsoft-mai-image-2.5-pro-edit.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MICROSOFT.png",
-        "background": "https://static.atlascloud.ai/model/background/microsoft-mai-image-2.5-pro-edit.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/microsoft-mai-image-2.5-pro-edit.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/microsoft-mai-image-2.5-pro-edit.json",
-        "readme": "https://static.atlascloud.ai/model/readme/microsoft-mai-image-2.5-pro-edit.md",
-        "organization": "MICROSOFT",
-        "example": "https://static.atlascloud.ai/model/example/microsoft-mai-image-2.5-pro-edit.json",
-        "priority": 90048,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2lb07tikhb3i",
-        "familyName": "mai-image-2.5",
-        "familyDisplayName": "MAI Image 2.5 API for Accurate In-image Text",
-        "parentFamilyUUID": "mf-2lb1533ty437",
-        "parentFamilyName": "microsoft",
-        "parentFamilyDisplayName": "Microsoft Models on AtlasCloud |  MAI Image 2.5",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.131",
-            "unit": "image"
-          },
-          "origin": {
-            "base_price": "0.131",
-            "unit": "image"
-          }
-        }
-      },
-      {
-        "uuid": "ms-lv0vood4ndtd",
-        "model": "microsoft/mai-image-2.5-pro/text-to-image",
-        "type": "Image",
-        "displayName": "MAI-Image-2.5-Pro Text-to-image",
-        "profile": "Microsoft AI's highest-fidelity text-to-image model, generating photorealistic, visually dense scenes from natural language with strong object and character consistency and accurate in-image text.",
-        "logo": "https://static.atlascloud.ai/model/logo/microsoft-mai-image-2.5-pro-text-to-image.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MICROSOFT.png",
-        "background": "https://static.atlascloud.ai/model/background/microsoft-mai-image-2.5-pro-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/microsoft-mai-image-2.5-pro-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/microsoft-mai-image-2.5-pro-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/microsoft-mai-image-2.5-pro-text-to-image.md",
-        "organization": "MICROSOFT",
-        "example": "https://static.atlascloud.ai/model/example/microsoft-mai-image-2.5-pro-text-to-image.json",
-        "priority": 90048,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2lb07tikhb3i",
-        "familyName": "mai-image-2.5",
-        "familyDisplayName": "MAI Image 2.5 API for Accurate In-image Text",
-        "parentFamilyUUID": "mf-2lb1533ty437",
-        "parentFamilyName": "microsoft",
-        "parentFamilyDisplayName": "Microsoft Models on AtlasCloud |  MAI Image 2.5",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.12",
-            "unit": "image"
-          },
-          "origin": {
-            "base_price": "0.12",
-            "unit": "image"
-          }
-        }
-      },
-      {
-        "uuid": "ms-qs81ondyxp4p",
-        "model": "microsoft/mai-image-2.5-flash/edit",
-        "type": "Image",
-        "displayName": "MAI-Image-2.5-Flash Edit",
-        "profile": "Microsoft's fast, cost-optimized image-to-image editing model, enabling precise edits to existing images at significantly lower cost than the standard MAI-Image-2.5 Edit.",
-        "logo": "https://static.atlascloud.ai/model/logo/microsoft-mai-image-2.5-flash-edit.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MICROSOFT.png",
-        "background": "https://static.atlascloud.ai/model/background/microsoft-mai-image-2.5-flash-edit.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/56e752fa-7907-462d-8c07-6dc39f433867.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/microsoft-mai-image-2.5-flash-edit.json",
-        "readme": "https://static.atlascloud.ai/model/readme/microsoft-mai-image-2.5-flash-edit.md",
-        "organization": "MICROSOFT",
-        "example": "https://static.atlascloud.ai/model/example/microsoft-mai-image-2.5-flash-edit.json",
-        "priority": 90048,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2lb07tikhb3i",
-        "familyName": "mai-image-2.5",
-        "familyDisplayName": "MAI Image 2.5 API for Accurate In-image Text",
-        "parentFamilyUUID": "mf-2lb1533ty437",
-        "parentFamilyName": "microsoft",
-        "parentFamilyDisplayName": "Microsoft Models on AtlasCloud |  MAI Image 2.5",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.038"
-          },
-          "origin": {
-            "base_price": "0.038"
           }
         }
       },
@@ -3583,9 +3293,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "67",
+          "discount": "75",
           "actual": {
-            "base_price": "0.112"
+            "base_price": "0.125"
           },
           "origin": {
             "base_price": "0.167"
@@ -6218,126 +5928,6 @@
           },
           "origin": {
             "base_price": "0.42"
-          }
-        }
-      },
-      {
-        "uuid": "ms-rh10h3x78jen",
-        "model": "microsoft/mai-image-2.5-flash/text-to-image",
-        "type": "Image",
-        "displayName": "MAI-Image-2.5-Flash Text-to-image",
-        "profile": "Microsoft's fast, cost-optimized text-to-image generation model, creating high-quality images at lower cost using the same diffusion-based architecture as MAI-Image-2.5.",
-        "logo": "https://static.atlascloud.ai/model/logo/microsoft-mai-image-2.5-flash-text-to-image.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MICROSOFT.png",
-        "background": "https://static.atlascloud.ai/model/background/microsoft-mai-image-2.5-flash-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/264feed9-7e42-44db-965f-9431ddc16907.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/microsoft-mai-image-2.5-flash-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/microsoft-mai-image-2.5-flash-text-to-image.md",
-        "organization": "MICROSOFT",
-        "example": "https://static.atlascloud.ai/model/example/microsoft-mai-image-2.5-flash-text-to-image.json",
-        "priority": 88901,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2lb07tikhb3i",
-        "familyName": "mai-image-2.5",
-        "familyDisplayName": "MAI Image 2.5 API for Accurate In-image Text",
-        "parentFamilyUUID": "mf-2lb1533ty437",
-        "parentFamilyName": "microsoft",
-        "parentFamilyDisplayName": "Microsoft Models on AtlasCloud |  MAI Image 2.5",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.03"
-          },
-          "origin": {
-            "base_price": "0.03"
-          }
-        }
-      },
-      {
-        "uuid": "ms-aqjnj3vjvlva",
-        "model": "microsoft/mai-image-2.5/edit",
-        "type": "Image",
-        "displayName": "MAI-Image-2.5 Edit",
-        "profile": "Microsoft's flagship image-to-image editing model, enabling precise, controllable edits to existing images through natural language instructions.",
-        "logo": "https://static.atlascloud.ai/model/logo/microsoft-mai-image-2.5-edit.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MICROSOFT.png",
-        "background": "https://static.atlascloud.ai/model/background/microsoft-mai-image-2.5-edit.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/b8c82c6a-782f-4093-b31b-68626c7f1975.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/microsoft-mai-image-2.5-edit.json",
-        "readme": "https://static.atlascloud.ai/model/readme/microsoft-mai-image-2.5-edit.md",
-        "organization": "MICROSOFT",
-        "example": "https://static.atlascloud.ai/model/example/microsoft-mai-image-2.5-edit.json",
-        "priority": 88901,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2lb07tikhb3i",
-        "familyName": "mai-image-2.5",
-        "familyDisplayName": "MAI Image 2.5 API for Accurate In-image Text",
-        "parentFamilyUUID": "mf-2lb1533ty437",
-        "parentFamilyName": "microsoft",
-        "parentFamilyDisplayName": "Microsoft Models on AtlasCloud |  MAI Image 2.5",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.058"
-          },
-          "origin": {
-            "base_price": "0.058"
-          }
-        }
-      },
-      {
-        "uuid": "ms-8zlcubcdyw5o",
-        "model": "microsoft/mai-image-2.5/text-to-image",
-        "type": "Image",
-        "displayName": "MAI-Image-2.5 Text-to-image",
-        "profile": "Microsoft's flagship text-to-image generation model, designed to create high-quality, visually rich images from natural language prompts.",
-        "logo": "https://static.atlascloud.ai/model/logo/microsoft-mai-image-2.5-text-to-image.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MICROSOFT.png",
-        "background": "https://static.atlascloud.ai/model/background/microsoft-mai-image-2.5-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/df1f9ddf-b492-4564-ba2b-6a82fba175ca.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/microsoft-mai-image-2.5-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/microsoft-mai-image-2.5-text-to-image.md",
-        "organization": "MICROSOFT",
-        "example": "https://static.atlascloud.ai/model/example/microsoft-mai-image-2.5-text-to-image.json",
-        "priority": 88901,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2lb07tikhb3i",
-        "familyName": "mai-image-2.5",
-        "familyDisplayName": "MAI Image 2.5 API for Accurate In-image Text",
-        "parentFamilyUUID": "mf-2lb1533ty437",
-        "parentFamilyName": "microsoft",
-        "parentFamilyDisplayName": "Microsoft Models on AtlasCloud |  MAI Image 2.5",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.05"
-          },
-          "origin": {
-            "base_price": "0.05"
           }
         }
       },
@@ -9095,9 +8685,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "68",
+          "discount": "75",
           "actual": {
-            "base_price": "0.076"
+            "base_price": "0.084"
           },
           "origin": {
             "base_price": "0.112"
@@ -9136,9 +8726,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "68",
+          "discount": "75",
           "actual": {
-            "base_price": "0.076"
+            "base_price": "0.084"
           },
           "origin": {
             "base_price": "0.112"
@@ -9177,9 +8767,9 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "68",
+          "discount": "75",
           "actual": {
-            "base_price": "0.076"
+            "base_price": "0.084"
           },
           "origin": {
             "base_price": "0.112"
@@ -13069,86 +12659,6 @@
         }
       },
       {
-        "uuid": "ms-7e5d2c9a1f30",
-        "model": "openai/gpt-image-1.5/text-to-image",
-        "type": "Image",
-        "displayName": "Openai GPT Image-1.5 Text-to-image",
-        "profile": "GPT Image 1.5 text to image is OpenAI’s fast, cost-efficient text-to-image generator powered by GPT-5 guidance. Create photorealistic shots, product renders, concept art, and stylized graphics from natural-language prompts (optionally conditioned with an image). Supports custom aspect ratios, seeds, negative prompts, hex color hints, and style presets. Ready-to-use REST inference API, best performance, no coldstarts, affordable pricing.",
-        "logo": "https://static.atlascloud.ai/model/logo/gpt-4.1-mini.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/OPENAI.png",
-        "background": "https://static.atlascloud.ai/model/background/openai-gpt-image-1.5-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/openai-gpt-image-1.5-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/openai-gpt-image-1.5-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/openai-gpt-image-1.5-text-to-image.md",
-        "organization": "OPENAI",
-        "example": "https://static.atlascloud.ai/model/example/openai-gpt-image-1.5-text-to-image.json",
-        "priority": 2955,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2pfbgvrh03io",
-        "familyName": "gpt-image-1.5",
-        "familyDisplayName": "GPT Image 1.5 Precise Prompt Control",
-        "parentFamilyUUID": "mf-2c1b7akvxzln",
-        "parentFamilyName": "openai",
-        "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
-        "display_console": true,
-        "price": {
-          "discount": "85",
-          "actual": {
-            "base_price": "0.003"
-          },
-          "origin": {
-            "base_price": "0.004"
-          }
-        }
-      },
-      {
-        "uuid": "ms-b8a4e1c3d9f2",
-        "model": "openai/gpt-image-1.5/edit",
-        "type": "Image",
-        "displayName": "Openai GPT Image-1.5 Edit",
-        "profile": "GPT Image 1.5 Edit is OpenAI’s image model for precise, natural-language edits. Add/remove objects, swap backgrounds, retouch faces, adjust colors/lighting, edit text/graphics, crop/resize, and apply hex color control. Ready-to-use REST inference API, best performance, no coldstarts, affordable pricing.",
-        "logo": "https://static.atlascloud.ai/model/logo/gpt-4.1-mini.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/OPENAI.png",
-        "background": "https://static.atlascloud.ai/model/background/openai-gpt-image-1.5-edit.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/openai-gpt-image-1.5-edit.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/openai-gpt-image-1.5-edit.json",
-        "readme": "https://static.atlascloud.ai/model/readme/openai-gpt-image-1.5-edit.md",
-        "organization": "OPENAI",
-        "example": "https://static.atlascloud.ai/model/example/openai-gpt-image-1.5-edit.json",
-        "priority": 2955,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2pfbgvrh03io",
-        "familyName": "gpt-image-1.5",
-        "familyDisplayName": "GPT Image 1.5 Precise Prompt Control",
-        "parentFamilyUUID": "mf-2c1b7akvxzln",
-        "parentFamilyName": "openai",
-        "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
-        "display_console": true,
-        "price": {
-          "discount": "85",
-          "actual": {
-            "base_price": "0.005"
-          },
-          "origin": {
-            "base_price": "0.006"
-          }
-        }
-      },
-      {
         "uuid": "ms-mc26proctrl1",
         "model": "kwaivgi/kling-v2.6-pro/motion-control",
         "type": "Video",
@@ -14063,86 +13573,6 @@
           },
           "origin": {
             "base_price": "0.07"
-          }
-        }
-      },
-      {
-        "uuid": "ms-91d3a7f2c4e8",
-        "model": "openai/gpt-image-1-mini/text-to-image",
-        "type": "Image",
-        "displayName": "Openai GPT Image-1 Mini Text-to-image",
-        "profile": "GPT Image 1 Mini is a cost-efficient multimodal OpenAI model powered by GPT-5 that turns text or image prompts into high-quality images. Ready-to-use REST inference API, best performance, no coldstarts, affordable pricing.",
-        "logo": "https://static.atlascloud.ai/model/logo/gpt-4.1-mini.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/OPENAI.png",
-        "background": "https://static.atlascloud.ai/model/background/openai-gpt-image-1-mini-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/openai-gpt-image-1-mini-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/openai-gpt-image-1-mini-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/openai-gpt-image-1-mini-text-to-image.md",
-        "organization": "OPENAI",
-        "example": "https://static.atlascloud.ai/model/example/openai-gpt-image-1-mini-text-to-image.json",
-        "priority": 2700,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2pfblor5umkw",
-        "familyName": "gpt-image-1-mini",
-        "familyDisplayName": "Cost-Efficient GPT Image 1 MINI",
-        "parentFamilyUUID": "mf-2c1b7akvxzln",
-        "parentFamilyName": "openai",
-        "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
-        "display_console": true,
-        "price": {
-          "discount": "85",
-          "actual": {
-            "base_price": "0.004"
-          },
-          "origin": {
-            "base_price": "0.005"
-          }
-        }
-      },
-      {
-        "uuid": "ms-4f2a9c7e1b65",
-        "model": "openai/gpt-image-1-mini/edit",
-        "type": "Image",
-        "displayName": "Openai GPT Image-1 Mini Edit",
-        "profile": "GPT Image 1 Mini is a cost-efficient, natively multimodal OpenAI model that pairs GPT-5 language understanding with compact image editing and generation from text and image inputs to produce high-quality images. Ready-to-use REST inference API, best performance, no coldstarts, affordable pricing.",
-        "logo": "https://static.atlascloud.ai/model/logo/gpt-4.1-mini.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/OPENAI.png",
-        "background": "https://static.atlascloud.ai/model/background/openai-gpt-image-1-mini-edit.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/openai-gpt-image-1-mini-edit.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/openai-gpt-image-1-mini-edit.json",
-        "readme": "https://static.atlascloud.ai/model/readme/openai-gpt-image-1-mini-edit.md",
-        "organization": "OPENAI",
-        "example": "https://static.atlascloud.ai/model/example/openai-gpt-image-1-mini-edit.json",
-        "priority": 2700,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2pfblor5umkw",
-        "familyName": "gpt-image-1-mini",
-        "familyDisplayName": "Cost-Efficient GPT Image 1 MINI",
-        "parentFamilyUUID": "mf-2c1b7akvxzln",
-        "parentFamilyName": "openai",
-        "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
-        "display_console": true,
-        "price": {
-          "discount": "85",
-          "actual": {
-            "base_price": "0.004"
-          },
-          "origin": {
-            "base_price": "0.005"
           }
         }
       },
@@ -31097,166 +30527,6 @@
           },
           "origin": {
             "base_price": "0.013"
-          }
-        }
-      },
-      {
-        "uuid": "ms-xqjv6tplnwtl",
-        "model": "black-forest-labs/flux-2-flex/edit",
-        "type": "Image",
-        "displayName": "FLUX.2 Flex Edit",
-        "profile": "FLUX.2 Flex Edit is a professional image editing model specialized for typography, fine detail preservation, and production workflows. It provides adjustable inference steps and guidance scale, with multi-reference support for up to 8 images, delivering precise control over photorealistic editing results up to 4MP.",
-        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-2-flex-edit.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
-        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-2-flex-edit.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-2-flex-edit.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-2-flex-edit.json",
-        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-2-flex-edit.md",
-        "organization": "BLACK-FOREST-LABS",
-        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-2-flex-edit.json",
-        "priority": 100,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2djaqmk42iik",
-        "familyName": "flux",
-        "familyDisplayName": "Flux.2 Image Models",
-        "parentFamilyUUID": "mf-2l7qmbr9uow1",
-        "parentFamilyName": "black-forest-labs",
-        "parentFamilyDisplayName": "Black Forest Labs Models on Atlas Cloud",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.05"
-          },
-          "origin": {
-            "base_price": "0.05"
-          }
-        }
-      },
-      {
-        "uuid": "ms-nug0wanpbukk",
-        "model": "black-forest-labs/flux-2-flex/text-to-image",
-        "type": "Image",
-        "displayName": "FLUX.2 Flex Text-to-image",
-        "profile": "FLUX.2 Flex is a professional text-to-image generation model specialized for typography, fine detail preservation, and production workflows requiring precise customization. It provides adjustable inference steps (1–50) and guidance scale (1.5–10) for fine-grained control, delivering high-quality output up to 4MP.",
-        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-2-flex-text-to-image.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
-        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-2-flex-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-2-flex-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-2-flex-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-2-flex-text-to-image.md",
-        "organization": "BLACK-FOREST-LABS",
-        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-2-flex-text-to-image.json",
-        "priority": 100,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2djaqmk42iik",
-        "familyName": "flux",
-        "familyDisplayName": "Flux.2 Image Models",
-        "parentFamilyUUID": "mf-2l7qmbr9uow1",
-        "parentFamilyName": "black-forest-labs",
-        "parentFamilyDisplayName": "Black Forest Labs Models on Atlas Cloud",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.05"
-          },
-          "origin": {
-            "base_price": "0.05"
-          }
-        }
-      },
-      {
-        "uuid": "ms-jitwj50ty58n",
-        "model": "black-forest-labs/flux-2-pro/edit",
-        "type": "Image",
-        "displayName": "FLUX.2 Pro Edit",
-        "profile": "FLUX.2 Pro Edit is a professional image editing model that accepts a text prompt alongside one or more reference images, enabling targeted edits, subject replacement, style transfer, and multi-reference identity-consistent generation — all without fine-tuning. It supports up to 8 reference images per request with high visual consistency.",
-        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-2-pro-edit.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
-        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-2-pro-edit.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-2-pro-edit.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-2-pro-edit.json",
-        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-2-pro-edit.md",
-        "organization": "BLACK-FOREST-LABS",
-        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-2-pro-edit.json",
-        "priority": 100,
-        "categories": [
-          "IMAGE-TO-IMAGE"
-        ],
-        "tags": [
-          "IMAGE-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2djaqmk42iik",
-        "familyName": "flux",
-        "familyDisplayName": "Flux.2 Image Models",
-        "parentFamilyUUID": "mf-2l7qmbr9uow1",
-        "parentFamilyName": "black-forest-labs",
-        "parentFamilyDisplayName": "Black Forest Labs Models on Atlas Cloud",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.03"
-          },
-          "origin": {
-            "base_price": "0.03"
-          }
-        }
-      },
-      {
-        "uuid": "ms-rbo8gg9kfy5v",
-        "model": "black-forest-labs/flux-2-pro/text-to-image",
-        "type": "Image",
-        "displayName": "FLUX.2 Pro Text-to-image",
-        "profile": "FLUX.2 Pro is a state-of-the-art text-to-image generation model that raises the bar for photorealistic quality, prompt fidelity, and production reliability. Built on a multimodal flow matching architecture, it delivers up to 4MP coherent scenes with realistic lighting, spatial logic, and fine detail that close the gap with professional photography.",
-        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-2-pro-text-to-image.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
-        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-2-pro-text-to-image.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-2-pro-text-to-image.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-2-pro-text-to-image.json",
-        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-2-pro-text-to-image.md",
-        "organization": "BLACK-FOREST-LABS",
-        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-2-pro-text-to-image.json",
-        "priority": 100,
-        "categories": [
-          "TEXT-TO-IMAGE"
-        ],
-        "tags": [
-          "TEXT-TO-IMAGE",
-          "NEW"
-        ],
-        "familyUUID": "mf-2djaqmk42iik",
-        "familyName": "flux",
-        "familyDisplayName": "Flux.2 Image Models",
-        "parentFamilyUUID": "mf-2l7qmbr9uow1",
-        "parentFamilyName": "black-forest-labs",
-        "parentFamilyDisplayName": "Black Forest Labs Models on Atlas Cloud",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.03"
-          },
-          "origin": {
-            "base_price": "0.03"
           }
         }
       },
