@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T15:14:47",
+  "fetched_at": "2026-12-14T16:51:55",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -407,84 +407,6 @@
         ]
       },
       {
-        "uuid": "ms-cjbon5oltmmi",
-        "model": "google/gemini-4-hydrogen",
-        "type": "Text",
-        "displayName": "Gemini 4 Hydrogen",
-        "profile": "Flagship Gemini model for advanced reasoning, multimodal intelligence, and complex AI workloads.",
-        "logo": "https://static.atlascloud.ai/model/logo/gemini-2.5-flash-lite-enterprise.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
-        "background": "https://static.atlascloud.ai/model/background/google-gemini-4-hydrogen.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/9f98b418-5aef-4603-8775-a0906b1c9edf.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/google-gemini-4-hydrogen.json",
-        "readme": "https://static.atlascloud.ai/model/readme/google-gemini-4-hydrogen.md",
-        "organization": "GOOGLE",
-        "example": "https://static.atlascloud.ai/model/example/gemini-2.5-flash-lite-enterprise.json",
-        "priority": 398890,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT"
-        ],
-        "familyUUID": "mf-2rg9t7x9g0az",
-        "familyName": "gemini-4-hydrogen",
-        "familyDisplayName": "Gemini 4 Hydrogen Multimodal Reasoning",
-        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
-        "parentFamilyName": "google",
-        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
-        "contextLength": 1048576,
-        "maxCompletionTokens": 1048576,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "1.5",
-            "output_price": "7.5",
-            "cache_creation_price": "0.083",
-            "cache_price": "0.075"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "1.5",
-            "output_price": "7.5",
-            "cache_creation_price": "0.083",
-            "cache_price": "0.075"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "gemini.generate",
-          "openai.chat.completions"
-        ],
-        "coreStrengths": [
-          "Preview experimental features",
-          "Performance testing capabilities",
-          "Early integration opportunities",
-          "Development feedback channel"
-        ],
-        "useCases": [
-          "Preview testing environments",
-          "Migration planning workflows",
-          "Capability exploration tasks",
-          "Release preparation activities"
-        ]
-      },
-      {
         "uuid": "ms-hf7m0dqdzxkx",
         "model": "deepseek-ai/deepseek-v4.1-flash-1017",
         "type": "Text",
@@ -747,84 +669,6 @@
           "Agent development with tools",
           "Technical content creation",
           "Analytical problem solving"
-        ]
-      },
-      {
-        "uuid": "ms-y4nc562ckrwy",
-        "model": "google/gemini-4-argon",
-        "type": "Text",
-        "displayName": "Gemini 4 Argon",
-        "profile": "Flagship Gemini model for advanced reasoning, multimodal intelligence, and complex AI workloads.",
-        "logo": "https://static.atlascloud.ai/model/logo/gemini-2.5-flash-lite-enterprise.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
-        "background": "https://static.atlascloud.ai/model/background/google-gemini-4-argon.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/9f98b418-5aef-4603-8775-a0906b1c9edf.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/google-gemini-4-argon.json",
-        "readme": "https://static.atlascloud.ai/model/readme/google-gemini-4-argon.md",
-        "organization": "GOOGLE",
-        "example": "https://static.atlascloud.ai/model/example/gemini-2.5-flash-lite-enterprise.json",
-        "priority": 198890,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT"
-        ],
-        "familyUUID": "mf-2bsi7w2ldpa0",
-        "familyName": "gemini",
-        "familyDisplayName": "Gemini API for Advanced Multimodal Reasoning",
-        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
-        "parentFamilyName": "google",
-        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
-        "contextLength": 1048576,
-        "maxCompletionTokens": 65536,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "80",
-          "actual": {
-            "type": "flat",
-            "input_price": "3.2",
-            "output_price": "16",
-            "cache_creation_price": "0.3",
-            "cache_price": "0.16"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "4",
-            "output_price": "20",
-            "cache_creation_price": "0.375",
-            "cache_price": "0.2"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "gemini.generate",
-          "openai.chat.completions"
-        ],
-        "coreStrengths": [
-          "Preview experimental features",
-          "Performance testing capabilities",
-          "Early integration opportunities",
-          "Development feedback channel"
-        ],
-        "useCases": [
-          "Preview testing environments",
-          "Migration planning workflows",
-          "Capability exploration tasks",
-          "Release preparation activities"
         ]
       },
       {
@@ -1432,9 +1276,9 @@
         "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "65",
           "actual": {
-            "base_price": "0.007"
+            "base_price": "0.006"
           },
           "origin": {
             "base_price": "0.009"
@@ -1472,9 +1316,9 @@
         "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "65",
           "actual": {
-            "base_price": "0.008"
+            "base_price": "0.006"
           },
           "origin": {
             "base_price": "0.01"
@@ -1512,9 +1356,9 @@
         "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "65",
           "actual": {
-            "base_price": "0.007"
+            "base_price": "0.006"
           },
           "origin": {
             "base_price": "0.009"
@@ -1552,9 +1396,9 @@
         "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "65",
           "actual": {
-            "base_price": "0.008"
+            "base_price": "0.006"
           },
           "origin": {
             "base_price": "0.01"
@@ -1715,7 +1559,7 @@
         "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "65",
           "actual": {
             "base_price": "0.003"
           },
@@ -1755,9 +1599,9 @@
         "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "65",
           "actual": {
-            "base_price": "0.005"
+            "base_price": "0.004"
           },
           "origin": {
             "base_price": "0.006"
@@ -1795,7 +1639,7 @@
         "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "65",
           "actual": {
             "base_price": "0.003"
           },
@@ -1835,9 +1679,9 @@
         "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "65",
           "actual": {
-            "base_price": "0.005"
+            "base_price": "0.004"
           },
           "origin": {
             "base_price": "0.006"
@@ -14157,7 +14001,9 @@
         "organization": "MUREKA",
         "example": "https://static.atlascloud.ai/model/example/mureka-mureka-v9.5-soundtrack.json",
         "priority": 2500,
-        "categories": null,
+        "categories": [
+          "VIDEO-TO-AUDIO"
+        ],
         "tags": [
           "IMAGE-TO-AUDIO",
           "VIDEO-TO-AUDIO",
@@ -14195,7 +14041,9 @@
         "organization": "MUREKA",
         "example": "https://static.atlascloud.ai/model/example/mureka-mureka-v9.5-song-remix.json",
         "priority": 2500,
-        "categories": null,
+        "categories": [
+          "AUDIO-TO-AUDIO"
+        ],
         "tags": [
           "AUDIO-TO-AUDIO",
           "MUSIC",
@@ -15049,6 +14897,102 @@
             "base_price": "0.03"
           }
         }
+      },
+      {
+        "uuid": "ms-f1jl2o8md4tn",
+        "model": "openai/gpt-6.3-astra-codex",
+        "type": "Text",
+        "displayName": "GPT 6.3 Astra Codex",
+        "profile": "Frontier intelligence model for elite reasoning, autonomous software engineering, and complex agentic workflows.",
+        "logo": "https://static.atlascloud.ai/model/logo/gpt-4.1-mini.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/OPENAI.png",
+        "background": "https://static.atlascloud.ai/model/background/openai-gpt-6.3-astra-codex.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/951996e6-7717-4f92-9e0f-589ae214e856.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/openai-gpt-6.3-astra-codex.json",
+        "readme": "https://static.atlascloud.ai/model/readme/openai-gpt-5.4.md",
+        "organization": "OPENAI",
+        "example": "https://static.atlascloud.ai/model/example/openai-gpt-5.4.json",
+        "priority": 2007,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM",
+          "NEW",
+          "HOT"
+        ],
+        "contextLength": 1050000,
+        "maxCompletionTokens": 131072,
+        "avgTotalTPS": "18.54",
+        "avgLatency": "0.76",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "tiered_price": true,
+          "actual": {
+            "type": "flat",
+            "input_price": "8",
+            "output_price": "40",
+            "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
+            "cache_price": "0.4",
+            "prompt_thresholds": [
+              {
+                "threshold": 272000,
+                "input_price": "16",
+                "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
+                "cache_price": "0.8",
+                "output_price": "60"
+              }
+            ]
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "8",
+            "output_price": "40",
+            "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
+            "cache_price": "0.4",
+            "prompt_thresholds": [
+              {
+                "threshold": 272000,
+                "input_price": "16",
+                "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
+                "cache_price": "0.8",
+                "output_price": "60"
+              }
+            ]
+          }
+        },
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ],
+        "coreStrengths": [
+          "Adaptive real-time reasoning",
+          "State-of-the-art performance",
+          "Reduced hallucinations significantly",
+          "Large context (256K-400K tokens)"
+        ],
+        "useCases": [
+          "Mission-critical enterprise applications",
+          "Advanced coding & development",
+          "Human-like content creation",
+          "AI agent & workflow automation"
+        ]
       },
       {
         "uuid": "ms-3pfgyzb7clmm",
@@ -19769,43 +19713,6 @@
         }
       },
       {
-        "uuid": "ms-e9b6d0043354",
-        "model": "meshy-v7.1/multi-image-to-3d",
-        "type": "Image",
-        "displayName": "Meshy v7.1 Multi-Image-to-3D",
-        "profile": "Meshy v7.1 reconstructs one textured 3D model from up to four views of the same object, with Standard or Ultra 2K geometry, PBR maps up to 8K and optional multi-view texture references.",
-        "logo": "https://static.atlascloud.ai/model/logo/meshy-v7.1-multi-image-to-3d.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MESHY.png",
-        "background": "https://static.atlascloud.ai/model/background/meshy-v7.1-multi-image-to-3d.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/meshy-v7.1-multi-image-to-3d.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/meshy-v7.1-multi-image-to-3d.json",
-        "readme": "https://static.atlascloud.ai/model/readme/meshy-v7.1-multi-image-to-3d.md",
-        "organization": "MESHY",
-        "example": "https://static.atlascloud.ai/model/example/meshy-v7.1-multi-image-to-3d.json",
-        "priority": 485,
-        "categories": [
-          "IMAGE-TO-3D"
-        ],
-        "tags": [
-          "IMAGE-TO-3D",
-          "NEW"
-        ],
-        "familyUUID": "mf-2rybg8c1bhkl",
-        "familyName": "meshy-7.1",
-        "familyDisplayName": "Meshy 7.1 with Adjustable Polygon Budgets",
-        "display_console": true,
-        "price": {
-          "discount": "70",
-          "actual": {
-            "base_price": "0.014"
-          },
-          "origin": {
-            "base_price": "0.02"
-          }
-        }
-      },
-      {
         "uuid": "ms-36684231f032",
         "model": "hi3d/v3.0-quality/image-to-3d",
         "type": "Image",
@@ -19836,43 +19743,6 @@
           "discount": "85",
           "actual": {
             "base_price": "0.017"
-          },
-          "origin": {
-            "base_price": "0.02"
-          }
-        }
-      },
-      {
-        "uuid": "ms-16abdd9550fe",
-        "model": "meshy-v7.1/image-to-3d",
-        "type": "Image",
-        "displayName": "Meshy v7.1 Image-to-3D",
-        "profile": "Meshy v7.1 reconstructs a textured 3D model from one image with Standard, Ultra 2K or Ultra 4K geometry, PBR maps up to 8K and a settable polygon budget.",
-        "logo": "https://static.atlascloud.ai/model/logo/meshy-v7.1-image-to-3d.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MESHY.png",
-        "background": "https://static.atlascloud.ai/model/background/meshy-v7.1-image-to-3d.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/meshy-v7.1-image-to-3d.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/meshy-v7.1-image-to-3d.json",
-        "readme": "https://static.atlascloud.ai/model/readme/meshy-v7.1-image-to-3d.md",
-        "organization": "MESHY",
-        "example": "https://static.atlascloud.ai/model/example/meshy-v7.1-image-to-3d.json",
-        "priority": 484,
-        "categories": [
-          "IMAGE-TO-3D"
-        ],
-        "tags": [
-          "IMAGE-TO-3D",
-          "NEW"
-        ],
-        "familyUUID": "mf-2rybg8c1bhkl",
-        "familyName": "meshy-7.1",
-        "familyDisplayName": "Meshy 7.1 with Adjustable Polygon Budgets",
-        "display_console": true,
-        "price": {
-          "discount": "70",
-          "actual": {
-            "base_price": "0.014"
           },
           "origin": {
             "base_price": "0.02"
@@ -19950,43 +19820,6 @@
           "discount": "100",
           "actual": {
             "base_price": "0.02"
-          },
-          "origin": {
-            "base_price": "0.02"
-          }
-        }
-      },
-      {
-        "uuid": "ms-bf72e7d8c81e",
-        "model": "meshy-v7.1/text-to-3d",
-        "type": "Image",
-        "displayName": "Meshy v7.1 Text-to-3D",
-        "profile": "Meshy v7.1 generates a 3D mesh from a text prompt with Standard, Ultra 2K or Ultra 4K geometry, then optionally textures it in a second stage. Outputs GLB/OBJ/FBX/STL/USDZ/3MF with PBR maps up to 8K.",
-        "logo": "https://static.atlascloud.ai/model/logo/meshy-v7.1-text-to-3d.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MESHY.png",
-        "background": "https://static.atlascloud.ai/model/background/meshy-v7.1-text-to-3d.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/meshy-v7.1-text-to-3d.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/meshy-v7.1-text-to-3d.json",
-        "readme": "https://static.atlascloud.ai/model/readme/meshy-v7.1-text-to-3d.md",
-        "organization": "MESHY",
-        "example": "https://static.atlascloud.ai/model/example/meshy-v7.1-text-to-3d.json",
-        "priority": 483,
-        "categories": [
-          "TEXT-TO-3D"
-        ],
-        "tags": [
-          "TEXT-TO-3D",
-          "NEW"
-        ],
-        "familyUUID": "mf-2rybg8c1bhkl",
-        "familyName": "meshy-7.1",
-        "familyDisplayName": "Meshy 7.1 with Adjustable Polygon Budgets",
-        "display_console": true,
-        "price": {
-          "discount": "70",
-          "actual": {
-            "base_price": "0.014"
           },
           "origin": {
             "base_price": "0.02"
@@ -20111,43 +19944,6 @@
         }
       },
       {
-        "uuid": "ms-934d971283d8",
-        "model": "meshy-v7/multi-image-to-3d",
-        "type": "Image",
-        "displayName": "Meshy v7 Multi-Image-to-3D",
-        "profile": "Meshy v7 Multi-Image-to-3D reconstructs one textured 3D model from up to four views of the same object, so the sides and back follow your reference instead of being inferred. Supports independent multi-view texture references and PBR maps up to 8K.",
-        "logo": "https://static.atlascloud.ai/uploads/models/7a7e0a3a-ce60-4d9a-9a2f-658ddb1ef234.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MESHY.png",
-        "background": "https://static.atlascloud.ai/model/background/meshy-v7-multi-image-to-3d.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/meshy-v7-multi-image-to-3d.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/meshy-v7-multi-image-to-3d.json",
-        "readme": "https://static.atlascloud.ai/model/readme/meshy-v7-multi-image-to-3d.md",
-        "organization": "MESHY",
-        "example": "https://static.atlascloud.ai/model/example/meshy-v7-multi-image-to-3d.json",
-        "priority": 482,
-        "categories": [
-          "IMAGE-TO-3D"
-        ],
-        "tags": [
-          "IMAGE-TO-3D",
-          "NEW"
-        ],
-        "familyUUID": "mf-2p7tmitzdkzv",
-        "familyName": "meshy",
-        "familyDisplayName": "Meshy 7 Multi-View 3D Reconstruction",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.02"
-          },
-          "origin": {
-            "base_price": "0.02"
-          }
-        }
-      },
-      {
         "uuid": "ms-d8f0fff350de",
         "model": "openai/gpt-image-2.5-flare-developer/text-to-image",
         "type": "Image",
@@ -20188,43 +19984,6 @@
         }
       },
       {
-        "uuid": "ms-8224fba2d781",
-        "model": "meshy-v7/image-to-3d",
-        "type": "Image",
-        "displayName": "Meshy v7 Image-to-3D",
-        "profile": "Meshy v7 Image-to-3D reconstructs a textured 3D model from a single image in one request. Outputs GLB/OBJ/FBX/STL/USDZ/3MF with optional PBR maps up to 8K, a settable polygon budget, and optional four-angle preview renders.",
-        "logo": "https://static.atlascloud.ai/uploads/models/33a017c3-99fa-4821-89bc-d7a984e75587.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MESHY.png",
-        "background": "https://static.atlascloud.ai/model/background/meshy-v7-image-to-3d.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/meshy-v7-image-to-3d.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/meshy-v7-image-to-3d.json",
-        "readme": "https://static.atlascloud.ai/model/readme/meshy-v7-image-to-3d.md",
-        "organization": "MESHY",
-        "example": "https://static.atlascloud.ai/model/example/meshy-v7-image-to-3d.json",
-        "priority": 481,
-        "categories": [
-          "IMAGE-TO-3D"
-        ],
-        "tags": [
-          "IMAGE-TO-3D",
-          "NEW"
-        ],
-        "familyUUID": "mf-2p7tmitzdkzv",
-        "familyName": "meshy",
-        "familyDisplayName": "Meshy 7 Multi-View 3D Reconstruction",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.02"
-          },
-          "origin": {
-            "base_price": "0.02"
-          }
-        }
-      },
-      {
         "uuid": "ms-dd76472ec06f",
         "model": "openai/gpt-image-2.5-sunburst-developer/edit",
         "type": "Image",
@@ -20261,43 +20020,6 @@
           },
           "origin": {
             "base_price": "0.03"
-          }
-        }
-      },
-      {
-        "uuid": "ms-201add27f096",
-        "model": "meshy-v7/text-to-3d",
-        "type": "Image",
-        "displayName": "Meshy v7 Text-to-3D",
-        "profile": "Meshy v7 Text-to-3D generates a 3D mesh from a text prompt in two stages: a preview that produces the untextured geometry, and a refine that textures a preview you kept. Outputs GLB/OBJ/FBX/STL/USDZ/3MF with optional PBR maps up to 8K, a settable polygon budget, and A/T-pose output for characters.",
-        "logo": "https://static.atlascloud.ai/uploads/models/c2ccb021-b2e9-46ae-a2f4-63f433f2b9e9.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/MESHY.png",
-        "background": "https://static.atlascloud.ai/model/background/meshy-v7-text-to-3d.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/meshy-v7-text-to-3d.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/meshy-v7-text-to-3d.json",
-        "readme": "https://static.atlascloud.ai/model/readme/meshy-v7-text-to-3d.md",
-        "organization": "MESHY",
-        "example": "https://static.atlascloud.ai/model/example/meshy-v7-text-to-3d.json",
-        "priority": 480,
-        "categories": [
-          "TEXT-TO-3D"
-        ],
-        "tags": [
-          "TEXT-TO-3D",
-          "NEW"
-        ],
-        "familyUUID": "mf-2p7tmitzdkzv",
-        "familyName": "meshy",
-        "familyDisplayName": "Meshy 7 Multi-View 3D Reconstruction",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "base_price": "0.02"
-          },
-          "origin": {
-            "base_price": "0.02"
           }
         }
       },
@@ -21254,70 +20976,6 @@
             "cache_creation_price": "6.25",
             "cache_creation_1h_price": "10",
             "cache_price": "0.5"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
-        "uuid": "ms-t5v8w2x6y9z1",
-        "model": "anthropic/claude-haiku-4.5-20251001",
-        "type": "Text",
-        "displayName": "Claude Haiku 4.5 20251001",
-        "profile": "Compact and highly responsive model optimized for speed, affordability, and lightweight conversational or automation tasks.",
-        "logo": "https://static.atlascloud.ai/model/logo/claude-haiku-4-5-20251001.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/ANTHROPIC.png",
-        "background": "https://static.atlascloud.ai/model/background/anthropic-claude-haiku-4.5-20251001.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/527b7c00-333a-4fb5-88b7-61886a5cbdd1.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/anthropic-claude-haiku-4.5-20251001.json",
-        "readme": "https://static.atlascloud.ai/model/readme/claude-haiku-4-5-20251001.md",
-        "organization": "ANTHROPIC",
-        "example": "https://static.atlascloud.ai/model/example/claude-haiku-4-5-20251001.json",
-        "priority": 474,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "HOT",
-          "CODE"
-        ],
-        "familyUUID": "mf-2bsnpby5v320",
-        "familyName": "anthropic",
-        "familyDisplayName": "Anthropic Claude LLM Models",
-        "parentFamilyUUID": "mf-2ll3jas614e7",
-        "parentFamilyName": "anthropic-api",
-        "parentFamilyDisplayName": "Anthropic Claude LLM API",
-        "contextLength": 200000,
-        "maxCompletionTokens": 64000,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.36",
-        "display_console": false,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "1",
-            "output_price": "5",
-            "cache_creation_price": "1.25",
-            "cache_creation_1h_price": "2",
-            "cache_price": "0.1"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "1",
-            "output_price": "5",
-            "cache_creation_price": "1.25",
-            "cache_creation_1h_price": "2",
-            "cache_price": "0.1"
           }
         },
         "input_modalities": [
@@ -23003,6 +22661,52 @@
         }
       },
       {
+        "uuid": "ms-ks0m1wq75r34",
+        "model": "bytedance/seed-audio-1.5/video-translation",
+        "type": "Audio",
+        "displayName": "Seed Audio 1.5 Video Translation",
+        "profile": "ByteDance Seed Audio 1.5 translates the speech of one source video into a target language and returns the dubbed audio, the dubbed video, and subtitles.",
+        "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-video-translation.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
+        "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-video-translation.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/bytedance-seed-audio-1.5-video-translation.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/bytedance-seed-audio-1.5-video-translation.json",
+        "readme": "https://static.atlascloud.ai/model/readme/bytedance-seed-audio-1.5-video-translation.md",
+        "organization": "BYTEDANCE",
+        "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-video-translation.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO",
+          "VIDEO-TO-AUDIO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "VIDEO-TO-AUDIO",
+          "VIDEO-TRANSLATION",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2s4caoxq4rle",
+        "familyName": "seed-audio-1.5",
+        "familyDisplayName": "Seed Audio 1.5 Multimodal Audio Creation",
+        "parentFamilyUUID": "mf-2brf8kb6xlq0",
+        "parentFamilyName": "bytedance",
+        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
+        "display_console": true,
+        "price": {
+          "discount": "80",
+          "actual": {
+            "base_price": "0.768",
+            "unit": "minute"
+          },
+          "origin": {
+            "base_price": "0.96",
+            "unit": "minute"
+          }
+        }
+      },
+      {
         "uuid": "ms-123191ce6215",
         "model": "topazlabs/standard-v2/image-upscale",
         "type": "Image",
@@ -23239,9 +22943,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "100",
+          "discount": "50",
           "actual": {
-            "base_price": "0.034",
+            "base_price": "0.017",
             "unit": "image"
           },
           "origin": {
@@ -23282,9 +22986,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "100",
+          "discount": "50",
           "actual": {
-            "base_price": "0.034",
+            "base_price": "0.017",
             "unit": "image"
           },
           "origin": {
@@ -23324,9 +23028,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "100",
+          "discount": "50",
           "actual": {
-            "base_price": "0.034",
+            "base_price": "0.017",
             "unit": "image"
           },
           "origin": {
@@ -23366,9 +23070,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "100",
+          "discount": "50",
           "actual": {
-            "base_price": "0.034",
+            "base_price": "0.017",
             "unit": "image"
           },
           "origin": {
@@ -23410,9 +23114,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "100",
+          "discount": "50",
           "actual": {
-            "base_price": "0.05",
+            "base_price": "0.025",
             "unit": "image"
           },
           "origin": {
@@ -23452,9 +23156,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "100",
+          "discount": "50",
           "actual": {
-            "base_price": "0.034",
+            "base_price": "0.017",
             "unit": "image"
           },
           "origin": {
@@ -23494,9 +23198,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "100",
+          "discount": "50",
           "actual": {
-            "base_price": "0.034",
+            "base_price": "0.017",
             "unit": "image"
           },
           "origin": {
@@ -23536,9 +23240,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "100",
+          "discount": "50",
           "actual": {
-            "base_price": "0.034",
+            "base_price": "0.017",
             "unit": "image"
           },
           "origin": {
@@ -24100,48 +23804,6 @@
         }
       },
       {
-        "uuid": "ms-njo4pd1zhzt8",
-        "model": "bytedance/seed-audio-1.5/image-to-audio",
-        "type": "Audio",
-        "displayName": "Seed Audio 1.5 Image-to-Audio",
-        "profile": "ByteDance Seed Audio 1.5 generates speech, sound effects, and music that fit the characters and scene in one reference image, up to about 6 minutes.",
-        "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-image-to-audio.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
-        "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-image-to-audio.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/bytedance-seed-audio-1.5-image-to-audio.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/bytedance-seed-audio-1.5-image-to-audio.json",
-        "readme": "https://static.atlascloud.ai/model/readme/bytedance-seed-audio-1.5-image-to-audio.md",
-        "organization": "BYTEDANCE",
-        "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-image-to-audio.json",
-        "priority": 100,
-        "categories": [
-          "TEXT-TO-AUDIO"
-        ],
-        "tags": [
-          "TEXT-TO-AUDIO",
-          "IMAGE-TO-AUDIO",
-          "AUDIO",
-          "NEW"
-        ],
-        "familyUUID": "mf-2s4caoxq4rle",
-        "familyName": "seed-audio-1.5",
-        "familyDisplayName": "Seed Audio 1.5 Multimodal Audio Creation",
-        "parentFamilyUUID": "mf-2brf8kb6xlq0",
-        "parentFamilyName": "bytedance",
-        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
-        "display_console": true,
-        "price": {
-          "discount": "30",
-          "actual": {
-            "base_price": "0.072"
-          },
-          "origin": {
-            "base_price": "0.24"
-          }
-        }
-      },
-      {
         "uuid": "ms-a6oe2izkdrrg",
         "model": "bytedance/seed-audio-1.5/audio-separate",
         "type": "Audio",
@@ -24158,10 +23820,10 @@
         "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-audio-separate.json",
         "priority": 100,
         "categories": [
-          "TEXT-TO-AUDIO"
+          "AUDIO-TO-AUDIO"
         ],
         "tags": [
-          "TEXT-TO-AUDIO",
+          "AUDIO-TO-AUDIO",
           "AUDIO-SEPARATE",
           "AUDIO",
           "NEW"
@@ -24174,96 +23836,14 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "30",
+          "discount": "80",
           "actual": {
-            "base_price": "0.024"
+            "base_price": "0.064",
+            "unit": "minute"
           },
           "origin": {
-            "base_price": "0.08"
-          }
-        }
-      },
-      {
-        "uuid": "ms-y0tn7z1usevx",
-        "model": "bytedance/seed-audio-1.5/video-dubbing",
-        "type": "Audio",
-        "displayName": "Seed Audio 1.5 Video Dubbing",
-        "profile": "ByteDance Seed Audio 1.5 replaces the voice of one source video in the target language and returns the dubbed video plus subtitles. One charge covers the whole call.",
-        "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-video-dubbing.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
-        "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-video-dubbing.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/bytedance-seed-audio-1.5-video-dubbing.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/bytedance-seed-audio-1.5-video-dubbing.json",
-        "readme": "https://static.atlascloud.ai/model/readme/bytedance-seed-audio-1.5-video-dubbing.md",
-        "organization": "BYTEDANCE",
-        "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-video-dubbing.json",
-        "priority": 100,
-        "categories": [
-          "TEXT-TO-AUDIO"
-        ],
-        "tags": [
-          "TEXT-TO-AUDIO",
-          "VIDEO-DUBBING",
-          "AUDIO",
-          "NEW"
-        ],
-        "familyUUID": "mf-2s4caoxq4rle",
-        "familyName": "seed-audio-1.5",
-        "familyDisplayName": "Seed Audio 1.5 Multimodal Audio Creation",
-        "parentFamilyUUID": "mf-2brf8kb6xlq0",
-        "parentFamilyName": "bytedance",
-        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
-        "display_console": true,
-        "price": {
-          "discount": "30",
-          "actual": {
-            "base_price": "0.288"
-          },
-          "origin": {
-            "base_price": "0.96"
-          }
-        }
-      },
-      {
-        "uuid": "ms-j1ut4x3vmdj9",
-        "model": "bytedance/seed-audio-1.5/voice-clone",
-        "type": "Audio",
-        "displayName": "Seed Audio 1.5 Voice Clone",
-        "profile": "ByteDance Seed Audio 1.5 speaks a prompt in the voices of one to six reference audios, up to about 6 minutes.",
-        "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-voice-clone.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
-        "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-voice-clone.png",
-        "coverUrl": "https://static.atlascloud.ai/model/cover/bytedance-seed-audio-1.5-voice-clone.jpg",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/bytedance-seed-audio-1.5-voice-clone.json",
-        "readme": "https://static.atlascloud.ai/model/readme/bytedance-seed-audio-1.5-voice-clone.md",
-        "organization": "BYTEDANCE",
-        "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-voice-clone.json",
-        "priority": 100,
-        "categories": [
-          "TEXT-TO-SPEECH"
-        ],
-        "tags": [
-          "TEXT-TO-SPEECH",
-          "VOICE-CLONE",
-          "AUDIO",
-          "NEW"
-        ],
-        "familyUUID": "mf-2s4caoxq4rle",
-        "familyName": "seed-audio-1.5",
-        "familyDisplayName": "Seed Audio 1.5 Multimodal Audio Creation",
-        "parentFamilyUUID": "mf-2brf8kb6xlq0",
-        "parentFamilyName": "bytedance",
-        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
-        "display_console": true,
-        "price": {
-          "discount": "30",
-          "actual": {
-            "base_price": "0.072"
-          },
-          "origin": {
-            "base_price": "0.24"
+            "base_price": "0.08",
+            "unit": "minute"
           }
         }
       },
@@ -24272,7 +23852,7 @@
         "model": "bytedance/seed-audio-1.5/text-to-audio",
         "type": "Audio",
         "displayName": "Seed Audio 1.5 Text-to-Audio",
-        "profile": "ByteDance Seed Audio 1.5 turns a text prompt into one audio clip, up to about 6 minutes. Timestamps and stem instructions stay inside the prompt.",
+        "profile": "ByteDance Seed Audio 1.5 turns a text prompt into one mixed audio clip, up to about 6 minutes. Add up to six reference audios to speak in their voices, or one reference image to match its scene. Timestamps stay inside the prompt.",
         "logo": "https://static.atlascloud.ai/model/logo/bytedance-seed-audio-1.5-text-to-audio.png",
         "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
         "background": "https://static.atlascloud.ai/model/background/bytedance-seed-audio-1.5-text-to-audio.png",
@@ -24288,6 +23868,8 @@
         ],
         "tags": [
           "TEXT-TO-AUDIO",
+          "VOICE-CLONE",
+          "IMAGE-TO-AUDIO",
           "AUDIO",
           "NEW"
         ],
@@ -24299,12 +23881,14 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "30",
+          "discount": "80",
           "actual": {
-            "base_price": "0.072"
+            "base_price": "0.192",
+            "unit": "minute"
           },
           "origin": {
-            "base_price": "0.24"
+            "base_price": "0.24",
+            "unit": "minute"
           }
         }
       },
@@ -24325,10 +23909,9 @@
         "example": "https://static.atlascloud.ai/model/example/bytedance-seed-audio-1.5-video-to-audio.json",
         "priority": 100,
         "categories": [
-          "TEXT-TO-AUDIO"
+          "VIDEO-TO-AUDIO"
         ],
         "tags": [
-          "TEXT-TO-AUDIO",
           "VIDEO-TO-AUDIO",
           "AUDIO",
           "NEW"
@@ -24341,12 +23924,14 @@
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
         "display_console": true,
         "price": {
-          "discount": "30",
+          "discount": "80",
           "actual": {
-            "base_price": "0.432"
+            "base_price": "1.152",
+            "unit": "minute"
           },
           "origin": {
-            "base_price": "1.44"
+            "base_price": "1.44",
+            "unit": "minute"
           }
         }
       },
@@ -24815,7 +24400,8 @@
         "example": "https://static.atlascloud.ai/model/example/sonilo-v1.1-video-to-music.json",
         "priority": 100,
         "categories": [
-          "TEXT-TO-AUDIO"
+          "TEXT-TO-AUDIO",
+          "VIDEO-TO-AUDIO"
         ],
         "tags": [
           "TEXT-TO-AUDIO",
@@ -24857,7 +24443,8 @@
         "example": "https://static.atlascloud.ai/model/example/sonilo-v1.1-video-to-sound-effects.json",
         "priority": 100,
         "categories": [
-          "TEXT-TO-AUDIO"
+          "TEXT-TO-AUDIO",
+          "VIDEO-TO-AUDIO"
         ],
         "tags": [
           "TEXT-TO-AUDIO",
@@ -24979,7 +24566,8 @@
         "example": "https://static.atlascloud.ai/model/example/mirelo-sfx-2.0-video-to-audio.json",
         "priority": 100,
         "categories": [
-          "TEXT-TO-AUDIO"
+          "TEXT-TO-AUDIO",
+          "VIDEO-TO-AUDIO"
         ],
         "tags": [
           "TEXT-TO-AUDIO",
@@ -25922,7 +25510,9 @@
         "organization": "KUAISHOU",
         "example": "https://static.atlascloud.ai/model/example/kwaivgi-kling-v4.0-custom-voice.json",
         "priority": 100,
-        "categories": null,
+        "categories": [
+          "AUDIO-TO-AUDIO"
+        ],
         "tags": [
           "AUDIO-TO-AUDIO",
           "VOICE-CLONE",
