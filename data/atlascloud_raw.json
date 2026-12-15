@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T16:51:55",
+  "fetched_at": "2026-12-15T20:59:52",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -407,6 +407,81 @@
         ]
       },
       {
+        "uuid": "ms-zv2r2apq2fnz",
+        "model": "deepseek-ai/deepseek-v4.1-flash-1214",
+        "type": "Text",
+        "displayName": "DeepSeek V4.1 Flash 1214",
+        "profile": "High-speed DeepSeek model for efficient reasoning, agile coding, and cost-effective AI workloads.",
+        "logo": "https://static.atlascloud.ai/model/logo/deepseek-ai-deepseek-v3.2-exp.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/DEEPSEEK.png",
+        "background": "https://static.atlascloud.ai/model/background/deepseek-ai-deepseek-v4.1-flash-1214.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/63c708b2-631e-424f-b28a-c40d9a4e44a8.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/deepseek-ai-deepseek-v4.1-flash-1214.json",
+        "readme": "https://static.atlascloud.ai/model/readme/deepseek-ai-deepseek-v4.1-flash-1214.md",
+        "organization": "DEEPSEEK",
+        "example": "https://static.atlascloud.ai/model/example/deepseek-ai-deepseek-v3.2-exp.json",
+        "priority": 208888,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM",
+          "NEW",
+          "HOT"
+        ],
+        "contextLength": 1048576,
+        "maxCompletionTokens": 393216,
+        "avgTotalTPS": "22.56",
+        "avgLatency": "0.26",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "type": "flat",
+            "input_price": "0.3",
+            "output_price": "1.2",
+            "cache_price": "0.006"
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "0.3",
+            "output_price": "1.2",
+            "cache_price": "0.006"
+          }
+        },
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_sampling_parameters": [
+          "temperature",
+          "top_p",
+          "top_k",
+          "min_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "stop",
+          "seed",
+          "max_tokens",
+          "logit_bias"
+        ],
+        "supported_features": [
+          "json_mode",
+          "structured_outputs",
+          "tools",
+          "reasoning"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ],
+        "architectureType": "Mixture-of-Experts (MoE)"
+      },
+      {
         "uuid": "ms-hf7m0dqdzxkx",
         "model": "deepseek-ai/deepseek-v4.1-flash-1017",
         "type": "Text",
@@ -418,7 +493,7 @@
         "coverUrl": "https://static.atlascloud.ai/uploads/models/63c708b2-631e-424f-b28a-c40d9a4e44a8.png",
         "coverVideo": "",
         "schema": "https://static.atlascloud.ai/model/schema/deepseek-ai-deepseek-v4.1-flash-1017.json",
-        "readme": "https://static.atlascloud.ai/model/readme/deepseek-ai-deepseek-v3.2-exp.md",
+        "readme": "https://static.atlascloud.ai/model/readme/deepseek-ai-deepseek-v4.1-flash-1017.md",
         "organization": "DEEPSEEK",
         "example": "https://static.atlascloud.ai/model/example/deepseek-ai-deepseek-v3.2-exp.json",
         "priority": 208888,
@@ -762,7 +837,7 @@
         "coverUrl": "https://static.atlascloud.ai/uploads/models/63c708b2-631e-424f-b28a-c40d9a4e44a8.png",
         "coverVideo": "",
         "schema": "https://static.atlascloud.ai/model/schema/deepseek-ai-deepseek-v4.1-flash.json",
-        "readme": "https://static.atlascloud.ai/model/readme/deepseek-ai-deepseek-v3.2-exp.md",
+        "readme": "https://static.atlascloud.ai/model/readme/deepseek-ai-deepseek-v4.1-flash.md",
         "organization": "DEEPSEEK",
         "example": "https://static.atlascloud.ai/model/example/deepseek-ai-deepseek-v3.2-exp.json",
         "priority": 108888,
@@ -22657,6 +22732,133 @@
           },
           "origin": {
             "base_price": "0.4"
+          }
+        }
+      },
+      {
+        "uuid": "ms-48937bec7ea7",
+        "model": "kwaivgi/kling-v4.5-preview/draft-complete",
+        "type": "Video",
+        "displayName": "Kling Video 4.5 Preview Draft Complete",
+        "profile": "Kling 4.5 Preview Draft Complete turns a completed 480p Kling 4.5 Preview draft into its 1080p final cut, keeping the draft's prompt, frames, duration and aspect ratio.",
+        "logo": "https://static.atlascloud.ai/model/logo/kwaivgi-kling-v4.5-preview-draft-complete.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/KUAISHOU.png",
+        "background": "https://static.atlascloud.ai/model/background/kwaivgi-kling-v4.5-preview-draft-complete.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/kwaivgi-kling-v4.5-preview-draft-complete.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/kwaivgi-kling-v4.5-preview-draft-complete.json",
+        "readme": "https://static.atlascloud.ai/model/readme/kwaivgi-kling-v4.5-preview-draft-complete.md",
+        "organization": "KUAISHOU",
+        "example": "https://static.atlascloud.ai/model/example/kwaivgi-kling-v4.5-preview-draft-complete.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "DRAFT-COMPLETE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2spitb7ki99u",
+        "familyName": "kling-4.5-preview",
+        "familyDisplayName": "Kling 4.5 Preview API for 45-Second Single Takes",
+        "parentFamilyUUID": "mf-2l6qag471zt2",
+        "parentFamilyName": "kwaivgi",
+        "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
+        "display_console": true,
+        "price": {
+          "discount": "70",
+          "actual": {
+            "base_price": "0.224",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.32",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-e98695ad1407",
+        "model": "kwaivgi/kling-v4.5-preview/image-to-video",
+        "type": "Video",
+        "displayName": "Kling Video 4.5 Preview Image-to-Video",
+        "profile": "Kling 4.5 Preview animates a first frame, a last frame or both into a 3-45 second video at 480p or 1080p, with stronger motion and more nuanced character performance.",
+        "logo": "https://static.atlascloud.ai/model/logo/kwaivgi-kling-v4.5-preview-image-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/KUAISHOU.png",
+        "background": "https://static.atlascloud.ai/model/background/kwaivgi-kling-v4.5-preview-image-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/kwaivgi-kling-v4.5-preview-image-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/kwaivgi-kling-v4.5-preview-image-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/kwaivgi-kling-v4.5-preview-image-to-video.md",
+        "organization": "KUAISHOU",
+        "example": "https://static.atlascloud.ai/model/example/kwaivgi-kling-v4.5-preview-image-to-video.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-VIDEO"
+        ],
+        "tags": [
+          "IMAGE-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2spitb7ki99u",
+        "familyName": "kling-4.5-preview",
+        "familyDisplayName": "Kling 4.5 Preview API for 45-Second Single Takes",
+        "parentFamilyUUID": "mf-2l6qag471zt2",
+        "parentFamilyName": "kwaivgi",
+        "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
+        "display_console": true,
+        "price": {
+          "discount": "70",
+          "actual": {
+            "base_price": "0.06",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.086",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-f1375fb47bae",
+        "model": "kwaivgi/kling-v4.5-preview/text-to-video",
+        "type": "Video",
+        "displayName": "Kling Video 4.5 Preview Text-to-Video",
+        "profile": "Kling 4.5 Preview turns a text prompt into a 3-45 second video at 480p or 1080p, with stronger motion, steadier complex camera work and more nuanced character performance.",
+        "logo": "https://static.atlascloud.ai/model/logo/kwaivgi-kling-v4.5-preview-text-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/KUAISHOU.png",
+        "background": "https://static.atlascloud.ai/model/background/kwaivgi-kling-v4.5-preview-text-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/kwaivgi-kling-v4.5-preview-text-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/kwaivgi-kling-v4.5-preview-text-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/kwaivgi-kling-v4.5-preview-text-to-video.md",
+        "organization": "KUAISHOU",
+        "example": "https://static.atlascloud.ai/model/example/kwaivgi-kling-v4.5-preview-text-to-video.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-VIDEO"
+        ],
+        "tags": [
+          "TEXT-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2spitb7ki99u",
+        "familyName": "kling-4.5-preview",
+        "familyDisplayName": "Kling 4.5 Preview API for 45-Second Single Takes",
+        "parentFamilyUUID": "mf-2l6qag471zt2",
+        "parentFamilyName": "kwaivgi",
+        "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
+        "display_console": true,
+        "price": {
+          "discount": "70",
+          "actual": {
+            "base_price": "0.06",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.086",
+            "unit": "second"
           }
         }
       },

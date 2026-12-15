@@ -1,29 +1,30 @@
-## 🔔 Token 定价变动（2026-12-14 16:58:53）
+## 🔔 Token 定价变动（2026-12-15 21:07:05）
 
 | 模型 | 源 | 字段 | 旧值 | 新值 | 货币 |
 | --- | --- | --- | ---: | ---: | --- |
-| DeepSeek V4 Pro | openrouter | 输入 | 0.89 | 0.762212 | USD |
-| DeepSeek V4 Pro | openrouter | 输出 | 1.5069 | 1.5028 | USD |
-| DeepSeek V4.1 Flash | openrouter | 输入 | 0.14 | 0.05 | USD |
-| DeepSeek V4.1 Flash | openrouter | 输出 | 0.42 | 0.48 | USD |
+| DeepSeek V4 Pro | openrouter | 输入 | 0.762212 | 0.70318 | USD |
+| DeepSeek V4 Pro | openrouter | 输出 | 1.5028 | 1.5369 | USD |
+| Kimi K3 | openrouter | 输入 | 1.5 | 0.192 | USD |
+| Kimi K3 | openrouter | 输出 | 7.5 | 15.9 | USD |
 
 ## 🆕 新模型雷达（未登记候选，待人工确认）
 
-扫描 OpenRouter 全量 469 个模型，发现 **11** 个未登记候选（疑似旗舰 **7** 个）：
+扫描 OpenRouter 全量 471 个模型，发现 **12** 个未登记候选（疑似旗舰 **7** 个）：
 
 | 模型 | 厂商 | 上架 | 距今 | 输入 $/1M | 输出 $/1M | 判定 |
 |---|---|---|---|---|---|---|
-| `mistralai/pixtral-large-2502`（Pixtral Large 2502） | Mistral | 2026-11-20 | 24 天 | $2 | $6 | 疑似旗舰 |
-| `qwen/qwen4-max`（Qwen4 Max） | 通义千问 | 2026-11-16 | 28 天 | $1.425 | $4.275 | 疑似旗舰 |
-| `anthropic/claude-fable-5.2`（Claude Fable 5.2） | Anthropic | 2026-11-09 | 34 天 | $8 | $40 | 疑似旗舰 |
-| `anthropic/claude-mythos-5.2`（Claude Mythos 5.2） | Anthropic | 2026-11-09 | 35 天 | $8 | $40 | 疑似旗舰 |
-| `anthropic/claude-mythos-5`（Claude Mythos 5） | Anthropic | 2026-10-29 | 46 天 | $10 | $50 | 疑似旗舰 |
-| `anthropic/claude-mythos-5.1`（Claude Mythos 5.1） | Anthropic | 2026-10-29 | 46 天 | $10 | $50 | 疑似旗舰 |
-| `openai/gpt-5.6-cyber`（GPT-5.6 Cyber） | OpenAI | 2026-10-29 | 46 天 | $12.5 | $75 | 疑似旗舰 |
-| `openai/gpt-6.3-astra`（GPT-6.3 Astra） | OpenAI | 2026-12-11 | 3 天 | $8 | $40 | 新增档位 |
-| `openai/gpt-6.2-astra-pro`（GPT-6.2 Astra Pro） | OpenAI | 2026-11-17 | 26 天 | $8 | $40 | 新增档位 |
-| `openai/gpt-6.2-sol-pro`（GPT-6.2 Sol Pro） | OpenAI | 2026-11-17 | 26 天 | $2 | $10 | 新增档位 |
-| `openai/gpt-6.1-terra-pro`（GPT-6.1 Terra Pro） | OpenAI | 2026-10-26 | 48 天 | $1 | $5 | 新增档位 |
+| `mistralai/pixtral-large-2502`（Pixtral Large 2502） | Mistral | 2026-11-20 | 25 天 | $2 | $6 | 疑似旗舰 |
+| `qwen/qwen4-max`（Qwen4 Max） | 通义千问 | 2026-11-16 | 29 天 | $1.425 | $4.275 | 疑似旗舰 |
+| `anthropic/claude-fable-5.2`（Claude Fable 5.2） | Anthropic | 2026-11-09 | 36 天 | $8 | $40 | 疑似旗舰 |
+| `anthropic/claude-mythos-5.2`（Claude Mythos 5.2） | Anthropic | 2026-11-09 | 36 天 | $8 | $40 | 疑似旗舰 |
+| `anthropic/claude-mythos-5`（Claude Mythos 5） | Anthropic | 2026-10-29 | 47 天 | $10 | $50 | 疑似旗舰 |
+| `anthropic/claude-mythos-5.1`（Claude Mythos 5.1） | Anthropic | 2026-10-29 | 47 天 | $10 | $50 | 疑似旗舰 |
+| `openai/gpt-5.6-cyber`（GPT-5.6 Cyber） | OpenAI | 2026-10-29 | 47 天 | $12.5 | $75 | 疑似旗舰 |
+| `qwen/qwen3.8-flash-next`（Qwen3.8 Flash Next） | 通义千问 | 2026-12-15 | 0 天 | $0.15 | $0.5 | 新增档位 |
+| `openai/gpt-6.3-astra`（GPT-6.3 Astra） | OpenAI | 2026-12-11 | 4 天 | $8 | $40 | 新增档位 |
+| `openai/gpt-6.2-astra-pro`（GPT-6.2 Astra Pro） | OpenAI | 2026-11-17 | 28 天 | $8 | $40 | 新增档位 |
+| `openai/gpt-6.2-sol-pro`（GPT-6.2 Sol Pro） | OpenAI | 2026-11-17 | 28 天 | $2 | $10 | 新增档位 |
+| `openai/gpt-6.1-terra-pro`（GPT-6.1 Terra Pro） | OpenAI | 2026-10-26 | 50 天 | $1 | $5 | 新增档位 |
 
 <details><summary>待登记 YAML（粘贴到 <code>config/new_models.yml</code>）</summary>
 

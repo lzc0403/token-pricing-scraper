@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14 16:58:55",
+  "generated_at": "2026-12-15 21:07:08",
   "stats": {
     "total": 71,
-    "suspects": 21,
+    "suspects": 24,
     "high": 4,
-    "med": 16,
-    "low": 1,
-    "tier1": 17,
+    "med": 18,
+    "low": 2,
+    "tier1": 20,
     "tier2": 4,
     "tier1_high": 0,
     "gate": "pass"
@@ -36,6 +36,33 @@
         "input_rmb": 0.4879,
         "output_rmb": 9.8,
         "canonical": "GLM-5.3",
+        "is_lowest_input": "yes"
+      }
+    },
+    {
+      "tier": 1,
+      "code": "CACHE_SUSPECT",
+      "severity": "med",
+      "source": "openrouter",
+      "canonical": "Kimi K3",
+      "msg": "缓存命中价(0.182) 接近输入价(0.192)，异常偏高",
+      "record": {
+        "source": "openrouter",
+        "model_raw": "Kimi K3",
+        "input": 0.192,
+        "output": 15.9,
+        "cache_hit": 0.182,
+        "cache_write": null,
+        "context": "1.04858M",
+        "condition": null,
+        "unit": "1M tokens",
+        "currency": "USD",
+        "openrouter_id": "moonshotai/kimi-k3",
+        "openrouter_prompt_per_token": "0.000000192",
+        "openrouter_completion_per_token": "0.0000159",
+        "input_rmb": 1.344,
+        "output_rmb": 111.3,
+        "canonical": "Kimi K3",
         "is_lowest_input": "yes"
       }
     },
@@ -165,12 +192,12 @@
       "severity": "med",
       "source": "openrouter",
       "canonical": "DeepSeek V4 Pro",
-      "msg": "缓存/输入比率(28%) 偏离同模型基准(8%) 超 15%，疑似缓存价缺失/估算口径不一致",
+      "msg": "缓存/输入比率(30%) 偏离同模型基准(8%) 超 15%，疑似缓存价缺失/估算口径不一致",
       "record": {
         "source": "openrouter",
         "model_raw": "DeepSeek V4 Pro",
-        "input": 0.762212,
-        "output": 1.5028,
+        "input": 0.70318,
+        "output": 1.5369,
         "cache_hit": 0.21,
         "cache_write": null,
         "context": "1.04858M",
@@ -178,10 +205,10 @@
         "unit": "1M tokens",
         "currency": "USD",
         "openrouter_id": "deepseek/deepseek-v4-pro",
-        "openrouter_prompt_per_token": "0.000000762212",
-        "openrouter_completion_per_token": "0.0000015028",
-        "input_rmb": 5.335484,
-        "output_rmb": 10.5196,
+        "openrouter_prompt_per_token": "0.00000070318",
+        "openrouter_completion_per_token": "0.0000015369",
+        "input_rmb": 4.92226,
+        "output_rmb": 10.7583,
         "canonical": "DeepSeek V4 Pro",
         "is_lowest_input": "yes"
       }
@@ -442,24 +469,51 @@
       "tier": 1,
       "code": "CACHE_RATIO_ANOMALY",
       "severity": "med",
-      "source": "aliyun_bailian",
+      "source": "atlascloud",
       "canonical": "Kimi K3",
-      "msg": "缓存/输入比率(20%) 偏离同模型基准(10%) 超 15%，疑似缓存价缺失/估算口径不一致",
+      "msg": "缓存/输入比率(10%) 偏离同模型基准(20%) 超 15%，疑似缓存价缺失/估算口径不一致",
       "record": {
-        "source": "aliyun_bailian",
-        "model_raw": "kimi-k3",
-        "input": 20.0,
-        "output": 100.0,
-        "cache_hit": 4.0,
+        "source": "atlascloud",
+        "model_raw": "Kimi K3",
+        "input": 3.0,
+        "output": 15.0,
+        "cache_hit": 0.3,
         "cache_write": null,
-        "context": null,
+        "context": "1.04858M",
         "condition": null,
         "unit": "1M tokens",
-        "currency": "CNY",
-        "input_rmb": 20.0,
-        "output_rmb": 100.0,
+        "currency": "USD",
+        "input_rmb": 21.0,
+        "output_rmb": 105.0,
         "canonical": "Kimi K3",
         "is_lowest_input": "no"
+      }
+    },
+    {
+      "tier": 1,
+      "code": "CACHE_RATIO_ANOMALY",
+      "severity": "med",
+      "source": "openrouter",
+      "canonical": "Kimi K3",
+      "msg": "缓存/输入比率(95%) 偏离同模型基准(20%) 超 15%，疑似缓存价缺失/估算口径不一致",
+      "record": {
+        "source": "openrouter",
+        "model_raw": "Kimi K3",
+        "input": 0.192,
+        "output": 15.9,
+        "cache_hit": 0.182,
+        "cache_write": null,
+        "context": "1.04858M",
+        "condition": null,
+        "unit": "1M tokens",
+        "currency": "USD",
+        "openrouter_id": "moonshotai/kimi-k3",
+        "openrouter_prompt_per_token": "0.000000192",
+        "openrouter_completion_per_token": "0.0000159",
+        "input_rmb": 1.344,
+        "output_rmb": 111.3,
+        "canonical": "Kimi K3",
+        "is_lowest_input": "yes"
       }
     },
     {
@@ -473,6 +527,19 @@
         "min": 0.4879,
         "max": 9.8,
         "ratio": 20.1
+      }
+    },
+    {
+      "tier": 1,
+      "code": "DIVERGE",
+      "severity": "low",
+      "source": null,
+      "canonical": "Kimi K3",
+      "msg": "跨源输入价离散 15.6× (最低 1.344 / 最高 21.0)，建议人工核对是否同规格模型",
+      "record": {
+        "min": 1.344,
+        "max": 21.0,
+        "ratio": 15.6
       }
     },
     {
