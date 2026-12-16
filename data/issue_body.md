@@ -1,22 +1,20 @@
-## 🔔 Token 定价变动（2026-12-15 21:07:05）
+## 🔔 Token 定价变动（2026-12-16 13:07:01）
 
 | 模型 | 源 | 字段 | 旧值 | 新值 | 货币 |
 | --- | --- | --- | ---: | ---: | --- |
-| DeepSeek V4 Pro | openrouter | 输入 | 0.762212 | 0.70318 | USD |
-| DeepSeek V4 Pro | openrouter | 输出 | 1.5028 | 1.5369 | USD |
-| Kimi K3 | openrouter | 输入 | 1.5 | 0.192 | USD |
-| Kimi K3 | openrouter | 输出 | 7.5 | 15.9 | USD |
+| DeepSeek V4 Pro | openrouter | 输入 | 0.70318 | 0.888188 | USD |
+| DeepSeek V4 Pro | openrouter | 输出 | 1.5369 | 1.5082 | USD |
 
 ## 🆕 新模型雷达（未登记候选，待人工确认）
 
-扫描 OpenRouter 全量 471 个模型，发现 **12** 个未登记候选（疑似旗舰 **7** 个）：
+扫描 OpenRouter 全量 473 个模型，发现 **12** 个未登记候选（疑似旗舰 **7** 个）：
 
 | 模型 | 厂商 | 上架 | 距今 | 输入 $/1M | 输出 $/1M | 判定 |
 |---|---|---|---|---|---|---|
-| `mistralai/pixtral-large-2502`（Pixtral Large 2502） | Mistral | 2026-11-20 | 25 天 | $2 | $6 | 疑似旗舰 |
-| `qwen/qwen4-max`（Qwen4 Max） | 通义千问 | 2026-11-16 | 29 天 | $1.425 | $4.275 | 疑似旗舰 |
+| `mistralai/pixtral-large-2502`（Pixtral Large 2502） | Mistral | 2026-11-20 | 26 天 | $2 | $6 | 疑似旗舰 |
+| `qwen/qwen4-max`（Qwen4 Max） | 通义千问 | 2026-11-16 | 30 天 | $1.425 | $4.275 | 疑似旗舰 |
 | `anthropic/claude-fable-5.2`（Claude Fable 5.2） | Anthropic | 2026-11-09 | 36 天 | $8 | $40 | 疑似旗舰 |
-| `anthropic/claude-mythos-5.2`（Claude Mythos 5.2） | Anthropic | 2026-11-09 | 36 天 | $8 | $40 | 疑似旗舰 |
+| `anthropic/claude-mythos-5.2`（Claude Mythos 5.2） | Anthropic | 2026-11-09 | 37 天 | $8 | $40 | 疑似旗舰 |
 | `anthropic/claude-mythos-5`（Claude Mythos 5） | Anthropic | 2026-10-29 | 47 天 | $10 | $50 | 疑似旗舰 |
 | `anthropic/claude-mythos-5.1`（Claude Mythos 5.1） | Anthropic | 2026-10-29 | 47 天 | $10 | $50 | 疑似旗舰 |
 | `openai/gpt-5.6-cyber`（GPT-5.6 Cyber） | OpenAI | 2026-10-29 | 47 天 | $12.5 | $75 | 疑似旗舰 |

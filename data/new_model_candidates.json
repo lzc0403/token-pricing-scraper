@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15 21:07:05",
+  "generated_at": "2026-12-16 13:07:01",
   "enabled": true,
   "lookback_days": 60,
-  "scanned": 471,
+  "scanned": 473,
   "known_count": 207,
   "candidates": [
     {
@@ -12,13 +12,13 @@
       "family": "Mistral",
       "region": "overseas",
       "created": "2026-11-20",
-      "age_days": 25,
+      "age_days": 26,
       "input_usd_per_m": 2.0,
       "output_usd_per_m": 6.0,
       "context": "128K",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 25 天 · Mistral 系候选最高价档"
+      "reason": "新上架 26 天 · Mistral 系候选最高价档"
     },
     {
       "id": "qwen/qwen4-max",
@@ -27,13 +27,13 @@
       "family": "通义千问",
       "region": "domestic",
       "created": "2026-11-16",
-      "age_days": 29,
+      "age_days": 30,
       "input_usd_per_m": 1.425,
       "output_usd_per_m": 4.275,
       "context": "1M",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 29 天 · 通义千问 系候选最高价档"
+      "reason": "新上架 30 天 · 通义千问 系候选最高价档"
     },
     {
       "id": "anthropic/claude-fable-5.2",
@@ -57,13 +57,13 @@
       "family": "Anthropic",
       "region": "overseas",
       "created": "2026-11-09",
-      "age_days": 36,
+      "age_days": 37,
       "input_usd_per_m": 8.0,
       "output_usd_per_m": 40.0,
       "context": "1M",
       "flagship": true,
       "registered": false,
-      "reason": "新上架 36 天 · Anthropic 系候选最高价档"
+      "reason": "新上架 37 天 · Anthropic 系候选最高价档"
     },
     {
       "id": "anthropic/claude-mythos-5",

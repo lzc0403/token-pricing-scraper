@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T20:59:52",
+  "fetched_at": "2026-12-16T12:59:46",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -14997,6 +14997,12 @@
           "NEW",
           "HOT"
         ],
+        "familyUUID": "mf-2sr2wf1snm27",
+        "familyName": "gpt-6.3-astra",
+        "familyDisplayName": "GPT-6.3 Astra API for End-to-End Software Builds",
+        "parentFamilyUUID": "mf-2c1b7akvxzln",
+        "parentFamilyName": "openai",
+        "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
         "contextLength": 1050000,
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
@@ -22732,6 +22738,50 @@
           },
           "origin": {
             "base_price": "0.4"
+          }
+        }
+      },
+      {
+        "uuid": "ms-3196392ee832",
+        "model": "byteplus/image/upscaler",
+        "type": "Image",
+        "displayName": "BytePlus Image Upscaler",
+        "profile": "BytePlus AI MediaKit image quality enhancement: upscale an image up to 30x with three tiers - standard (fast classic enhancement), professional (fine texture restoration) and max (generative large-model restoration).",
+        "logo": "https://static.atlascloud.ai/model/logo/byteplus-image-upscaler.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEPLUS.png",
+        "background": "https://static.atlascloud.ai/model/background/byteplus-image-upscaler.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/byteplus-image-upscaler.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/byteplus-image-upscaler.json",
+        "readme": "https://static.atlascloud.ai/model/readme/byteplus-image-upscaler.md",
+        "organization": "BYTEPLUS",
+        "example": "https://static.atlascloud.ai/model/example/byteplus-image-upscaler.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE",
+          "IMAGE-TOOLS"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "IMAGE-TOOLS",
+          "UPSCALE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2srhhk1dht9r",
+        "familyName": "byteplus-image-upscaler",
+        "familyDisplayName": "BytePlus Image Upscaler",
+        "parentFamilyUUID": "mf-2brf8kb6xlq0",
+        "parentFamilyName": "bytedance",
+        "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.001"
+          },
+          "origin": {
+            "base_price": "0.001"
           }
         }
       },
