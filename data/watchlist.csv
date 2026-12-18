@@ -1,7 +1,7 @@
 ﻿source,model_raw,input,output,cache_hit,cache_write,cache_storage,context,condition,unit,currency,input_rmb,output_rmb,canonical,is_lowest_input
 aliyun,Qwen3.7-Max,14.4,43.2,2.88,,,,,1M tokens,CNY,14.4,43.2,Qwen3.7 Max,yes
 aliyun,Qwen3.7-Plus,2.4,9.6,0.48,,,,,1M tokens,CNY,2.4,9.6,Qwen3.7 Plus,yes
-aliyun_bailian,deepseek-v3.2,2.0,3.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,3.0,DeepSeek V3.2,no
+aliyun_bailian,deepseek-v3.2,2.0,3.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,3.0,DeepSeek V3.2,yes
 aliyun_bailian,deepseek-v4-pro,12.0,24.0,2.4,,,,阿里云自部署,1M tokens,CNY,12.0,24.0,DeepSeek V4 Pro,no
 aliyun_bailian,deepseek-v4.1-flash,2.0,8.0,0.4,,,,阿里云自部署,1M tokens,CNY,2.0,8.0,DeepSeek V4.1 Flash,no
 aliyun_bailian,glm-5.1,6.0,24.0,1.2,,,,,1M tokens,CNY,6.0,24.0,GLM-5.1,yes
@@ -13,7 +13,6 @@ aliyun_bailian,kimi-k2.7-code,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,Kimi K2.7 
 aliyun_bailian,kimi-k3,20.0,100.0,4.0,,,,,1M tokens,CNY,20.0,100.0,Kimi K3,no
 aliyun_bailian,minimax-m2.7,2.1,8.4,0.42,,,,,1M tokens,CNY,2.1,8.4,MiniMax M2.7,yes
 aliyun_bailian,qwen3.8-flash,0.8,2.7,0.16,,,,,1M tokens,CNY,0.8,2.7,Qwen3.8 Flash,yes
-atlascloud,DeepSeek V3.2,0.26,0.38,0.13,,,163K,,1M tokens,USD,1.82,2.66,DeepSeek V3.2,yes
 atlascloud,DeepSeek V4 Flash,0.14,0.28,0.028,,,1.04858M,,1M tokens,USD,0.98,1.96,DeepSeek V4 Flash,no
 atlascloud,DeepSeek V4 Pro,1.68,3.38,0.13,,,1.04858M,,1M tokens,USD,11.76,23.66,DeepSeek V4 Pro,no
 atlascloud,DeepSeek V4.1 Flash,0.3,1.2,0.03,,,1.04858M,,1M tokens,USD,2.1,8.4,DeepSeek V4.1 Flash,no

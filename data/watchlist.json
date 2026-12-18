@@ -45,7 +45,7 @@
     "input_rmb": 2.0,
     "output_rmb": 3.0,
     "canonical": "DeepSeek V3.2",
-    "is_lowest_input": "no"
+    "is_lowest_input": "yes"
   },
   {
     "source": "aliyun_bailian",
@@ -221,22 +221,6 @@
     "input_rmb": 0.8,
     "output_rmb": 2.7,
     "canonical": "Qwen3.8 Flash",
-    "is_lowest_input": "yes"
-  },
-  {
-    "source": "atlascloud",
-    "model_raw": "DeepSeek V3.2",
-    "input": 0.26,
-    "output": 0.38,
-    "cache_hit": 0.13,
-    "cache_write": null,
-    "context": "163K",
-    "condition": null,
-    "unit": "1M tokens",
-    "currency": "USD",
-    "input_rmb": 1.82,
-    "output_rmb": 2.66,
-    "canonical": "DeepSeek V3.2",
     "is_lowest_input": "yes"
   },
   {

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T07:55:31",
+  "fetched_at": "2026-12-18T07:31:46",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -5889,84 +5889,6 @@
             "base_price": "0.353"
           }
         }
-      },
-      {
-        "uuid": "ms-dz4g28ug36tt",
-        "model": "xai/grok-build-0.1",
-        "type": "Text",
-        "displayName": "Grok Build 0.1",
-        "profile": "Specialized coding model optimized for software development, code generation, debugging, refactoring, and developer workflows.",
-        "logo": "https://static.atlascloud.ai/model/logo/grok-3.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/XAI.png",
-        "background": "https://static.atlascloud.ai/model/background/xai-grok-build-0.1.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/6bea3145-57bc-4b5f-b860-ba4347315ad4.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/xai-grok-build-0.1.json",
-        "readme": "https://static.atlascloud.ai/model/readme/grok-3.md",
-        "organization": "XAI",
-        "example": "https://static.atlascloud.ai/model/example/grok-3.json",
-        "priority": 88895,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT",
-          "CODE"
-        ],
-        "familyUUID": "mf-2l83qz7nslfl",
-        "familyName": "grok",
-        "familyDisplayName": "Grok API: xAI Reasoning and Coding Models",
-        "parentFamilyUUID": "mf-2l7s625nq45i",
-        "parentFamilyName": "xai",
-        "parentFamilyDisplayName": "xAI Speech with Subsecond Latency",
-        "contextLength": 262144,
-        "maxCompletionTokens": 262144,
-        "avgTotalTPS": "18.54",
-        "avgLatency": "0.56",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "tiered_price": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "1.1",
-            "output_price": "2.2",
-            "cache_price": "0.22",
-            "prompt_thresholds": [
-              {
-                "threshold": 204800,
-                "input_price": "2.2",
-                "cache_price": "0.44",
-                "output_price": "4.4"
-              }
-            ]
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "1.1",
-            "output_price": "2.2",
-            "cache_price": "0.22",
-            "prompt_thresholds": [
-              {
-                "threshold": 204800,
-                "input_price": "2.2",
-                "cache_price": "0.44",
-                "output_price": "4.4"
-              }
-            ]
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
       },
       {
         "uuid": "ms-z2gk4fd3s6he",
@@ -13902,87 +13824,6 @@
         }
       },
       {
-        "uuid": "ms-ivyybbqfq33j",
-        "model": "deepseek-ai/deepseek-v3.2",
-        "type": "Text",
-        "displayName": "DeepSeek V3.2",
-        "profile": "DeepSeek V3.2 is a state-of-the-art large language model combining efficient sparse attention, strong reasoning, and integrated agent capabilities for robust long-context understanding and versatile AI applications.",
-        "logo": "https://static.atlascloud.ai/model/logo/deepseek-ai-deepseek-v3.2-exp.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/DEEPSEEK.png",
-        "background": "https://static.atlascloud.ai/model/background/deepseek-ai-deepseek-v3.2.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/f4f6945a-7e48-4093-97ce-f96529db0d86.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/deepseek-ai-deepseek-v3.2.json",
-        "readme": "https://static.atlascloud.ai/model/readme/deepseek-ai-deepseek-v3.2-exp.md",
-        "organization": "DEEPSEEK",
-        "example": "https://static.atlascloud.ai/model/example/deepseek-ai-deepseek-v3.2-exp.json",
-        "priority": 2507,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT"
-        ],
-        "familyUUID": "mf-2bsoh80kj708",
-        "familyName": "deepseek",
-        "familyDisplayName": "DeepSeek API: Access V4, R1 & More Models with One OpenAI-Compatible Endpoint",
-        "parentFamilyUUID": "mf-2l826tbukl8m",
-        "parentFamilyName": "deepseek-ai",
-        "parentFamilyDisplayName": "DeepSeek AI Models on AtlasCloud",
-        "contextLength": 163840,
-        "maxCompletionTokens": 163840,
-        "avgTotalTPS": "22.56",
-        "avgLatency": "0.26",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "dynamic_discount": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "0.26",
-            "output_price": "0.38",
-            "cache_price": "0.13"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.287",
-            "output_price": "0.431",
-            "cache_price": "0.058"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_sampling_parameters": [
-          "temperature",
-          "top_p",
-          "top_k",
-          "min_p",
-          "frequency_penalty",
-          "presence_penalty",
-          "repetition_penalty",
-          "stop",
-          "seed",
-          "max_tokens",
-          "logit_bias"
-        ],
-        "supported_features": [
-          "json_mode",
-          "structured_outputs",
-          "tools",
-          "reasoning"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ],
-        "architectureType": "Mixture-of-Experts (MoE)"
-      },
-      {
         "uuid": "ms-ca1a32d65f92",
         "model": "mureka/mureka-v9.5/text-to-song",
         "type": "Audio",
@@ -14972,6 +14813,109 @@
             "base_price": "0.03"
           }
         }
+      },
+      {
+        "uuid": "ms-qbr6p2fz6qnl",
+        "model": "openai/gpt-6.3-astra-oai",
+        "type": "Text",
+        "displayName": "GPT 6.3 Astra OAI",
+        "profile": "Frontier intelligence model for elite reasoning, autonomous software engineering, and complex agentic workflows.",
+        "logo": "https://static.atlascloud.ai/model/logo/gpt-4.1-mini.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/OPENAI.png",
+        "background": "https://static.atlascloud.ai/model/background/openai-gpt-6.3-astra-oai.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/951996e6-7717-4f92-9e0f-589ae214e856.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/openai-gpt-6.3-astra-oai.json",
+        "readme": "https://static.atlascloud.ai/model/readme/openai-gpt-5.4.md",
+        "organization": "OPENAI",
+        "example": "https://static.atlascloud.ai/model/example/openai-gpt-5.4.json",
+        "priority": 2007,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM",
+          "NEW",
+          "HOT"
+        ],
+        "familyUUID": "mf-2sr2wf1snm27",
+        "familyName": "gpt-6.3-astra",
+        "familyDisplayName": "GPT-6.3 Astra API for End-to-End Software Builds",
+        "parentFamilyUUID": "mf-2c1b7akvxzln",
+        "parentFamilyName": "openai",
+        "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
+        "contextLength": 1050000,
+        "maxCompletionTokens": 131072,
+        "avgTotalTPS": "18.54",
+        "avgLatency": "0.76",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "tiered_price": true,
+          "actual": {
+            "type": "flat",
+            "input_price": "8",
+            "output_price": "40",
+            "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
+            "cache_price": "0.4",
+            "prompt_thresholds": [
+              {
+                "threshold": 272000,
+                "input_price": "16",
+                "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
+                "cache_price": "0.8",
+                "output_price": "60"
+              }
+            ]
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "8",
+            "output_price": "40",
+            "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
+            "cache_price": "0.4",
+            "prompt_thresholds": [
+              {
+                "threshold": 272000,
+                "input_price": "16",
+                "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
+                "cache_price": "0.8",
+                "output_price": "60"
+              }
+            ]
+          }
+        },
+        "input_modalities": [
+          "text",
+          "image",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ],
+        "coreStrengths": [
+          "Adaptive real-time reasoning",
+          "State-of-the-art performance",
+          "Reduced hallucinations significantly",
+          "Large context (256K-400K tokens)"
+        ],
+        "useCases": [
+          "Mission-critical enterprise applications",
+          "Advanced coding & development",
+          "Human-like content creation",
+          "AI agent & workflow automation"
+        ]
       },
       {
         "uuid": "ms-f1jl2o8md4tn",
@@ -18976,6 +18920,74 @@
         ],
         "supported_protocols": [
           "openai.chat.completions"
+        ]
+      },
+      {
+        "uuid": "ms-y2qmnu9fck5a",
+        "model": "google/gemini-nano-banana-3",
+        "type": "Text",
+        "displayName": "Gemini Nano Banana 3",
+        "profile": "",
+        "logo": "https://static.atlascloud.ai/model/logo/gemini-2.5-flash-image-preview.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-gemini-nano-banana-3.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/540948ca-3202-4709-bdb9-7c65627550d0.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-gemini-nano-banana-3.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-gemini-nano-banana-3.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/gemini-2.5-flash-image-preview.json",
+        "priority": 599,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM",
+          "HOT",
+          "NEW"
+        ],
+        "contextLength": 131072,
+        "maxCompletionTokens": 131072,
+        "avgTotalTPS": "18.54",
+        "avgLatency": "0.36",
+        "display_console": false,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "type": "flat",
+            "input_price": "1.5",
+            "output_price": "7.5",
+            "output_image_price": "30",
+            "cache_price": "0.15"
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "1.5",
+            "output_price": "7.5",
+            "output_image_price": "30",
+            "cache_price": "0.15"
+          }
+        },
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_protocols": [
+          "gemini.generate"
+        ],
+        "coreStrengths": [
+          "Advanced image generation & editing",
+          "Visual reasoning capabilities",
+          "Wide aspect ratio support (10 types)",
+          "Built-in SynthID watermarking"
+        ],
+        "useCases": [
+          "Creative content and storytelling",
+          "Prompt-based image editing",
+          "Multimodal application development",
+          "Professional photography and marketing"
         ]
       },
       {

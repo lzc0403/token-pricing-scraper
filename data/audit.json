@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17 08:02:33",
+  "generated_at": "2026-12-18 07:38:41",
   "stats": {
-    "total": 71,
-    "suspects": 24,
+    "total": 70,
+    "suspects": 23,
     "high": 4,
-    "med": 18,
+    "med": 17,
     "low": 2,
-    "tier1": 20,
+    "tier1": 19,
     "tier2": 4,
     "tier1_high": 0,
     "gate": "pass"
@@ -64,30 +64,6 @@
         "output_rmb": 111.3,
         "canonical": "Kimi K3",
         "is_lowest_input": "yes"
-      }
-    },
-    {
-      "tier": 1,
-      "code": "CACHE_RATIO_ANOMALY",
-      "severity": "med",
-      "source": "aliyun_bailian",
-      "canonical": "DeepSeek V3.2",
-      "msg": "缓存/输入比率(20%) 偏离同模型基准(50%) 超 15%，疑似缓存价缺失/估算口径不一致",
-      "record": {
-        "source": "aliyun_bailian",
-        "model_raw": "deepseek-v3.2",
-        "input": 2.0,
-        "output": 3.0,
-        "cache_hit": 0.4,
-        "cache_write": null,
-        "context": null,
-        "condition": "阿里云自部署",
-        "unit": "1M tokens",
-        "currency": "CNY",
-        "input_rmb": 2.0,
-        "output_rmb": 3.0,
-        "canonical": "DeepSeek V3.2",
-        "is_lowest_input": "no"
       }
     },
     {
