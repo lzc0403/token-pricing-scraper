@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T07:14:06",
+  "fetched_at": "2026-12-20T07:23:20",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -22750,6 +22750,84 @@
           },
           "origin": {
             "base_price": "0.4"
+          }
+        }
+      },
+      {
+        "uuid": "ms-d43819fc8f72",
+        "model": "meta/muse-video-2/text-to-video",
+        "type": "Video",
+        "displayName": "Muse Video 2 Text-to-Video",
+        "profile": "Meta's Muse Video 2 turns a text prompt into a 4-30 second 720p video with native audio.",
+        "logo": "https://static.atlascloud.ai/model/logo/meta-muse-video-2-text-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/META.png",
+        "background": "https://static.atlascloud.ai/model/background/meta-muse-video-2-text-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/meta-muse-video-2-text-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/meta-muse-video-2-text-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/meta-muse-video-2-text-to-video.md",
+        "organization": "META",
+        "example": "https://static.atlascloud.ai/model/example/meta-muse-video-2-text-to-video.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-VIDEO"
+        ],
+        "tags": [
+          "TEXT-TO-VIDEO",
+          "VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2svohi50vhpr",
+        "familyName": "muse-video-2",
+        "familyDisplayName": "Muse Video 2",
+        "display_console": true,
+        "price": {
+          "discount": "70",
+          "actual": {
+            "base_price": "0.056",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.08",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-40384d7eb2bf",
+        "model": "meta/muse-video-2/reference-to-video",
+        "type": "Video",
+        "displayName": "Muse Video 2 Reference-to-Video",
+        "profile": "Meta's Muse Video 2 directs a 4-30 second 720p video with native audio from up to 20 reference images, 5 videos and 5 audio clips.",
+        "logo": "https://static.atlascloud.ai/model/logo/meta-muse-video-2-reference-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/META.png",
+        "background": "https://static.atlascloud.ai/model/background/meta-muse-video-2-reference-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/meta-muse-video-2-reference-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/meta-muse-video-2-reference-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/meta-muse-video-2-reference-to-video.md",
+        "organization": "META",
+        "example": "https://static.atlascloud.ai/model/example/meta-muse-video-2-reference-to-video.json",
+        "priority": 100,
+        "categories": null,
+        "tags": [
+          "REFERENCE-TO-VIDEO",
+          "VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2svohi50vhpr",
+        "familyName": "muse-video-2",
+        "familyDisplayName": "Muse Video 2",
+        "display_console": true,
+        "price": {
+          "discount": "70",
+          "actual": {
+            "base_price": "0.056",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.08",
+            "unit": "second"
           }
         }
       },
