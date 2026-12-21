@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T07:23:20",
+  "fetched_at": "2026-12-21T08:06:32",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -21988,9 +21988,9 @@
         ],
         "display_console": true,
         "price": {
-          "discount": "80",
+          "discount": "100",
           "actual": {
-            "base_price": "0.036"
+            "base_price": "0.045"
           },
           "origin": {
             "base_price": "0.045"
@@ -22779,7 +22779,7 @@
         ],
         "familyUUID": "mf-2svohi50vhpr",
         "familyName": "muse-video-2",
-        "familyDisplayName": "Muse Video 2",
+        "familyDisplayName": "Muse Video 2 with 30-Second Video Generation",
         "display_console": true,
         "price": {
           "discount": "70",
@@ -22817,7 +22817,7 @@
         ],
         "familyUUID": "mf-2svohi50vhpr",
         "familyName": "muse-video-2",
-        "familyDisplayName": "Muse Video 2",
+        "familyDisplayName": "Muse Video 2 with 30-Second Video Generation",
         "display_console": true,
         "price": {
           "discount": "70",
@@ -22855,9 +22855,9 @@
           "AUDIO",
           "NEW"
         ],
-        "familyUUID": "mf-2sr48xjsv4a7",
-        "familyName": "seedance-2.6",
-        "familyDisplayName": "Seedance 2.6 API: Edit and Extend 4K Video",
+        "familyUUID": "mf-2sy3deaec60f",
+        "familyName": "seedance-2.6-flash",
+        "familyDisplayName": "Seedance 2.6 Flash API: Fast 1080p Video",
         "parentFamilyUUID": "mf-2brf8kb6xlq0",
         "parentFamilyName": "bytedance",
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
@@ -22896,9 +22896,9 @@
           "AUDIO",
           "NEW"
         ],
-        "familyUUID": "mf-2sr48xjsv4a7",
-        "familyName": "seedance-2.6",
-        "familyDisplayName": "Seedance 2.6 API: Edit and Extend 4K Video",
+        "familyUUID": "mf-2sy3deaec60f",
+        "familyName": "seedance-2.6-flash",
+        "familyDisplayName": "Seedance 2.6 Flash API: Fast 1080p Video",
         "parentFamilyUUID": "mf-2brf8kb6xlq0",
         "parentFamilyName": "bytedance",
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
@@ -22937,9 +22937,9 @@
           "AUDIO",
           "NEW"
         ],
-        "familyUUID": "mf-2sr48xjsv4a7",
-        "familyName": "seedance-2.6",
-        "familyDisplayName": "Seedance 2.6 API: Edit and Extend 4K Video",
+        "familyUUID": "mf-2sy3deaec60f",
+        "familyName": "seedance-2.6-flash",
+        "familyDisplayName": "Seedance 2.6 Flash API: Fast 1080p Video",
         "parentFamilyUUID": "mf-2brf8kb6xlq0",
         "parentFamilyName": "bytedance",
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
@@ -22980,7 +22980,7 @@
         ],
         "familyUUID": "mf-2sr48xjsv4a7",
         "familyName": "seedance-2.6",
-        "familyDisplayName": "Seedance 2.6 API: Edit and Extend 4K Video",
+        "familyDisplayName": "Seedance 2.6 API: Steadier Action in Native 4K",
         "parentFamilyUUID": "mf-2brf8kb6xlq0",
         "parentFamilyName": "bytedance",
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
@@ -23021,7 +23021,7 @@
         ],
         "familyUUID": "mf-2sr48xjsv4a7",
         "familyName": "seedance-2.6",
-        "familyDisplayName": "Seedance 2.6 API: Edit and Extend 4K Video",
+        "familyDisplayName": "Seedance 2.6 API: Steadier Action in Native 4K",
         "parentFamilyUUID": "mf-2brf8kb6xlq0",
         "parentFamilyName": "bytedance",
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
@@ -23062,7 +23062,7 @@
         ],
         "familyUUID": "mf-2sr48xjsv4a7",
         "familyName": "seedance-2.6",
-        "familyDisplayName": "Seedance 2.6 API: Edit and Extend 4K Video",
+        "familyDisplayName": "Seedance 2.6 API: Steadier Action in Native 4K",
         "parentFamilyUUID": "mf-2brf8kb6xlq0",
         "parentFamilyName": "bytedance",
         "parentFamilyDisplayName": "ByteDance Models on Atlas Cloud |  Seedance API & Seedream API",
@@ -30846,10 +30846,10 @@
         "price": {
           "discount": "100",
           "actual": {
-            "base_price": "0.3"
+            "base_price": "0.15"
           },
           "origin": {
-            "base_price": "0.3"
+            "base_price": "0.15"
           }
         }
       },
