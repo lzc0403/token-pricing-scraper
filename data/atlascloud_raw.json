@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T08:06:32",
+  "fetched_at": "2026-12-22T08:13:00",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -18843,86 +18843,6 @@
         }
       },
       {
-        "uuid": "ms-4jmgd3sitle4",
-        "model": "deepseek-ai/DeepSeek-V3.2-Exp",
-        "type": "Text",
-        "displayName": "DeepSeek V3.2 Exp",
-        "profile": "Fastest, most cost-effective model from DeepSeek Ai.",
-        "logo": "https://static.atlascloud.ai/model/logo/deepseek-ai-deepseek-v3.2-exp.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/DEEPSEEK.png",
-        "background": "https://static.atlascloud.ai/model/background/deepseek-ai-deepseek-v3.2-exp.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/9c6f5d72-1dca-47cf-aad2-00c0003a8ffb.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/deepseek-ai-deepseek-v3.2-exp.json",
-        "readme": "https://static.atlascloud.ai/model/readme/deepseek-ai-deepseek-v3.2-exp.md",
-        "organization": "DEEPSEEK",
-        "example": "https://static.atlascloud.ai/model/example/deepseek-ai-deepseek-v3.2-exp.json",
-        "priority": 608,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT"
-        ],
-        "familyUUID": "mf-2bsoh80kj708",
-        "familyName": "deepseek",
-        "familyDisplayName": "DeepSeek API: Access V4, R1 & More Models with One OpenAI-Compatible Endpoint",
-        "parentFamilyUUID": "mf-2l826tbukl8m",
-        "parentFamilyName": "deepseek-ai",
-        "parentFamilyDisplayName": "DeepSeek AI Models on AtlasCloud",
-        "contextLength": 163840,
-        "maxCompletionTokens": 163840,
-        "avgTotalTPS": "22.56",
-        "avgLatency": "0.26",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "dynamic_discount": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "0.26",
-            "output_price": "0.38",
-            "cache_price": "0.13"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.287",
-            "output_price": "0.431",
-            "cache_price": "0.058"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_sampling_parameters": [
-          "temperature",
-          "top_p",
-          "top_k",
-          "min_p",
-          "frequency_penalty",
-          "presence_penalty",
-          "repetition_penalty",
-          "stop",
-          "seed",
-          "max_tokens",
-          "logit_bias"
-        ],
-        "supported_features": [
-          "json_mode",
-          "structured_outputs",
-          "tools",
-          "reasoning"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ]
-      },
-      {
         "uuid": "ms-y2qmnu9fck5a",
         "model": "google/gemini-nano-banana-3",
         "type": "Text",
@@ -23531,9 +23451,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "75",
           "actual": {
-            "base_price": "0.017",
+            "base_price": "0.026",
             "unit": "image"
           },
           "origin": {
@@ -23574,9 +23494,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "75",
           "actual": {
-            "base_price": "0.017",
+            "base_price": "0.026",
             "unit": "image"
           },
           "origin": {
@@ -23616,9 +23536,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "75",
           "actual": {
-            "base_price": "0.017",
+            "base_price": "0.026",
             "unit": "image"
           },
           "origin": {
@@ -23658,9 +23578,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "75",
           "actual": {
-            "base_price": "0.017",
+            "base_price": "0.026",
             "unit": "image"
           },
           "origin": {
@@ -23702,9 +23622,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "75",
           "actual": {
-            "base_price": "0.025",
+            "base_price": "0.038",
             "unit": "image"
           },
           "origin": {
@@ -23744,9 +23664,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "75",
           "actual": {
-            "base_price": "0.017",
+            "base_price": "0.026",
             "unit": "image"
           },
           "origin": {
@@ -23786,9 +23706,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "75",
           "actual": {
-            "base_price": "0.017",
+            "base_price": "0.026",
             "unit": "image"
           },
           "origin": {
@@ -23828,9 +23748,9 @@
         "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "75",
           "actual": {
-            "base_price": "0.017",
+            "base_price": "0.026",
             "unit": "image"
           },
           "origin": {

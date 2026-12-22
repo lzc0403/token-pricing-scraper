@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21 08:13:26",
+  "generated_at": "2026-12-22 08:19:56",
   "stats": {
     "total": 70,
-    "suspects": 23,
+    "suspects": 21,
     "high": 4,
-    "med": 17,
+    "med": 15,
     "low": 2,
-    "tier1": 19,
+    "tier1": 17,
     "tier2": 4,
     "tier1_high": 0,
     "gate": "pass"
@@ -36,33 +36,6 @@
         "input_rmb": 0.5418,
         "output_rmb": 10.878,
         "canonical": "GLM-5.3",
-        "is_lowest_input": "yes"
-      }
-    },
-    {
-      "tier": 1,
-      "code": "CACHE_SUSPECT",
-      "severity": "med",
-      "source": "openrouter",
-      "canonical": "GLM-5.3-Flash",
-      "msg": "缓存命中价(0.041) 接近输入价(0.042)，异常偏高",
-      "record": {
-        "source": "openrouter",
-        "model_raw": "GLM-5.3-Flash",
-        "input": 0.042,
-        "output": 0.184,
-        "cache_hit": 0.041,
-        "cache_write": null,
-        "context": "1.04858M",
-        "condition": null,
-        "unit": "1M tokens",
-        "currency": "USD",
-        "openrouter_id": "z-ai/glm-5.3-flash",
-        "openrouter_prompt_per_token": "0.000000042",
-        "openrouter_completion_per_token": "0.000000184",
-        "input_rmb": 0.294,
-        "output_rmb": 1.288,
-        "canonical": "GLM-5.3-Flash",
         "is_lowest_input": "yes"
       }
     },
@@ -315,33 +288,6 @@
         "input_rmb": 0.5418,
         "output_rmb": 10.878,
         "canonical": "GLM-5.3",
-        "is_lowest_input": "yes"
-      }
-    },
-    {
-      "tier": 1,
-      "code": "CACHE_RATIO_ANOMALY",
-      "severity": "med",
-      "source": "openrouter",
-      "canonical": "GLM-5.3-Flash",
-      "msg": "缓存/输入比率(98%) 偏离同模型基准(20%) 超 15%，疑似缓存价缺失/估算口径不一致",
-      "record": {
-        "source": "openrouter",
-        "model_raw": "GLM-5.3-Flash",
-        "input": 0.042,
-        "output": 0.184,
-        "cache_hit": 0.041,
-        "cache_write": null,
-        "context": "1.04858M",
-        "condition": null,
-        "unit": "1M tokens",
-        "currency": "USD",
-        "openrouter_id": "z-ai/glm-5.3-flash",
-        "openrouter_prompt_per_token": "0.000000042",
-        "openrouter_completion_per_token": "0.000000184",
-        "input_rmb": 0.294,
-        "output_rmb": 1.288,
-        "canonical": "GLM-5.3-Flash",
         "is_lowest_input": "yes"
       }
     },
