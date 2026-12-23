@@ -861,14 +861,312 @@ def _send_feishu(msg: str, url: str) -> bool:
     return False
 
 
+def _ensure_card_keyword(card: Dict[str, Any]) -> Dict[str, Any]:
+    """确保卡片文本内含 PRICE_KEYWORD（默认「官网价格」），避免 19024。
+
+    默认关键词已自然融入底部 note（如「官网价格提醒」）；
+    仅当用户自定义了特殊关键词且卡片中不存在时，才附加到 note 末尾，
+    不破坏卡片版式。
+    """
+    kw = os.environ.get("PRICE_KEYWORD", "官网价格")
+    if not kw or kw in json.dumps(card, ensure_ascii=False):
+        return card
+    for el in reversed(card.get("card", {}).get("elements", [])):
+        if el.get("tag") == "note":
+            for sub in el.get("elements", []):
+                if sub.get("tag") == "plain_text":
+                    sub["content"] = f"{sub.get('content', '')} · {kw}"
+                    return card
+    card.setdefault("card", {}).setdefault("elements", []).append(
+        {"tag": "note", "elements": [{"tag": "plain_text", "content": kw}]}
+    )
+    return card
+
+
 def _send_feishu_card(card: Dict[str, Any], fallback_msg: str, url: str) -> bool:
     """飞书发送：优先 interactive 卡片，失败自动降级为纯文本兜底。"""
+    card = _ensure_card_keyword(card)
     ok, body = _post(url, json.dumps(card, ensure_ascii=False).encode("utf-8"))
-    if ok and '"code":0' in body.replace(" ", ""):
+    compact = body.replace(" ", "")
+    if ok and ('"code":0' in compact or '"StatusCode":0' in compact):
         logger.info("webhook 推送成功（feishu card）：%s", body[:120])
         return True
-    logger.warning("feishu 卡片推送未成功（%s），降级为纯文本", body[:120])
+    logger.warning("feishu 卡片推送未成功（%s），降级为纯文本", body[:200])
     return _send_feishu(fallback_msg, url)
+
+
+def _send_feishu_prefer_card(card: Dict[str, Any], fallback_msg: str, url: str, wh_type: str) -> bool:
+    """飞书走卡片，企微/其他走原 markdown 文本。"""
+    if wh_type == "feishu":
+        return _send_feishu_card(card, fallback_msg, url)
+    return send_webhook(fallback_msg, url, wh_type)
+
+
+def _price_change_md_rows(
+    items: List[Dict[str, Any]],
+    cur_sign: str,
+    old_key: str = "old",
+    new_key: str = "new",
+    label_key: str = "field_cn",
+) -> List[Dict[str, Any]]:
+    """渲染「计费项 | 现价 → 新价 | 涨跌幅」三栏行（右对齐涨跌幅）。"""
+    rows: List[Dict[str, Any]] = []
+    for f in items:
+        old_v, new_v = f.get(old_key), f.get(new_key)
+        old_s = f"{cur_sign}{old_v:g}" if isinstance(old_v, (int, float)) else "—"
+        new_s = f"{cur_sign}{new_v:g}" if isinstance(new_v, (int, float)) else "—"
+        pct = f.get("pct")
+        if not isinstance(pct, (int, float)):
+            pct = _pct(old_v, new_v)
+        pct_s = f"{pct:+.0f}%" if isinstance(pct, (int, float)) else "—"
+        color = "red" if (pct or 0) > 0 else ("green" if (pct or 0) < 0 else "grey")
+        label = str(f.get(label_key) or f.get("label") or "")
+        # 缩短超长标签避免折行
+        label = label.replace("缓存存储（$/1M/小时）", "缓存存储/时")
+        rows.append(
+            {
+                "tag": "column_set",
+                "flex_mode": "stretch",
+                "columns": [
+                    {
+                        "tag": "column", "width": "weighted", "weight": 26,
+                        "vertical_align": "center",
+                        "elements": [{"tag": "markdown", "content": label}],
+                    },
+                    {
+                        "tag": "column", "width": "weighted", "weight": 46,
+                        "vertical_align": "center",
+                        "elements": [{"tag": "markdown", "content": f"{old_s} → **{new_s}**"}],
+                    },
+                    {
+                        "tag": "column", "width": "weighted", "weight": 28,
+                        "vertical_align": "center", "horizontal_align": "right",
+                        "elements": [
+                            {"tag": "markdown", "content": f"<font color='{color}'>{pct_s}</font>"}
+                        ],
+                    },
+                ],
+            }
+        )
+    return rows
+
+
+def _card_footer(note_text: str) -> List[Dict[str, Any]]:
+    return [
+        {"tag": "hr"},
+        {
+            "tag": "action",
+            "actions": [
+                {
+                    "tag": "button",
+                    "text": {"tag": "plain_text", "content": "查看官网实时价格对比"},
+                    "type": "primary",
+                    "url": SITE_URL,
+                }
+            ],
+        },
+        {"tag": "note", "elements": [{"tag": "plain_text", "content": note_text}]},
+    ]
+
+
+def _build_simple_card(template: str, title: str, elements: List[Dict[str, Any]]) -> Dict[str, Any]:
+    return {
+        "msg_type": "interactive",
+        "card": {
+            "config": {"wide_screen_mode": True},
+            "header": {"template": template, "title": {"tag": "plain_text", "content": title}},
+            "elements": elements,
+        },
+    }
+
+
+def build_promo_card(
+    alerts: List[Dict[str, Any]], snapshot_date: str, keyword: Optional[str] = None
+) -> Dict[str, Any]:
+    """促销到期提醒卡片：按截止日分组，模型名加粗，价格变化三栏对齐。"""
+    kw = keyword if keyword else os.environ.get("PRICE_KEYWORD", "官网价格")
+    by_until: Dict[str, List[Dict[str, Any]]] = {}
+    for a in alerts:
+        by_until.setdefault(str(a.get("until") or "?"), []).append(a)
+    expired = any(a.get("days_left", 0) < 0 for a in alerts)
+    template = "red" if expired else "orange"
+    elements: List[Dict[str, Any]] = [
+        {
+            "tag": "div",
+            "text": {
+                "tag": "lark_md",
+                "content": (
+                    f"以下 **{len(alerts)}** 款模型的官网优惠价即将到期，"
+                    "截止后将恢复标准价，请提前调整成本预算与售价。"
+                ),
+            },
+        }
+    ]
+    for until, items in sorted(by_until.items()):
+        days_left = min(int(a.get("days_left") or 0) for a in items)
+        elements.append({"tag": "hr"})
+        elements.append(
+            {
+                "tag": "div",
+                "text": {
+                    "tag": "lark_md",
+                    "content": f"📅 **{until} 截止**（剩余 **{days_left}** 天）",
+                },
+            }
+        )
+        for a in items:
+            # 官网源与 Model Garden 同价页合并后，只展示官方主来源，避免「Model Garden」误解为第三方价
+            src_label = str(a.get("source_label") or "")
+            src_clean = "Google 官方价" if "Google Gemini" in src_label else (
+                src_label.split(" / ")[0] if src_label else "厂商官网"
+            )
+            elements.append(
+                {
+                    "tag": "div",
+                    "text": {
+                        "tag": "lark_md",
+                        "content": f"**{a.get('model')}**　<font color='grey'>{src_clean}</font>",
+                    },
+                }
+            )
+            fields = a.get("fields") or []
+            if fields:
+                elements.extend(_price_change_md_rows(fields, "$"))
+    elements.extend(
+        _card_footer(
+            f"{snapshot_date} · {kw}提醒：单位 USD / 百万 tokens（缓存存储为每小时），以官网小字为准"
+        )
+    )
+    return _build_simple_card(template, f"⏰ 官网促销到期提醒（{len(alerts)} 款）", elements)
+
+
+def build_official_changes_card(
+    deltas: List[Dict[str, Any]], snapshot_date: str, keyword: Optional[str] = None
+) -> Dict[str, Any]:
+    """官网原厂价格变动卡片（仅官网源，云转售/渠道已过滤）。"""
+    kw = keyword if keyword else os.environ.get("PRICE_KEYWORD", "官网价格")
+    grouped: Dict[Tuple[str, str, str], List[Dict[str, Any]]] = {}
+    order: List[Tuple[str, str, str]] = []
+    for d in deltas:
+        canon = str(d.get("canonical") or "")
+        src = str(d.get("source") or "")
+        field = str(d.get("field") or "")
+        old_v, new_v = d.get("old"), d.get("new")
+        if not is_official_source(canon, src) or field not in _PRICE_FIELD_CN:
+            continue
+        if old_v is None or new_v is None or old_v == new_v:
+            continue
+        cond = str(d.get("condition") or "").strip()
+        key = (canon, SOURCE_LABELS.get(src, src), cond)
+        if key not in grouped:
+            grouped[key] = []
+            order.append(key)
+        grouped[key].append(
+            {
+                "field_cn": _PRICE_FIELD_CN[field],
+                "old": old_v,
+                "new": new_v,
+                "pct": _pct(old_v, new_v),
+                "cur": str(d.get("currency") or "USD"),
+            }
+        )
+    model_keys = {(k[0], k[1]) for k in order}
+    item_count = sum(len(v) for v in grouped.values())
+    elements: List[Dict[str, Any]] = [
+        {
+            "tag": "div",
+            "text": {
+                "tag": "lark_md",
+                "content": (
+                    f"本次共 **{len(model_keys)}** 款官网原厂模型调价（{item_count} 项），"
+                    "仅含厂商官网价，不含渠道及云转售价。"
+                ),
+            },
+        }
+    ]
+    for canon, src_lbl, cond in order:
+        items = grouped[(canon, src_lbl, cond)]
+        sign = _CUR_SIGN.get(items[0]["cur"].upper(), "$")
+        cond_txt = f" · {cond}" if cond and cond != "default" else ""
+        elements.append({"tag": "hr"})
+        elements.append(
+            {
+                "tag": "div",
+                "text": {
+                    "tag": "lark_md",
+                    "content": f"**{canon}**　<font color='grey'>{src_lbl}{cond_txt}</font>",
+                },
+            }
+        )
+        elements.extend(_price_change_md_rows(items, sign))
+    elements.extend(_card_footer(f"{snapshot_date} · {kw} · 详情见站点完整对比"))
+    return _build_simple_card("blue", f"🔔 官网价格变动（{len(model_keys)} 款）", elements)
+
+
+def build_new_models_card(
+    registered: List[Dict[str, Any]],
+    extra: List[Dict[str, Any]],
+    snapshot_date: str,
+    keyword: Optional[str] = None,
+) -> Dict[str, Any]:
+    """官网新模型上新卡片。"""
+    kw = keyword if keyword else os.environ.get("PRICE_KEYWORD", "官网价格")
+    seen: set[str] = set()
+    elements: List[Dict[str, Any]] = []
+    for c in registered:
+        name = str(c.get("canonical") or c.get("name") or c.get("id") or "")
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        src_lbl = SOURCE_LABELS.get(
+            str(c.get("official_source") or c.get("source") or ""), "厂商官网"
+        )
+        lines = [f"**{name}**　<font color='grey'>{src_lbl}</font>"]
+        tiers = c.get("tiers") if isinstance(c.get("tiers"), list) else []
+        if tiers:
+            for t in tiers:
+                cond = str(t.get("condition") or "default")
+                cond_lbl = cond if cond and cond != "default" else "标准档"
+                seg = (
+                    f"{cond_lbl}：输入 **{_fmt_money(t.get('input_price'), 'USD')}** / "
+                    f"输出 **{_fmt_money(t.get('output_price'), 'USD')}**"
+                )
+                extras = []
+                if isinstance(t.get("cache_hit"), (int, float)):
+                    extras.append(f"缓存命中 {_fmt_money(t['cache_hit'], 'USD')}")
+                if isinstance(t.get("cache_write"), (int, float)):
+                    extras.append(f"写入 {_fmt_money(t['cache_write'], 'USD')}")
+                if extras:
+                    seg += "（" + "，".join(extras) + "）"
+                lines.append(seg)
+        else:
+            inp_raw, out_raw = c.get("input_usd_per_m"), c.get("output_usd_per_m")
+            if inp_raw is not None and out_raw is not None:
+                lines.append(
+                    f"标准档：输入 **{_fmt_money(inp_raw, 'USD')}** / "
+                    f"输出 **{_fmt_money(out_raw, 'USD')}**"
+                )
+        if elements:
+            elements.append({"tag": "hr"})
+        elements.append({"tag": "div", "text": {"tag": "lark_md", "content": "\n".join(lines)}})
+
+    extra_lines: List[str] = []
+    for e in extra:
+        name = str(e.get("canonical") or "")
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        src_lbl = str(e.get("source_label") or SOURCE_LABELS.get(str(e.get("source") or ""), "厂商官网"))
+        extra_lines.append(f"**{name}**　<font color='grey'>{src_lbl}</font>")
+    if extra_lines:
+        if elements:
+            elements.append({"tag": "hr"})
+        elements.append({"tag": "div", "text": {"tag": "lark_md", "content": "\n".join(extra_lines)}})
+
+    elements.extend(
+        _card_footer(f"{snapshot_date} · {kw}上新 · 均为厂商官网新上架型号，不含渠道新货")
+    )
+    return _build_simple_card("green", f"🆕 官网新模型上新（{len(seen)} 个）", elements)
 
 
 def send_webhook(msg: str, url: str, wh_type: str) -> bool:
@@ -1079,7 +1377,8 @@ def notify_official_price_changes(deltas: List[Dict[str, Any]], snapshot_date: s
         logger.info("未配置 webhook，跳过官网价格变动推送")
         return False
     url, wh_type = cfg
-    return send_webhook(msg, url, wh_type)
+    card = build_official_changes_card(deltas, snapshot_date)
+    return _send_feishu_prefer_card(card, msg, url, wh_type)
 
 
 def _official_new_models_message(
@@ -1151,7 +1450,9 @@ def notify_official_new_models(
         logger.info("未配置 webhook，跳过新模型上新推送")
         return False
     url, wh_type = cfg
-    return send_webhook(_official_new_models_message(registered, extra, snapshot_date), url, wh_type)
+    msg = _official_new_models_message(registered, extra, snapshot_date)
+    card = build_new_models_card(registered, extra, snapshot_date)
+    return _send_feishu_prefer_card(card, msg, url, wh_type)
 
 
 def _promo_alerts_message(alerts: List[Dict[str, Any]], snapshot_date: str) -> str:
@@ -1163,7 +1464,7 @@ def _promo_alerts_message(alerts: List[Dict[str, Any]], snapshot_date: str) -> s
         lines.extend(promo_watch.format_lines(alerts))
         lines.append("以上为官网小字标明的促销截止日，请在生效日前核对并调整价格")
         lines.append(_keyword_footer())
-        return "\n".join(lines)
+        return "\n".join(lines).replace("**", "")
     except Exception:
         return f"⏰ 官方优惠期到期提醒 {snapshot_date}：{len(alerts)} 个模型需调价\n{_keyword_footer()}"
 
@@ -1230,7 +1531,9 @@ def notify_promo_alerts(
         logger.info("未配置 webhook（FEISHU_WEBHOOK_URL/WECOM_WEBHOOK_URL），跳过促销到期推送")
         return False
     url, wh_type = cfg
-    ok = send_webhook(_promo_alerts_message(to_push, snapshot_date), url, wh_type)
+    msg = _promo_alerts_message(to_push, snapshot_date)
+    card = build_promo_card(to_push, snapshot_date)
+    ok = _send_feishu_prefer_card(card, msg, url, wh_type)
     if ok and state_path:
         for key, stages in to_mark.items():
             merged = state.get(key, [])
