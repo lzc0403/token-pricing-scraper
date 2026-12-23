@@ -292,31 +292,35 @@ def main(argv: List[str] | None = None) -> int:
     )
     report.write_outputs(DATA_DIR, report_md, issue_body_md)
 
-    # 价格变动推送（飞书/企微 webhook；未配置则静默跳过，不阻断主流程）
+    # 飞书推送白名单（2026-12-23 用户拍板）：
+    # 只推 ①官网原厂价格变动 ②官网新模型上新（含促销到期节点提醒）；
+    # 综合价格日报卡（混渠道价）、渠道跟进监督、OpenRouter 雷达候选一律不推。
+    # 注：channel_follow.json / official_changes.json 照常生成供站点展示，仅不推送。
     from datetime import date as _today
+    _today_str = _today.today().strftime("%Y-%m-%d")
 
-    notifier.notify_price_changes(deltas, _today.today().strftime("%Y-%m-%d"))
-    # 新模型雷达告警（仅疑似旗舰候选；未配置 webhook 则静默跳过）
     try:
-        notifier.notify_new_models(radar_res, _today.today().strftime("%Y-%m-%d"))
+        notifier.notify_official_price_changes(deltas, _today_str)
     except Exception as e:
-        logger.warning("新模型雷达推送失败: %s", e)
-    # 自动登记回执推送（仅 webhook 配置后生效）
+        logger.warning("官网价格变动推送失败: %s", e)
+
     try:
-        notifier.notify_auto_registered(reg_res.get("registered") or [], _today.today().strftime("%Y-%m-%d"))
+        _reg_items = reg_res.get("registered") or []
+        _extra_new = [
+            r for r in (oc.get("new_models") or [])
+            if r.get("first_seen") == _today_iso
+            and notifier.is_official_source(r.get("canonical"), r.get("source"))
+        ]
+        notifier.notify_official_new_models(_reg_items, _today_str, extra=_extra_new)
     except Exception as e:
-        logger.warning("自动登记推送失败: %s", e)
-    # 渠道跟进监督结果推送（国内渠道是否随官方调价同步调整）
+        logger.warning("官网新模型上新推送失败: %s", e)
+
     try:
-        import json as _json2
-        _cf_path = os.path.join(DATA_DIR, "channel_follow.json")
-        _cf = _json2.load(open(_cf_path, encoding="utf-8")) if os.path.exists(_cf_path) else []
-        notifier.notify_channel_follow(_cf, _today.today().strftime("%Y-%m-%d"))
-    except (OSError, ValueError) as e:
-        logger.warning("渠道跟进监督推送失败: %s", e)
-    # 官方优惠期到期提醒（临近 30 天 / 已到期，需人工调价）
-    try:
-        notifier.notify_promo_alerts(promo_res.get("alerts") or [], _today.today().strftime("%Y-%m-%d"))
+        notifier.notify_promo_alerts(
+            promo_res.get("alerts") or [],
+            _today_str,
+            state_path=os.path.join(DATA_DIR, "promo_alert_state.json"),
+        )
     except Exception as e:
         logger.warning("优惠期到期提醒推送失败: %s", e)
 

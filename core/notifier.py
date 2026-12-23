@@ -1008,15 +1008,150 @@ def _auto_registered_message(registered: List[Dict[str, Any]], snapshot_date: st
 
 
 def notify_auto_registered(registered: List[Dict[str, Any]], snapshot_date: str) -> bool:
-    """自动登记回执推送入口；未配置 webhook 则静默跳过。"""
-    if not registered:
+    """自动登记回执推送入口（兼容旧调用）；正式新品推送请用 notify_official_new_models。"""
+    return notify_official_new_models(registered, snapshot_date)
+
+
+_PRICE_FIELD_CN = {
+    "input": "输入",
+    "output": "输出",
+    "cache_hit": "缓存命中",
+    "cache_write": "缓存写入",
+}
+_CUR_SIGN = {"USD": "$", "CNY": "¥", "USDT": "$"}
+
+
+def _fmt_money(val: Any, cur: str) -> str:
+    sign = _CUR_SIGN.get(str(cur or "").upper(), "")
+    if isinstance(val, (int, float)):
+        return f"{sign}{val:g}" if sign else f"{val:g} {cur}".strip()
+    return str(val)
+
+
+def _official_price_changes_message(deltas: List[Dict[str, Any]], snapshot_date: str) -> Tuple[str, int]:
+    """仅官网原厂价的调价明细（按 模型+来源+档位 聚合），绝不混入渠道/云转售报价。"""
+    grouped: Dict[Tuple[str, str, str], List[str]] = {}
+    order: List[Tuple[str, str, str]] = []
+    for d in deltas:
+        canon = str(d.get("canonical") or "")
+        src = str(d.get("source") or "")
+        field = str(d.get("field") or "")
+        if not is_official_source(canon, src):
+            continue
+        if field not in _PRICE_FIELD_CN:
+            continue
+        old_v, new_v = d.get("old"), d.get("new")
+        if old_v is None or new_v is None or old_v == new_v:
+            continue
+        try:
+            pct = round((float(new_v) - float(old_v)) / float(old_v) * 100, 2)
+        except (TypeError, ValueError, ZeroDivisionError):
+            continue
+        cur = str(d.get("currency") or "USD")
+        cond = str(d.get("condition") or "").strip()
+        key = (canon, SOURCE_LABELS.get(src, src), cond)
+        seg = f"{_PRICE_FIELD_CN[field]} {_fmt_money(old_v, cur)}→{_fmt_money(new_v, cur)}（{pct:+.2f}%）"
+        if key not in grouped:
+            grouped[key] = []
+            order.append(key)
+        grouped[key].append(seg)
+
+    model_keys = {(k[0], k[1]) for k in order}
+    item_count = sum(len(v) for v in grouped.values())
+    lines = [f"🔔 官网价格变动 {snapshot_date}（{len(model_keys)} 款模型 / {item_count} 处调价）"]
+    for (canon, src_lbl, cond) in order:
+        suffix = f"｜{cond}" if cond and cond != "default" else ""
+        lines.append(f"• {canon}（{src_lbl}）{suffix}")
+        lines.append("  " + "；".join(grouped[(canon, src_lbl, cond)]))
+    lines.append("仅含厂商官网原厂价变动，不含渠道及云平台转售报价")
+    lines.append(_keyword_footer())
+    return "\n".join(lines), len(order)
+
+
+def notify_official_price_changes(deltas: List[Dict[str, Any]], snapshot_date: str) -> bool:
+    """官网原厂价格变动推送：没有官网调价时静默跳过，绝不发送空卡或渠道变动卡。"""
+    msg, model_n = _official_price_changes_message(deltas, snapshot_date)
+    if model_n == 0:
+        logger.info("无官网原厂价格变动，跳过官网调价推送")
         return False
     cfg = _webhook_config()
     if not cfg:
-        logger.info("未配置 webhook（FEISHU_WEBHOOK_URL/WECOM_WEBHOOK_URL），跳过自动登记推送")
+        logger.info("未配置 webhook，跳过官网价格变动推送")
         return False
     url, wh_type = cfg
-    return send_webhook(_auto_registered_message(registered, snapshot_date), url, wh_type)
+    return send_webhook(msg, url, wh_type)
+
+
+def _official_new_models_message(
+    registered: List[Dict[str, Any]],
+    extra: List[Dict[str, Any]],
+    snapshot_date: str,
+) -> str:
+    """新模型上新消息：自动登记的官网新型号（含各档位价）+ 国内官网当日首次上架条目。"""
+    lines = [f"🆕 官网新模型上新 {snapshot_date}"]
+    seen: set[str] = set()
+    body: List[str] = []
+    for c in registered:
+        name = str(c.get("canonical") or c.get("name") or c.get("id") or "")
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        src_lbl = SOURCE_LABELS.get(str(c.get("official_source") or c.get("source") or ""), "厂商官网")
+        body.append(f"• {name}（{src_lbl}）")
+        tiers = c.get("tiers") if isinstance(c.get("tiers"), list) else []
+        if tiers:
+            for t in tiers:
+                cond = str(t.get("condition") or "default")
+                cond_lbl = f"{cond}：" if cond and cond != "default" else "标准档："
+                inp = _fmt_money(t.get("input_price"), "USD")
+                out = _fmt_money(t.get("output_price"), "USD")
+                seg = f"  {cond_lbl}输入 {inp} / 输出 {out}"
+                ch, cw = t.get("cache_hit"), t.get("cache_write")
+                extras = []
+                if isinstance(ch, (int, float)):
+                    extras.append(f"缓存命中 {_fmt_money(ch, 'USD')}")
+                if isinstance(cw, (int, float)):
+                    extras.append(f"缓存写入 {_fmt_money(cw, 'USD')}")
+                if extras:
+                    seg += "（" + "，".join(extras) + "）"
+                body.append(seg)
+        else:
+            inp_raw = c.get("input_usd_per_m")
+            out_raw = c.get("output_usd_per_m")
+            if inp_raw is not None and out_raw is not None:
+                body.append(f"  标准档：输入 {_fmt_money(inp_raw, 'USD')} / 输出 {_fmt_money(out_raw, 'USD')}")
+
+    for e in extra:
+        name = str(e.get("canonical") or "")
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        src_lbl = str(e.get("source_label") or SOURCE_LABELS.get(str(e.get("source") or ""), "厂商官网"))
+        body.append(f"• {name}（{src_lbl}）官网新上架")
+
+    total = len(seen)
+    lines[0] = f"🆕 官网新模型上新 {snapshot_date}（{total} 个）"
+    lines.extend(body)
+    lines.append("以上均为厂商官网新上架型号（渠道源新货不推送）")
+    lines.append(_keyword_footer())
+    return "\n".join(lines)
+
+
+def notify_official_new_models(
+    registered: List[Dict[str, Any]],
+    snapshot_date: str,
+    extra: Optional[List[Dict[str, Any]]] = None,
+) -> bool:
+    """新模型上新推送入口：无官网新品时不推送。"""
+    extra = extra or []
+    if not registered and not extra:
+        return False
+    cfg = _webhook_config()
+    if not cfg:
+        logger.info("未配置 webhook，跳过新模型上新推送")
+        return False
+    url, wh_type = cfg
+    return send_webhook(_official_new_models_message(registered, extra, snapshot_date), url, wh_type)
 
 
 def _promo_alerts_message(alerts: List[Dict[str, Any]], snapshot_date: str) -> str:
@@ -1033,13 +1168,82 @@ def _promo_alerts_message(alerts: List[Dict[str, Any]], snapshot_date: str) -> s
         return f"⏰ 官方优惠期到期提醒 {snapshot_date}：{len(alerts)} 个模型需调价\n{_keyword_footer()}"
 
 
-def notify_promo_alerts(alerts: List[Dict[str, Any]], snapshot_date: str) -> bool:
-    """促销到期提醒推送入口；未配置 webhook 则静默跳过。"""
+_PROMO_MILESTONE_DAYS = {14, 7, 3, 1, 0}
+
+
+def _promo_stage(days_left: int) -> Optional[str]:
+    if days_left in _PROMO_MILESTONE_DAYS:
+        return f"d{days_left}"
+    if days_left < 0:
+        return "expired"
+    return None
+
+
+def notify_promo_alerts(
+    alerts: List[Dict[str, Any]],
+    snapshot_date: str,
+    state_path: Optional[str] = None,
+) -> bool:
+    """促销到期提醒推送入口。
+
+    给定 state_path 时按节点去重：首次发现推一次，其后仅在剩 14/7/3/1/0 天及首次过期时推，
+    避免同一条促销在截止前 30 天内每天重复刷屏。仅推送成功后才写状态。
+    """
     if not alerts:
         return False
+
+    state: Dict[str, List[str]] = {}
+    if state_path and os.path.exists(state_path):
+        try:
+            with open(state_path, encoding="utf-8") as f:
+                raw = json.load(f)
+            if isinstance(raw, dict):
+                state = {str(k): list(v) for k, v in raw.items() if isinstance(v, list)}
+        except (OSError, ValueError):
+            state = {}
+
+    to_push: List[Dict[str, Any]] = []
+    to_mark: Dict[str, List[str]] = {}
+    for a in alerts:
+        key = f"{a.get('model')}|{a.get('until')}"
+        days_left = int(a.get("days_left") or 0)
+        prev_stages = state.get(key, [])
+        stage = _promo_stage(days_left)
+        should = False
+        stages_now: List[str] = []
+        if not prev_stages:
+            should = True
+            stages_now = [s for s in (stage, f"seen_d{days_left}") if s]
+        elif stage and stage not in prev_stages:
+            should = True
+            stages_now = [stage]
+        if should:
+            to_push.append(a)
+            to_mark[key] = stages_now
+
+    if not to_push:
+        logger.info("促销提醒均处于已推送节点，本轮跳过（共 %d 条候选）", len(alerts))
+        return False
+
     cfg = _webhook_config()
     if not cfg:
         logger.info("未配置 webhook（FEISHU_WEBHOOK_URL/WECOM_WEBHOOK_URL），跳过促销到期推送")
         return False
     url, wh_type = cfg
-    return send_webhook(_promo_alerts_message(alerts, snapshot_date), url, wh_type)
+    ok = send_webhook(_promo_alerts_message(to_push, snapshot_date), url, wh_type)
+    if ok and state_path:
+        for key, stages in to_mark.items():
+            merged = state.get(key, [])
+            for s in stages:
+                if s not in merged:
+                    merged.append(s)
+            state[key] = merged
+        try:
+            parent = os.path.dirname(state_path)
+            if parent:
+                os.makedirs(parent, exist_ok=True)
+            with open(state_path, "w", encoding="utf-8") as f:
+                json.dump(state, f, ensure_ascii=False, indent=2)
+        except OSError as exc:
+            logger.warning("写促销提醒去重状态失败: %s", exc)
+    return ok

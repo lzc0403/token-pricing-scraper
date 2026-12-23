@@ -426,3 +426,110 @@ def test_no_official_change_no_alert_block():
     card = notifier.build_card(deltas, "2026-09-02")["card"]
     assert all("官方调价" not in json.dumps(e, ensure_ascii=False)
                for e in card.get("elements", []))
+
+
+# ---------------------------------------------------------------------------
+# 2026-12-23 用户拍板：只推「官网价格变动」与「新模型上新」
+# ---------------------------------------------------------------------------
+
+
+def test_official_price_changes_skips_channel_and_cloud_sources(monkeypatch):
+    """渠道源、Azure/MG 云托管转售价变动一律不触发推送。"""
+    monkeypatch.setenv("FEISHU_WEBHOOK_URL", "https://example.com/hook")
+    calls = []
+    monkeypatch.setattr(notifier, "send_webhook", lambda m, u, t: calls.append(m) or True)
+    deltas = [
+        {"canonical": "GPT-5.5", "source": "openrouter", "field": "input", "old": 10.0, "new": 8.0, "currency": "USD"},
+        {"canonical": "GPT-5.5", "source": "azure_openai", "field": "input", "old": 10.0, "new": 8.0, "currency": "USD"},
+        {"canonical": "Claude Opus 5.6", "source": "modelmesh", "field": "output", "old": 20.0, "new": 25.0, "currency": "USD"},
+    ]
+    assert notifier.notify_official_price_changes(deltas, "2026-12-23") is False
+    assert calls == []
+
+
+def test_official_price_changes_sends_official_only(monkeypatch):
+    """官网源与渠道源同时变动时，只推送官网源，并带关键词。"""
+    monkeypatch.setenv("FEISHU_WEBHOOK_URL", "https://example.com/hook")
+    calls = []
+    monkeypatch.setattr(notifier, "send_webhook", lambda m, u, t: calls.append(m) or True)
+    deltas = [
+        {"canonical": "GPT-5.5", "source": "openai", "field": "input", "old": 10.0, "new": 8.0,
+         "currency": "USD", "condition": "短文本 · ≤272K"},
+        {"canonical": "GPT-5.5", "source": "openrouter", "field": "input", "old": 10.0, "new": 8.0, "currency": "USD"},
+        {"canonical": "Claude Opus 5.6", "source": "anthropic", "field": "output", "old": 20.0, "new": 22.0, "currency": "USD"},
+    ]
+    assert notifier.notify_official_price_changes(deltas, "2026-12-23") is True
+    assert len(calls) == 1
+    msg = calls[0]
+    assert "2 款模型 / 2 处调价" in msg
+    assert "GPT-5.5（OpenAI官网）｜短文本 · ≤272K" in msg or "GPT-5.5（openai）" in msg
+    assert "$10→$8" in msg and "$20→$22" in msg
+    assert "openrouter" not in msg.lower()
+    assert "官网价格" in msg
+
+
+def test_official_new_models_dedup_and_tiers(monkeypatch):
+    """自动登记与 official_changes 新上架去重合并，展示多档官网价。"""
+    monkeypatch.setenv("FEISHU_WEBHOOK_URL", "https://example.com/hook")
+    calls = []
+    monkeypatch.setattr(notifier, "send_webhook", lambda m, u, t: calls.append(m) or True)
+    reg = [{
+        "canonical": "GPT-6.3 Astra", "official_source": "openai",
+        "tiers": [
+            {"condition": "短文本 · ≤272K", "input_price": 8.0, "output_price": 40.0},
+            {"condition": "长文本 · >272K", "input_price": 16.0, "output_price": 60.0},
+        ],
+    }]
+    extra = [
+        {"canonical": "GPT-6.3 Astra", "source": "openai", "source_label": "OpenAI官网"},
+        {"canonical": "DeepSeek-V5", "source": "deepseek", "source_label": "DeepSeek官网"},
+    ]
+    assert notifier.notify_official_new_models(reg, "2026-12-23", extra=extra) is True
+    msg = calls[0]
+    assert "（2 个）" in msg
+    assert "GPT-6.3 Astra（OpenAI官网）" in msg
+    assert "短文本 · ≤272K：输入 $8 / 输出 $40" in msg
+    assert "长文本 · >272K：输入 $16 / 输出 $60" in msg
+    assert "DeepSeek-V5（DeepSeek官网）官网新上架" in msg
+    assert "官网价格" in msg
+
+
+def test_official_new_models_empty_returns_false(monkeypatch):
+    monkeypatch.setenv("FEISHU_WEBHOOK_URL", "https://example.com/hook")
+    assert notifier.notify_official_new_models([], "2026-12-23") is False
+
+
+def test_promo_alerts_state_dedup_milestones_and_failure(monkeypatch, tmp_path):
+    """促销提醒：首次推 → 同节点不重推 → 7天节点推 → 发送失败不落状态。"""
+    monkeypatch.setenv("FEISHU_WEBHOOK_URL", "https://example.com/hook")
+    sent = []
+    ok_flag = [True]
+
+    def fake_send(m, u, t):
+        if not ok_flag[0]:
+            return False
+        sent.append(m)
+        return True
+
+    monkeypatch.setattr(notifier, "send_webhook", fake_send)
+    state = tmp_path / "promo_state.json"
+    base = {"model": "Gemini 3.8 Flash", "until": "2026-12-31", "fields": []}
+
+    a8 = {**base, "days_left": 8}
+    assert notifier.notify_promo_alerts([a8], "2026-12-23", state_path=str(state)) is True
+    assert len(sent) == 1 and state.exists()
+    assert notifier.notify_promo_alerts([a8], "2026-12-24", state_path=str(state)) is False
+    assert len(sent) == 1
+
+    a7 = {**base, "days_left": 7}
+    assert notifier.notify_promo_alerts([a7], "2026-12-24", state_path=str(state)) is True
+    assert len(sent) == 2
+    assert notifier.notify_promo_alerts([a7], "2026-12-24", state_path=str(state)) is False
+
+    # 发送失败不得写入新状态，下一轮应重试
+    ok_flag[0] = False
+    a3 = {**base, "days_left": 3}
+    assert notifier.notify_promo_alerts([a3], "2026-12-28", state_path=str(state)) is False
+    ok_flag[0] = True
+    assert notifier.notify_promo_alerts([a3], "2026-12-28", state_path=str(state)) is True
+    assert len(sent) == 3
