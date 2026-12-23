@@ -518,24 +518,29 @@ def test_official_new_models_empty_returns_false(monkeypatch):
 
 
 def test_promo_card_style_and_keyword(monkeypatch):
-    """促销卡片：lark_md 渲染粗体、来源不含 Model Garden 混淆词、无 [关键词：] 后缀。"""
+    """促销卡片（C 版）：左右对照面板、lark_md 粗体、模型广场中文名、无 [关键词：] 后缀。"""
     alerts = [{
-        "model": "Gemini 3.6 Flash", "source_label": "Google Gemini / Model Garden",
+        "model": "Gemini 3.6 Flash", "source_label": "Google Gemini / Google Cloud 模型广场",
         "until": "2026-12-31", "days_left": 8, "urgency": "critical",
         "fields": [
-            {"label": "输入", "current": 0.75, "after": 1.5, "pct": 100.0},
-            {"label": "缓存存储（$/1M/小时）", "current": 0.5, "after": 1.0, "pct": 100.0},
+            {"field": "input", "label": "输入", "current": 0.75, "after": 1.5, "pct": 100.0},
+            {"field": "cache_storage", "label": "缓存存储（$/1M/小时）", "current": 0.5, "after": 1.0, "pct": 100.0},
+        ],
+    }, {
+        "model": "Gemini 3.7 Flash", "source_label": "Google Cloud 模型广场",
+        "until": "2026-12-31", "days_left": 8, "urgency": "critical",
+        "fields": [
+            {"field": "input", "label": "输入", "current": 0.75, "after": 1.5, "pct": 100.0},
         ],
     }]
     card = notifier.build_promo_card(alerts, "2026-12-23")
     assert card["msg_type"] == "interactive"
-    assert card["card"]["header"]["template"] == "orange"
+    assert card["card"]["header"]["template"] == "indigo"
     raw = json.dumps(notifier._ensure_card_keyword(card), ensure_ascii=False)
-    assert "**Gemini 3.6 Flash**" in raw
-    assert "$0.75" in raw and "$1.5" in raw and "$0.5" in raw and "$1" in raw
-    assert "— → —" not in raw
+    assert "**Gemini 3.6 Flash**" in raw and "$0.75" in raw and "$1.5" in raw
+    assert "— → —" not in raw and "现在优惠价" in raw
     assert "Model Garden" not in raw and "Google 官方价" in raw
-    assert "缓存存储/时" in raw
+    assert "Google Cloud 模型广场" in raw
     assert "官网价格" in raw and "[关键词：" not in raw
 
     # 自定义特殊关键词时附加进 note 而不是破坏正文

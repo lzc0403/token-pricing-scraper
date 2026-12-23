@@ -980,66 +980,127 @@ def _build_simple_card(template: str, title: str, elements: List[Dict[str, Any]]
     }
 
 
+_PROMO_FIELD_ORDER = [
+    ("input", "输入"),
+    ("output", "输出"),
+    ("cache_hit", "缓存命中"),
+    ("cache_storage", "缓存存储/时"),
+    ("cache_write", "缓存写入"),
+]
+_PROMO_FIELD_LABELS = dict(_PROMO_FIELD_ORDER)
+
+
+def _md_weight_col(content: str, weight: int = 50, align: str = "left") -> Dict[str, Any]:
+    return {
+        "tag": "column",
+        "width": "weighted",
+        "weight": weight,
+        "vertical_align": "top",
+        "horizontal_align": align,
+        "elements": [{"tag": "markdown", "content": content}],
+    }
+
+
+def _promo_source_tag(src_label: str) -> str:
+    """卡片展示用来源短标签：官网同价合并优先标官方价，单独来源标中文名。"""
+    if "Google Gemini" in src_label:
+        return "Google 官方价"
+    if "Model Garden" in src_label or "模型广场" in src_label:
+        return "Google Cloud 模型广场"
+    return src_label.split(" / ")[0] if src_label else "厂商官网"
+
+
+def _promo_check_url(a: Dict[str, Any]) -> str:
+    if a.get("url"):
+        return str(a["url"])
+    if "Gemini" in str(a.get("model") or ""):
+        return "https://ai.google.dev/gemini-api/docs/pricing"
+    return SITE_URL
+
+
 def build_promo_card(
     alerts: List[Dict[str, Any]], snapshot_date: str, keyword: Optional[str] = None
 ) -> Dict[str, Any]:
-    """促销到期提醒卡片：按截止日分组，模型名加粗，价格变化三栏对齐。"""
+    """促销到期提醒卡片（C 版风格）：左现价、右恢复后标准价的灰底双栏对照面板。"""
     kw = keyword if keyword else os.environ.get("PRICE_KEYWORD", "官网价格")
-    by_until: Dict[str, List[Dict[str, Any]]] = {}
-    for a in alerts:
-        by_until.setdefault(str(a.get("until") or "?"), []).append(a)
-    expired = any(a.get("days_left", 0) < 0 for a in alerts)
-    template = "red" if expired else "orange"
+    days_left = min((int(a.get("days_left") or 0) for a in alerts), default=0)
+    template = "red" if days_left < 0 else "indigo"
+    title = (
+        f"⏰ 官网优惠价已到期（{len(alerts)} 款待核对）"
+        if days_left < 0 else
+        f"⏰ 官网优惠价倒计时（剩 {days_left} 天）"
+    )
     elements: List[Dict[str, Any]] = [
         {
             "tag": "div",
             "text": {
                 "tag": "lark_md",
                 "content": (
-                    f"以下 **{len(alerts)}** 款模型的官网优惠价即将到期，"
-                    "截止后将恢复标准价，请提前调整成本预算与售价。"
+                    f"**{days_left} 天后恢复标准价**。左列为当前优惠价，右列为恢复后的官网价"
+                    "（USD / 百万 tokens）。"
+                    if days_left >= 0 else
+                    "左列为当前挂出价，右列为官网小字标注的标准价（USD / 百万 tokens），请尽快核对。"
                 ),
             },
         }
     ]
-    for until, items in sorted(by_until.items()):
-        days_left = min(int(a.get("days_left") or 0) for a in items)
+    for a in alerts:
+        fm = {f.get("field"): f for f in (a.get("fields") or []) if isinstance(f, dict)}
+        # 兼容无 field 键的历史记录：按 label 兜底映射
+        if not fm:
+            for f in a.get("fields") or []:
+                lbl = str(f.get("label") or "")
+                key = next((k for k, v in _PROMO_FIELD_LABELS.items() if v == lbl), lbl)
+                fm[key] = f
+        src_tag = _promo_source_tag(str(a.get("source_label") or ""))
+        check_url = _promo_check_url(a)
         elements.append({"tag": "hr"})
-        elements.append(
-            {
-                "tag": "div",
-                "text": {
-                    "tag": "lark_md",
-                    "content": f"📅 **{until} 截止**（剩余 **{days_left}** 天）",
-                },
-            }
-        )
-        for a in items:
-            # 官网源与 Model Garden 同价页合并后，只展示官方主来源，避免「Model Garden」误解为第三方价
-            src_label = str(a.get("source_label") or "")
-            src_clean = "Google 官方价" if "Google Gemini" in src_label else (
-                src_label.split(" / ")[0] if src_label else "厂商官网"
-            )
-            elements.append(
-                {
-                    "tag": "div",
-                    "text": {
-                        "tag": "lark_md",
-                        "content": f"**{a.get('model')}**　<font color='grey'>{src_clean}</font>",
-                    },
-                }
-            )
-            fields = a.get("fields") or []
-            if fields:
-                elements.extend(
-                    _price_change_md_rows(fields, "$", old_key="current", new_key="after")
-                )
+        elements.append({
+            "tag": "div",
+            "text": {
+                "tag": "lark_md",
+                "content": (
+                    f"**{a.get('model')}**　<font color='grey'>{src_tag} · </font>"
+                    f"[核对官网 ↗]({check_url})"
+                ),
+            },
+        })
+        left_lines = ["<font color='grey'>现在优惠价</font>"]
+        right_lines = [
+            f"<font color='red'>{a.get('until')} 后标准价</font>" if a.get("until")
+            else "<font color='red'>恢复后标准价</font>"
+        ]
+        for key, short_lbl in _PROMO_FIELD_ORDER:
+            f = fm.get(key)
+            if not f:
+                continue
+            cur_v, after_v = f.get("current"), f.get("after")
+            cur_s = f"${cur_v:g}" if isinstance(cur_v, (int, float)) else "—"
+            after_s = f"${after_v:g}" if isinstance(after_v, (int, float)) else "—"
+            left_lines.append(f"{short_lbl}　{cur_s}")
+            right_lines.append(f"{short_lbl}　<font color='red'>**{after_s}**</font>")
+        # 兜底：若按 field 未取到任何值，把现有 fields 全部展示，绝不发空面板
+        if len(left_lines) == 1 and a.get("fields"):
+            for f in a["fields"]:
+                lbl = str(f.get("label") or "").replace("缓存存储（$/1M/小时）", "缓存存储/时")
+                cur_v, after_v = f.get("current"), f.get("after")
+                cur_s = f"${cur_v:g}" if isinstance(cur_v, (int, float)) else "—"
+                after_s = f"${after_v:g}" if isinstance(after_v, (int, float)) else "—"
+                left_lines.append(f"{lbl}　{cur_s}")
+                right_lines.append(f"{lbl}　<font color='red'>**{after_s}**</font>")
+        elements.append({
+            "tag": "column_set",
+            "flex_mode": "stretch",
+            "background_style": "grey",
+            "columns": [
+                _md_weight_col("\n".join(left_lines), 50),
+                _md_weight_col("\n".join(right_lines), 50),
+            ],
+        })
     elements.extend(
-        _card_footer(
-            f"{snapshot_date} · {kw}提醒：单位 USD / 百万 tokens（缓存存储为每小时），以官网小字为准"
-        )
+        _card_footer(f"{snapshot_date} · {kw}提醒 · 数据来自官网促销小字（存储单位 USD/百万 tokens/时）")
     )
-    return _build_simple_card(template, f"⏰ 官网促销到期提醒（{len(alerts)} 款）", elements)
+    return _build_simple_card(template, title, elements)
 
 
 def build_official_changes_card(

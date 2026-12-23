@@ -40,8 +40,8 @@ SOURCE_LABELS: Dict[str, str] = {
     "mimo": "小米MiMo",
     "mimo_intl": "小米MiMo海外",
     "azure_openai": "Azure OpenAI",
-    "model_garden": "Model Garden",
-    "model_garden_partner": "Model Garden合作模型",
+    "model_garden": "Google Cloud 模型广场",
+    "model_garden_partner": "Google Cloud 模型广场合作模型",
 }
 
 # 厂商官网（官方原价）来源

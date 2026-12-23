@@ -178,5 +178,5 @@ def test_promo_watch_dedupes_same_promo_across_sources(tmp_path):
     assert len(res["alerts"]) == 1
     a = res["alerts"][0]
     assert a["source"] == "gemini"  # 官网源优先
-    assert "Model Garden" in a["source_label"]
+    assert "Google Cloud 模型广场" in a["source_label"]
     assert a["urgency"] == "critical"

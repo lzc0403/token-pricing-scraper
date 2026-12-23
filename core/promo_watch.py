@@ -33,8 +33,8 @@ _SOURCE_CN = {
     "anthropic": "Anthropic Claude",
     "openai": "OpenAI",
     "grok": "xAI Grok",
-    "model_garden": "Model Garden",
-    "model_garden_partner": "Model Garden 合作模型",
+    "model_garden": "Google Cloud 模型广场",
+    "model_garden_partner": "Google Cloud 模型广场合作模型",
 }
 
 # 原厂官网源优先级高于云托管同步展示源（同一促销在多平台挂出时只发一条合并提醒）
