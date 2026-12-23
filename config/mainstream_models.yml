@@ -588,6 +588,273 @@ sections:
         source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
         verified_at: '2026-12-23T16:30:00+08:00'
         featured: false
+      - canonical: GPT-6.3 Astra
+        display_name: GPT-6.3 Astra
+        api_id: gpt-6.3-astra
+        openrouter_id: openai/gpt-6.3-astra
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: 短文本 · ≤272K
+            input_price: 8
+            output_price: 40
+            cache_input_price: 0.4
+            cache_write_price: 10
+          - condition: 长文本 · >272K
+            input_price: 16
+            output_price: 60
+            cache_input_price: 0.8
+            cache_write_price: 20
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: GPT-6.2 Sol
+        display_name: GPT-6.2 Sol
+        api_id: gpt-6.2-sol
+        openrouter_id: openai/gpt-6.2-sol
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: 短文本 · ≤272K
+            input_price: 2
+            output_price: 10
+            cache_input_price: 0.1
+            cache_write_price: 2.5
+          - condition: 长文本 · >272K
+            input_price: 4
+            output_price: 15
+            cache_input_price: 0.2
+            cache_write_price: 5
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: GPT-6.1 Terra
+        display_name: GPT-6.1 Terra
+        api_id: gpt-6.1-terra
+        openrouter_id: openai/gpt-6.1-terra
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: 短文本 · ≤272K
+            input_price: 1
+            output_price: 5
+            cache_input_price: 0.05
+            cache_write_price: 1.25
+          - condition: 长文本 · >272K
+            input_price: 2
+            output_price: 7.5
+            cache_input_price: 0.1
+            cache_write_price: 2.5
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: GPT-6 Luna
+        display_name: GPT-6 Luna
+        api_id: gpt-6-luna
+        openrouter_id: openai/gpt-6-luna
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: 短文本 · ≤272K
+            input_price: 0.1
+            output_price: 0.5
+            cache_input_price: 0.01
+            cache_write_price: 0.125
+          - condition: 长文本 · >272K
+            input_price: 0.2
+            output_price: 0.75
+            cache_input_price: 0.02
+            cache_write_price: 0.25
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: GPT-6.2 Astra
+        display_name: GPT-6.2 Astra
+        api_id: gpt-6.2-astra
+        openrouter_id: openai/gpt-6.2-astra
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: 短文本 · ≤272K
+            input_price: 8
+            output_price: 40
+            cache_input_price: 0.4
+            cache_write_price: 10
+          - condition: 长文本 · >272K
+            input_price: 16
+            output_price: 60
+            cache_input_price: 0.8
+            cache_write_price: 20
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: GPT-6.1 Sol
+        display_name: GPT-6.1 Sol
+        api_id: gpt-6.1-sol
+        openrouter_id: openai/gpt-6.1-sol
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: 短文本 · ≤272K
+            input_price: 2
+            output_price: 10
+            cache_input_price: 0.1
+            cache_write_price: 2.5
+          - condition: 长文本 · >272K
+            input_price: 4
+            output_price: 15
+            cache_input_price: 0.2
+            cache_write_price: 5
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: GPT-6 Sol
+        display_name: GPT-6 Sol
+        api_id: gpt-6-sol
+        openrouter_id: openai/gpt-6-sol
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: 短文本 · ≤272K
+            input_price: 2
+            output_price: 10
+            cache_input_price: 0.2
+            cache_write_price: 2.5
+          - condition: 长文本 · >272K
+            input_price: 4
+            output_price: 15
+            cache_input_price: 0.4
+            cache_write_price: 5
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: GPT-5.4
+        display_name: GPT-5.4
+        api_id: gpt-5.4
+        openrouter_id: openai/gpt-5.4
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: 短文本 · ≤272K
+            input_price: 2.5
+            output_price: 15
+            cache_input_price: 0.25
+          - condition: 长文本 · >272K
+            input_price: 5
+            output_price: 22.5
+            cache_input_price: 0.5
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: GPT-5.4 Pro
+        display_name: GPT-5.4 Pro
+        api_id: gpt-5.4-pro
+        openrouter_id: openai/gpt-5.4-pro
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: 短文本 · ≤272K
+            input_price: 30
+            output_price: 180
+          - condition: 长文本 · >272K
+            input_price: 60
+            output_price: 270
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: GPT-5.2
+        display_name: GPT-5.2
+        api_id: gpt-5.2
+        openrouter_id: openai/gpt-5.2
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: default
+            input_price: 1.75
+            output_price: 14
+            cache_input_price: 0.175
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: GPT-5.2 Pro
+        display_name: GPT-5.2 Pro
+        api_id: gpt-5.2-pro
+        openrouter_id: openai/gpt-5.2-pro
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 1048576
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: default
+            input_price: 21
+            output_price: 168
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
     - id: anthropic
       name: Anthropic Claude
       source_id: anthropic
@@ -801,6 +1068,153 @@ sections:
         unit: per_million_tokens
         source_url: https://platform.claude.com/docs/zh-TW/about-claude/models/overview
         verified_at: '2026-07-19T14:30:00+08:00'
+        featured: true
+      - canonical: Claude Fable 5.2
+        display_name: Fable 5.2
+        api_id: claude-fable-5-2
+        openrouter_id: anthropic/claude-fable-5.2
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 200000
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: default
+            input_price: 8
+            output_price: 40
+            cache_input_price: 0.2
+            cache_write_price: 10
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: Claude Opus 5.6
+        display_name: Opus 5.6
+        api_id: claude-opus-5-6
+        openrouter_id: anthropic/claude-opus-5.6
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 200000
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: default
+            input_price: 4
+            output_price: 20
+            cache_input_price: 0.2
+            cache_write_price: 5
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: Claude Sonnet 5.6
+        display_name: Sonnet 5.6
+        api_id: claude-sonnet-5-6
+        openrouter_id: anthropic/claude-sonnet-5.6
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 200000
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: default
+            input_price: 2
+            output_price: 10
+            cache_input_price: 0.1
+            cache_write_price: 2.5
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: Claude Haiku 5.5
+        display_name: Haiku 5.5
+        api_id: claude-haiku-5-5
+        openrouter_id: anthropic/claude-haiku-5.5
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 200000
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: default
+            input_price: 0.1
+            output_price: 0.5
+            cache_input_price: 0.01
+            cache_write_price: 0.125
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: Claude Fable 5.1
+        display_name: Fable 5.1
+        api_id: claude-fable-5-1
+        openrouter_id: anthropic/claude-fable-5.1
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 200000
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: default
+            input_price: 10
+            output_price: 50
+            cache_input_price: 0.25
+            cache_write_price: 12.5
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: Claude Opus 5.5
+        display_name: Opus 5.5
+        api_id: claude-opus-5-5
+        openrouter_id: anthropic/claude-opus-5.5
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 200000
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: default
+            input_price: 4
+            output_price: 20
+            cache_input_price: 0.2
+            cache_write_price: 5
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
+        featured: true
+      - canonical: Claude Sonnet 5.5
+        display_name: Sonnet 5.5
+        api_id: claude-sonnet-5-5
+        openrouter_id: anthropic/claude-sonnet-5.5
+        role: 官网新上架 · 官方 API 价
+        availability: official
+        modality: text
+        context_tokens: 200000
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: default
+            input_price: 2
+            output_price: 10
+            cache_input_price: 0.1
+            cache_write_price: 2.5
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
+        verified_at: '2026-12-23T22:14:38+08:00'
         featured: true
     - id: google
       name: Google Gemini

@@ -1,0 +1,2698 @@
+{
+  "generated_at": "2026-12-23 14:14:38",
+  "stats": {
+    "compared": 59,
+    "same": 57,
+    "higher": 0,
+    "lower": 2,
+    "no_official_match": 21
+  },
+  "pairs": [
+    {
+      "canonical": "GPT-4o",
+      "condition": "default",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 1.25,
+          "official": 1.25,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.2",
+      "condition": "default",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 1.75,
+          "official": 1.75,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 14.0,
+          "official": 14.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.175,
+          "official": 0.175,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.4",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 15.0,
+          "official": 15.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.25,
+          "official": 0.25,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.4",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 22.5,
+          "official": 22.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.5,
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.4 Pro",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 30.0,
+          "official": 30.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 180.0,
+          "official": 180.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": null,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.4 Pro",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 60.0,
+          "official": 60.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 270.0,
+          "official": 270.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": null,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.5",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 30.0,
+          "official": 30.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.5,
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.5",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 45.0,
+          "official": 45.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 1.0,
+          "official": 1.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.6 Luna",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 1.2,
+          "official": 1.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.02,
+          "official": 0.02,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 0.25,
+          "official": 0.25,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.6 Luna",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.4,
+          "official": 0.4,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 1.8,
+          "official": 1.8,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.04,
+          "official": 0.04,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 0.5,
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.6 Sol",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "lower",
+      "max_io_diff_pct": 33.33,
+      "fields": {
+        "input": {
+          "cloud": 4.0,
+          "official": 5.0,
+          "diff": -1.0,
+          "pct": -20.0
+        },
+        "output": {
+          "cloud": 20.0,
+          "official": 30.0,
+          "diff": -10.0,
+          "pct": -33.33
+        },
+        "cache_hit": {
+          "cloud": 0.4,
+          "official": 0.5,
+          "diff": -0.1,
+          "pct": -20.0
+        },
+        "cache_write": {
+          "cloud": 5.0,
+          "official": 6.25,
+          "diff": -1.25,
+          "pct": -20.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.6 Sol",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "lower",
+      "max_io_diff_pct": 33.33,
+      "fields": {
+        "input": {
+          "cloud": 8.0,
+          "official": 10.0,
+          "diff": -2.0,
+          "pct": -20.0
+        },
+        "output": {
+          "cloud": 30.0,
+          "official": 45.0,
+          "diff": -15.0,
+          "pct": -33.33
+        },
+        "cache_hit": {
+          "cloud": 0.8,
+          "official": 1.0,
+          "diff": -0.2,
+          "pct": -20.0
+        },
+        "cache_write": {
+          "cloud": 10.0,
+          "official": 12.5,
+          "diff": -2.5,
+          "pct": -20.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.6 Terra",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 12.0,
+          "official": 12.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-5.6 Terra",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 4.0,
+          "official": 4.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 18.0,
+          "official": 18.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.4,
+          "official": 0.4,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6 Astra",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 50.0,
+          "official": 50.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 1.0,
+          "official": 1.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 12.5,
+          "official": 12.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6 Astra",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 20.0,
+          "official": 20.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 75.0,
+          "official": 75.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 25.0,
+          "official": 25.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6 Luna",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 0.5,
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.01,
+          "official": 0.01,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 0.125,
+          "official": 0.125,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6 Luna",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 0.75,
+          "official": 0.75,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.02,
+          "official": 0.02,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 0.25,
+          "official": 0.25,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6 Sol",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6 Sol",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 4.0,
+          "official": 4.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 15.0,
+          "official": 15.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.4,
+          "official": 0.4,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.1 Sol",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.1 Sol",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 4.0,
+          "official": 4.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 15.0,
+          "official": 15.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.1 Terra",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 1.0,
+          "official": 1.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.05,
+          "official": 0.05,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 1.25,
+          "official": 1.25,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.1 Terra",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 7.5,
+          "official": 7.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.2 Astra",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 8.0,
+          "official": 8.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 40.0,
+          "official": 40.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.4,
+          "official": 0.4,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.2 Astra",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 16.0,
+          "official": 16.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 60.0,
+          "official": 60.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.8,
+          "official": 0.8,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 20.0,
+          "official": 20.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.2 Sol",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.2 Sol",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 4.0,
+          "official": 4.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 15.0,
+          "official": 15.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.3 Astra",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 8.0,
+          "official": 8.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 40.0,
+          "official": 40.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.4,
+          "official": 0.4,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.3 Astra",
+      "condition": "长文本 · >272K",
+      "cloud_source": "azure_openai",
+      "cloud_label": "Azure OpenAI (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 16.0,
+          "official": 16.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 60.0,
+          "official": 60.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.8,
+          "official": 0.8,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 20.0,
+          "official": 20.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Gemini 3.6 Flash",
+      "condition": null,
+      "cloud_source": "model_garden",
+      "cloud_label": "Model Garden (Global)",
+      "official_source": "gemini",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.75,
+          "official": 0.75,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 3.75,
+          "official": 3.75,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.075,
+          "official": 0.075,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Gemini 3.7 Flash",
+      "condition": null,
+      "cloud_source": "model_garden",
+      "cloud_label": "Model Garden (Global)",
+      "official_source": "gemini",
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.75,
+          "official": null
+        },
+        "output": {
+          "cloud": 3.75,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.075,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Gemini 3.8 Flash",
+      "condition": null,
+      "cloud_source": "model_garden",
+      "cloud_label": "Model Garden (Global)",
+      "official_source": "gemini",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.75,
+          "official": 0.75,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 3.75,
+          "official": 3.75,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.075,
+          "official": 0.075,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Fable 5",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 50.0,
+          "official": 50.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 1.0,
+          "official": 1.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 12.5,
+          "official": 12.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Fable 5.1",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 50.0,
+          "official": 50.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.25,
+          "official": 0.25,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 12.5,
+          "official": 12.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Fable 5.2",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 8.0,
+          "official": 8.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 40.0,
+          "official": 40.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Haiku 4.5",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 1.0,
+          "official": 1.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 1.25,
+          "official": 1.25,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Haiku 5.5",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 0.5,
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.01,
+          "official": 0.01,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 0.125,
+          "official": 0.125,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Opus 4.6",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 25.0,
+          "official": 25.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.5,
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 6.25,
+          "official": 6.25,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Opus 4.7",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 25.0,
+          "official": 25.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.5,
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 6.25,
+          "official": 6.25,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Opus 4.8",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 25.0,
+          "official": 25.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.5,
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 6.25,
+          "official": 6.25,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Opus 5.6",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 4.0,
+          "official": 4.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 20.0,
+          "official": 20.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Sonnet 4.6",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 3.0,
+          "official": 3.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 15.0,
+          "official": 15.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.3,
+          "official": 0.3,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 3.75,
+          "official": 3.75,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Sonnet 5",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Claude Sonnet 5.6",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "anthropic",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "DeepSeek-R1",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 1.35,
+          "official": null
+        },
+        "output": {
+          "cloud": 5.4,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": null,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "DeepSeek-V3.1",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.6,
+          "official": null
+        },
+        "output": {
+          "cloud": 1.7,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.06,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "DeepSeek-V3.2",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.56,
+          "official": null
+        },
+        "output": {
+          "cloud": 1.68,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.056,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "DeepSeek-V4.1-Flash",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.3,
+          "official": null
+        },
+        "output": {
+          "cloud": 1.2,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.006,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GLM-4.7",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.6,
+          "official": null
+        },
+        "output": {
+          "cloud": 2.2,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.06,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GLM-5",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 1.0,
+          "official": null
+        },
+        "output": {
+          "cloud": 3.2,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.1,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GLM-5.2",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 1.4,
+          "official": null
+        },
+        "output": {
+          "cloud": 4.4,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.14,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GLM-5.3-Flash",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.15,
+          "official": null
+        },
+        "output": {
+          "cloud": 0.5,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.03,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6 Astra",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 50.0,
+          "official": 50.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 1.0,
+          "official": 1.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 12.5,
+          "official": 12.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6 Astra",
+      "condition": "长文本 · >272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 20.0,
+          "official": 20.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 75.0,
+          "official": 75.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 25.0,
+          "official": 25.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6 Luna",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 0.5,
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.01,
+          "official": 0.01,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 0.125,
+          "official": 0.125,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6 Luna",
+      "condition": "长文本 · >272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 0.75,
+          "official": 0.75,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.02,
+          "official": 0.02,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 0.25,
+          "official": 0.25,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.1 Sol",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.1 Sol",
+      "condition": "长文本 · >272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 4.0,
+          "official": 4.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 15.0,
+          "official": 15.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.1 Terra",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 1.0,
+          "official": 1.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.05,
+          "official": 0.05,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 1.25,
+          "official": 1.25,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.1 Terra",
+      "condition": "长文本 · >272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 7.5,
+          "official": 7.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.2 Astra",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 8.0,
+          "official": 8.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 40.0,
+          "official": 40.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.4,
+          "official": 0.4,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.2 Astra",
+      "condition": "长文本 · >272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 16.0,
+          "official": 16.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 60.0,
+          "official": 60.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.8,
+          "official": 0.8,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 20.0,
+          "official": 20.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.2 Sol",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.1,
+          "official": 0.1,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 2.5,
+          "official": 2.5,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.2 Sol",
+      "condition": "长文本 · >272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 4.0,
+          "official": 4.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 15.0,
+          "official": 15.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": 0.2,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 5.0,
+          "official": 5.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.3 Astra",
+      "condition": "短文本 · ≤272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 8.0,
+          "official": 8.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 40.0,
+          "official": 40.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.4,
+          "official": 0.4,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 10.0,
+          "official": 10.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "GPT-6.3 Astra",
+      "condition": "长文本 · >272K",
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "openai",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 16.0,
+          "official": 16.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 60.0,
+          "official": 60.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.8,
+          "official": 0.8,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": 20.0,
+          "official": 20.0,
+          "diff": 0.0,
+          "pct": 0.0
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Grok 4.1 Fast Non-Reasoning",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "grok",
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.2,
+          "official": null
+        },
+        "output": {
+          "cloud": 0.5,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.05,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Grok 4.1 Fast Reasoning",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "grok",
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.2,
+          "official": null
+        },
+        "output": {
+          "cloud": 0.5,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.05,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Grok 4.20 Non-Reasoning",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "grok",
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 1.25,
+          "official": null
+        },
+        "output": {
+          "cloud": 2.5,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Grok 4.20 Reasoning",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "grok",
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 1.25,
+          "official": null
+        },
+        "output": {
+          "cloud": 2.5,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Grok 4.3",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "grok",
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 1.25,
+          "official": null
+        },
+        "output": {
+          "cloud": 2.5,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.2,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Grok 4.6",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "grok",
+      "status": "same",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "output": {
+          "cloud": 6.0,
+          "official": 6.0,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_hit": {
+          "cloud": 0.5,
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Grok 4.7",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": "grok",
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 2.0,
+          "official": null
+        },
+        "output": {
+          "cloud": 6.0,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.5,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Kimi-K2-Thinking",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.6,
+          "official": null
+        },
+        "output": {
+          "cloud": 2.5,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.06,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "MiniMax-M2",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.3,
+          "official": null
+        },
+        "output": {
+          "cloud": 1.2,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.03,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Qwen3-235B-A22B-Instruct",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.22,
+          "official": null
+        },
+        "output": {
+          "cloud": 0.88,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": null,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Qwen3-Coder-480B-A35B-Instruct",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.22,
+          "official": null
+        },
+        "output": {
+          "cloud": 1.8,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": 0.022,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Qwen3-Next-80B-Instruct",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.15,
+          "official": null
+        },
+        "output": {
+          "cloud": 1.2,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": null,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    },
+    {
+      "canonical": "Qwen3-Next-80B-Thinking",
+      "condition": null,
+      "cloud_source": "model_garden_partner",
+      "cloud_label": "Model Garden 合作模型 (Global)",
+      "official_source": null,
+      "status": "no_official_match",
+      "max_io_diff_pct": 0.0,
+      "fields": {
+        "input": {
+          "cloud": 0.15,
+          "official": null
+        },
+        "output": {
+          "cloud": 1.2,
+          "official": null
+        },
+        "cache_hit": {
+          "cloud": null,
+          "official": null
+        },
+        "cache_write": {
+          "cloud": null,
+          "official": null
+        }
+      },
+      "source_url": null
+    }
+  ]
+}

@@ -108,6 +108,61 @@ whitelist:
     model: GLM-5.3-Flash
     note: 2026-08 高频 Flash · 官网限时 5 折至 2026-09-09（$0.15/$0.50 → $0.075/$0.25）
 
+  - id: openai/gpt-6.3-astra
+    model: GPT-6.3 Astra
+    note: 官网自动登记 · openai 官方价
+  - id: openai/gpt-6.2-sol
+    model: GPT-6.2 Sol
+    note: 官网自动登记 · openai 官方价
+  - id: openai/gpt-6.1-terra
+    model: GPT-6.1 Terra
+    note: 官网自动登记 · openai 官方价
+  - id: openai/gpt-6-luna
+    model: GPT-6 Luna
+    note: 官网自动登记 · openai 官方价
+  - id: openai/gpt-6.2-astra
+    model: GPT-6.2 Astra
+    note: 官网自动登记 · openai 官方价
+  - id: openai/gpt-6.1-sol
+    model: GPT-6.1 Sol
+    note: 官网自动登记 · openai 官方价
+  - id: openai/gpt-6-sol
+    model: GPT-6 Sol
+    note: 官网自动登记 · openai 官方价
+  - id: openai/gpt-5.4
+    model: GPT-5.4
+    note: 官网自动登记 · openai 官方价
+  - id: openai/gpt-5.4-pro
+    model: GPT-5.4 Pro
+    note: 官网自动登记 · openai 官方价
+  - id: openai/gpt-5.2
+    model: GPT-5.2
+    note: 官网自动登记 · openai 官方价
+  - id: openai/gpt-5.2-pro
+    model: GPT-5.2 Pro
+    note: 官网自动登记 · openai 官方价
+  - id: anthropic/claude-fable-5.2
+    model: Claude Fable 5.2
+    note: 官网自动登记 · anthropic 官方价
+  - id: anthropic/claude-opus-5.6
+    model: Claude Opus 5.6
+    note: 官网自动登记 · anthropic 官方价
+  - id: anthropic/claude-sonnet-5.6
+    model: Claude Sonnet 5.6
+    note: 官网自动登记 · anthropic 官方价
+  - id: anthropic/claude-haiku-5.5
+    model: Claude Haiku 5.5
+    note: 官网自动登记 · anthropic 官方价
+  - id: anthropic/claude-fable-5.1
+    model: Claude Fable 5.1
+    note: 官网自动登记 · anthropic 官方价
+  - id: anthropic/claude-opus-5.5
+    model: Claude Opus 5.5
+    note: 官网自动登记 · anthropic 官方价
+  - id: anthropic/claude-sonnet-5.5
+    model: Claude Sonnet 5.5
+    note: 官网自动登记 · anthropic 官方价
+
 # 二次验证阈值
 verify:
   # 换算后价格与 raw*1e6 相对误差超过此值 → 可疑

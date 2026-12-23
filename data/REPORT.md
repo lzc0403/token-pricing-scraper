@@ -1,76 +1,193 @@
 # 大模型 Token 定价周报
 
-> 生成时间：2026-12-23 08:09:34
+> 生成时间：2026-12-23 14:14:39
+
+## ⏰ 官方优惠期到期提醒（需调价）
+
+🔴 **Gemini 3.6 Flash**（Google Gemini / Model Garden）｜优惠截至 2026-12-31（剩 8 天）
+　　输入：$0.75 → $1.5 +100%
+　　输出：$3.75 → $7.5 +100%
+　　缓存命中：$0.075 → $0.15 +100%
+　　缓存存储（$/1M/小时）：$0.5 → $1 +100%
+🔴 **Gemini 3.7 Flash**（Model Garden）｜优惠截至 2026-12-31（剩 8 天）
+　　输入：$0.75 → $1.5 +100%
+　　输出：$3.75 → $7.5 +100%
+🔴 **Gemini 3.8 Flash**（Google Gemini / Model Garden）｜优惠截至 2026-12-31（剩 8 天）
+　　输入：$0.75 → $1.5 +100%
+　　输出：$3.75 → $7.5 +100%
+　　缓存命中：$0.075 → $0.15 +100%
+　　缓存存储（$/1M/小时）：$0.5 → $1 +100%
 
 ## 一、目标模型跨源对照（已换算人民币）
 
 | 模型 | 源 | 输入¥ | 输出¥ | 缓存命中 | 货币 | 原始价(输入/输出) | 上下文 |
 | --- | --- | ---: | ---: | ---: | --- | --- | --- |
-| Claude Fable 5 | openrouter | 70 ¥ | 350 ¥ | 1 USD | USD | 10 USD / 50 USD | 1M |
-| Claude Haiku 4.5 | openrouter | 7 ¥ | 35 ¥ | 0.1 USD | USD | 1 USD / 5 USD | 200K |
-| Claude Opus 4.5 | openrouter | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 200K |
-| Claude Opus 4.6 | openrouter | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 1M |
-| Claude Opus 4.7 | openrouter | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 1M |
-| Claude Opus 4.8 | openrouter | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 1M |
-| Claude Opus 5 | openrouter | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 1M |
-| Claude Sonnet 4.5 | openrouter | 21 ¥ | 105 ¥ | 0.3 USD | USD | 3 USD / 15 USD | 1M |
-| Claude Sonnet 4.6 | openrouter | 21 ¥ | 105 ¥ | 0.3 USD | USD | 3 USD / 15 USD | 1M |
-| Claude Sonnet 5 | openrouter | 14 ¥ | 70 ¥ | 0.2 USD | USD | 2 USD / 10 USD | 1M |
+| Claude Fable 5 | anthropic | 70 ¥ | 350 ¥ | 1 USD | USD | 10 USD / 50 USD | 200K |
+| Claude Fable 5 | model_garden_partner | 70 ¥ | 350 ¥ | 1 USD | USD | 10 USD / 50 USD | 1M |
+| Claude Fable 5.1 | anthropic | 70 ¥ | 350 ¥ | 0.25 USD | USD | 10 USD / 50 USD | 200K |
+| Claude Fable 5.1 | model_garden_partner | 70 ¥ | 350 ¥ | 0.25 USD | USD | 10 USD / 50 USD | 1M |
+| Claude Fable 5.2 | anthropic | 56 ¥ | 280 ¥ | 0.2 USD | USD | 8 USD / 40 USD | 200K |
+| Claude Fable 5.2 | model_garden_partner | 56 ¥ | 280 ¥ | 0.2 USD | USD | 8 USD / 40 USD | 1M |
+| Claude Haiku 4.5 | anthropic | 7 ¥ | 35 ¥ | 0.1 USD | USD | 1 USD / 5 USD | 200K |
+| Claude Haiku 4.5 | model_garden_partner | 7 ¥ | 35 ¥ | 0.1 USD | USD | 1 USD / 5 USD | 1M |
+| Claude Haiku 5.5 | anthropic | 0.7 ¥ | 3.5 ¥ | 0.01 USD | USD | 0.1 USD / 0.5 USD | 200K |
+| Claude Haiku 5.5 | model_garden_partner | 0.7 ¥ | 3.5 ¥ | 0.01 USD | USD | 0.1 USD / 0.5 USD | 1M |
+| Claude Opus 4.5 | anthropic | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 200K |
+| Claude Opus 4.6 | anthropic | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 200K |
+| Claude Opus 4.6 | model_garden_partner | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 1M |
+| Claude Opus 4.7 | anthropic | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 200K |
+| Claude Opus 4.7 | model_garden_partner | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 1M |
+| Claude Opus 4.8 | anthropic | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 200K |
+| Claude Opus 4.8 | model_garden_partner | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 1M |
+| Claude Opus 5 | anthropic | 35 ¥ | 175 ¥ | 0.5 USD | USD | 5 USD / 25 USD | 200K |
+| Claude Opus 5.5 | anthropic | 28 ¥ | 140 ¥ | 0.2 USD | USD | 4 USD / 20 USD | 200K |
+| Claude Opus 5.6 | anthropic | 28 ¥ | 140 ¥ | 0.2 USD | USD | 4 USD / 20 USD | 200K |
+| Claude Opus 5.6 | model_garden_partner | 28 ¥ | 140 ¥ | 0.2 USD | USD | 4 USD / 20 USD | 1M |
+| Claude Sonnet 4.6 | anthropic | 21 ¥ | 105 ¥ | 0.3 USD | USD | 3 USD / 15 USD | 200K |
+| Claude Sonnet 4.6 | model_garden_partner | 21 ¥ | 105 ¥ | 0.3 USD | USD | 3 USD / 15 USD | 1M |
+| Claude Sonnet 5 | anthropic | 14 ¥ | 70 ¥ | 0.2 USD | USD | 2 USD / 10 USD | 200K |
+| Claude Sonnet 5 | model_garden_partner | 14 ¥ | 70 ¥ | 0.2 USD | USD | 2 USD / 10 USD | 1M |
+| Claude Sonnet 5.5 | anthropic | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 200K |
+| Claude Sonnet 5.6 | anthropic | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 200K |
+| Claude Sonnet 5.6 | model_garden_partner | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 1M |
 | DeepSeek V3.2 | aliyun_bailian | 2 ¥ | 3 ¥ | 0.4 CNY | CNY | 2 CNY / 3 CNY | - |
 | DeepSeek V4 Flash | atlascloud | 0.98 ¥ | 1.96 ¥ | 0.028 USD | USD | 0.14 USD / 0.28 USD | 1.04858M |
-| DeepSeek V4 Flash | openrouter | 0.63 ¥ | 1.26 ¥ | 0.018 USD | USD | 0.09 USD / 0.18 USD | 1.04858M |
 | DeepSeek V4 Pro | aliyun_bailian | 12 ¥ | 24 ¥ | 2.4 CNY | CNY | 12 CNY / 24 CNY | - |
 | DeepSeek V4 Pro | atlascloud | 11.76 ¥ | 23.66 ¥ | 0.13 USD | USD | 1.68 USD / 3.38 USD | 1.04858M |
 | DeepSeek V4 Pro | deepseek | 9 ¥ | 27 ¥ | 0.3 CNY | CNY | 9 CNY / 27 CNY | 1M |
 | DeepSeek V4 Pro | deepseek_us | 9.24 ¥ | 27.72 ¥ | 0.044 USD | USD | 1.32 USD / 3.96 USD | 1M |
-| DeepSeek V4 Pro | openrouter | 6.21732 ¥ | 10.5574 ¥ | 0.2 USD | USD | 0.888188 USD / 1.5082 USD | 1.04858M |
-| DeepSeek V4 Pro 0813 | openrouter | 9.24 ¥ | 27.72 ¥ | 0.044 USD | USD | 1.32 USD / 3.96 USD | 1.04858M |
 | DeepSeek V4.1 Flash | aliyun_bailian | 2 ¥ | 8 ¥ | 0.4 CNY | CNY | 2 CNY / 8 CNY | - |
 | DeepSeek V4.1 Flash | atlascloud | 2.1 ¥ | 8.4 ¥ | 0.03 USD | USD | 0.3 USD / 1.2 USD | 1.04858M |
 | DeepSeek V4.1 Flash | deepseek | 2 ¥ | 8 ¥ | 0.04 CNY | CNY | 2 CNY / 8 CNY | 1M |
 | DeepSeek V4.1 Flash | deepseek_us | 2.1 ¥ | 8.4 ¥ | 0.006 USD | USD | 0.3 USD / 1.2 USD | 1M |
-| DeepSeek V4.1 Flash | openrouter | 0.91 ¥ | 4.13 ¥ | 0.002 USD | USD | 0.13 USD / 0.59 USD | 1.04858M |
+| DeepSeek-R1 | model_garden_partner | 9.45 ¥ | 37.8 ¥ | - | USD | 1.35 USD / 5.4 USD | 1M |
+| DeepSeek-V3.1 | model_garden_partner | 4.2 ¥ | 11.9 ¥ | 0.06 USD | USD | 0.6 USD / 1.7 USD | 1M |
+| DeepSeek-V3.2 | model_garden_partner | 3.92 ¥ | 11.76 ¥ | 0.056 USD | USD | 0.56 USD / 1.68 USD | 1M |
+| DeepSeek-V4.1-Flash | model_garden_partner | 2.1 ¥ | 8.4 ¥ | 0.006 USD | USD | 0.3 USD / 1.2 USD | 1M |
 | Doubao Seed 2.1 Pro | atlascloud | 6.3 ¥ | 31.5 ¥ | 0.18 USD | USD | 0.9 USD / 4.5 USD | 262K |
 | Doubao Seed 2.1 Turbo | atlascloud | 3.15 ¥ | 15.75 ¥ | 0.09 USD | USD | 0.45 USD / 2.25 USD | 262K |
+| GLM-4.7 | model_garden_partner | 4.2 ¥ | 15.4 ¥ | 0.06 USD | USD | 0.6 USD / 2.2 USD | 1M |
 | GLM-4.7 | zai | 4.2 ¥ | 15.4 ¥ | 0.11 USD | USD | 0.6 USD / 2.2 USD | - |
+| GLM-5 | model_garden_partner | 7 ¥ | 22.4 ¥ | 0.1 USD | USD | 1 USD / 3.2 USD | 1M |
 | GLM-5.1 | aliyun_bailian | 6 ¥ | 24 ¥ | 1.2 CNY | CNY | 6 CNY / 24 CNY | - |
 | GLM-5.1 | atlascloud | 8.82 ¥ | 27.72 ¥ | 0.234 USD | USD | 1.26 USD / 3.96 USD | 202K |
 | GLM-5.1 | zai | 9.8 ¥ | 30.8 ¥ | 0.26 USD | USD | 1.4 USD / 4.4 USD | - |
 | GLM-5.2 | aliyun_bailian | 8 ¥ | 28 ¥ | 1.6 CNY | CNY | 8 CNY / 28 CNY | - |
 | GLM-5.2 | atlascloud | 6.566 ¥ | 20.636 ¥ | 0.174 USD | USD | 0.938 USD / 2.948 USD | 1.04858M |
+| GLM-5.2 | model_garden_partner | 9.8 ¥ | 30.8 ¥ | 0.14 USD | USD | 1.4 USD / 4.4 USD | 1M |
 | GLM-5.2 | zai | 9.8 ¥ | 30.8 ¥ | 0.26 USD | USD | 1.4 USD / 4.4 USD | - |
 | GLM-5.3 | aliyun_bailian | 8 ¥ | 28 ¥ | 1.6 CNY | CNY | 8 CNY / 28 CNY | - |
 | GLM-5.3 | atlascloud | 9.8 ¥ | 30.8 ¥ | 0.26 USD | USD | 1.4 USD / 4.4 USD | 1.04858M |
-| GLM-5.3 | openrouter | 0.5418 ¥ | 10.878 ¥ | 0.0765 USD | USD | 0.0774 USD / 1.554 USD | 1.04858M |
 | GLM-5.3 | zai | 9.8 ¥ | 30.8 ¥ | 0.26 USD | USD | 1.4 USD / 4.4 USD | - |
 | GLM-5.3-Flash | aliyun_bailian | 0.8 ¥ | 2.8 ¥ | 0.16 CNY | CNY | 0.8 CNY / 2.8 CNY | - |
 | GLM-5.3-Flash | atlascloud | 1.05 ¥ | 3.5 ¥ | 0.03 USD | USD | 0.15 USD / 0.5 USD | 1.04858M |
-| GLM-5.3-Flash | openrouter | 0.525 ¥ | 1.75 ¥ | 0.015 USD | USD | 0.075 USD / 0.25 USD | 1.04858M |
+| GLM-5.3-Flash | model_garden_partner | 1.05 ¥ | 3.5 ¥ | 0.03 USD | USD | 0.15 USD / 0.5 USD | 1M |
 | GLM-5.3-Flash | zai | 1.05 ¥ | 3.5 ¥ | 0.03 USD | USD | 0.15 USD / 0.5 USD | - |
-| GPT-5 | openrouter | 8.75 ¥ | 70 ¥ | 0.125 USD | USD | 1.25 USD / 10 USD | 400K |
-| GPT-5.5 | openrouter | 35 ¥ | 210 ¥ | 0.5 USD | USD | 5 USD / 30 USD | 1.05M |
-| GPT-5.5 Pro | openrouter | 210 ¥ | 1260 ¥ | - | USD | 30 USD / 180 USD | 1.05M |
-| GPT-5.6 Luna | openrouter | 1.4 ¥ | 8.4 ¥ | 0.02 USD | USD | 0.2 USD / 1.2 USD | 1.05M |
-| GPT-5.6 Terra | openrouter | 14 ¥ | 84 ¥ | 0.2 USD | USD | 2 USD / 12 USD | 1.05M |
-| GPT-6 Astra | openrouter | 70 ¥ | 350 ¥ | 1 USD | USD | 10 USD / 50 USD | 1.05M |
-| GPT-6 Astra Pro | openrouter | 70 ¥ | 350 ¥ | 1 USD | USD | 10 USD / 50 USD | 1.05M |
-| Gemini 3.6 Flash | openrouter | 5.25 ¥ | 26.25 ¥ | 0.075 USD | USD | 0.75 USD / 3.75 USD | 1.04858M |
-| Gemini 3.7 Flash | openrouter | 5.25 ¥ | 26.25 ¥ | 0.075 USD | USD | 0.75 USD / 3.75 USD | 1.04858M |
-| Gemini 3.8 Flash | openrouter | 5.775 ¥ | 28.875 ¥ | 0.0825 USD | USD | 0.825 USD / 4.125 USD | 1.04858M |
+| GPT-4o | azure_openai | 17.5 ¥ | 70 ¥ | 1.25 USD | USD | 2.5 USD / 10 USD | 1M |
+| GPT-4o | openai | 17.5 ¥ | 70 ¥ | 1.25 USD | USD | 2.5 USD / 10 USD | 1M |
+| GPT-5.2 | azure_openai | 12.25 ¥ | 98 ¥ | 0.175 USD | USD | 1.75 USD / 14 USD | 1M |
+| GPT-5.2 | openai | 12.25 ¥ | 98 ¥ | 0.175 USD | USD | 1.75 USD / 14 USD | 1M |
+| GPT-5.2 Pro | openai | 147 ¥ | 1176 ¥ | - | USD | 21 USD / 168 USD | 1M |
+| GPT-5.4 | azure_openai | 17.5 ¥ | 105 ¥ | 0.25 USD | USD | 2.5 USD / 15 USD | 1M |
+| GPT-5.4 | azure_openai | 35 ¥ | 157.5 ¥ | 0.5 USD | USD | 5 USD / 22.5 USD | 1M |
+| GPT-5.4 | openai | 17.5 ¥ | 105 ¥ | 0.25 USD | USD | 2.5 USD / 15 USD | 1M |
+| GPT-5.4 | openai | 35 ¥ | 157.5 ¥ | 0.5 USD | USD | 5 USD / 22.5 USD | 1M |
+| GPT-5.4 Pro | azure_openai | 210 ¥ | 1260 ¥ | - | USD | 30 USD / 180 USD | 1M |
+| GPT-5.4 Pro | azure_openai | 420 ¥ | 1890 ¥ | - | USD | 60 USD / 270 USD | 1M |
+| GPT-5.4 Pro | openai | 210 ¥ | 1260 ¥ | - | USD | 30 USD / 180 USD | 1M |
+| GPT-5.4 Pro | openai | 420 ¥ | 1890 ¥ | - | USD | 60 USD / 270 USD | 1M |
+| GPT-5.5 | azure_openai | 35 ¥ | 210 ¥ | 0.5 USD | USD | 5 USD / 30 USD | 1M |
+| GPT-5.5 | azure_openai | 70 ¥ | 315 ¥ | 1 USD | USD | 10 USD / 45 USD | 1M |
+| GPT-5.5 | openai | 35 ¥ | 210 ¥ | 0.5 USD | USD | 5 USD / 30 USD | 1M |
+| GPT-5.5 | openai | 70 ¥ | 315 ¥ | 1 USD | USD | 10 USD / 45 USD | 1M |
+| GPT-5.5 Pro | openai | 210 ¥ | 1260 ¥ | - | USD | 30 USD / 180 USD | 1M |
+| GPT-5.5 Pro | openai | 420 ¥ | 1890 ¥ | - | USD | 60 USD / 270 USD | 1M |
+| GPT-5.6 Luna | azure_openai | 1.4 ¥ | 8.4 ¥ | 0.02 USD | USD | 0.2 USD / 1.2 USD | 1M |
+| GPT-5.6 Luna | azure_openai | 2.8 ¥ | 12.6 ¥ | 0.04 USD | USD | 0.4 USD / 1.8 USD | 1M |
+| GPT-5.6 Luna | openai | 1.4 ¥ | 8.4 ¥ | 0.02 USD | USD | 0.2 USD / 1.2 USD | 1M |
+| GPT-5.6 Luna | openai | 2.8 ¥ | 12.6 ¥ | 0.04 USD | USD | 0.4 USD / 1.8 USD | 1M |
+| GPT-5.6 Sol | azure_openai | 28 ¥ | 140 ¥ | 0.4 USD | USD | 4 USD / 20 USD | 1M |
+| GPT-5.6 Sol | azure_openai | 56 ¥ | 210 ¥ | 0.8 USD | USD | 8 USD / 30 USD | 1M |
+| GPT-5.6 Sol | openai | 35 ¥ | 210 ¥ | 0.5 USD | USD | 5 USD / 30 USD | 1M |
+| GPT-5.6 Sol | openai | 70 ¥ | 315 ¥ | 1 USD | USD | 10 USD / 45 USD | 1M |
+| GPT-5.6 Terra | azure_openai | 14 ¥ | 84 ¥ | 0.2 USD | USD | 2 USD / 12 USD | 1M |
+| GPT-5.6 Terra | azure_openai | 28 ¥ | 126 ¥ | 0.4 USD | USD | 4 USD / 18 USD | 1M |
+| GPT-5.6 Terra | openai | 14 ¥ | 84 ¥ | 0.2 USD | USD | 2 USD / 12 USD | 1M |
+| GPT-5.6 Terra | openai | 28 ¥ | 126 ¥ | 0.4 USD | USD | 4 USD / 18 USD | 1M |
+| GPT-6 Astra | azure_openai | 70 ¥ | 350 ¥ | 1 USD | USD | 10 USD / 50 USD | 1M |
+| GPT-6 Astra | azure_openai | 140 ¥ | 525 ¥ | 2 USD | USD | 20 USD / 75 USD | 1M |
+| GPT-6 Astra | model_garden_partner | 70 ¥ | 350 ¥ | 1 USD | USD | 10 USD / 50 USD | 1M |
+| GPT-6 Astra | model_garden_partner | 140 ¥ | 525 ¥ | 2 USD | USD | 20 USD / 75 USD | 1M |
+| GPT-6 Astra | openai | 70 ¥ | 350 ¥ | 1 USD | USD | 10 USD / 50 USD | 1M |
+| GPT-6 Astra | openai | 140 ¥ | 525 ¥ | 2 USD | USD | 20 USD / 75 USD | 1M |
+| GPT-6 Luna | azure_openai | 0.7 ¥ | 3.5 ¥ | 0.01 USD | USD | 0.1 USD / 0.5 USD | 1M |
+| GPT-6 Luna | azure_openai | 1.4 ¥ | 5.25 ¥ | 0.02 USD | USD | 0.2 USD / 0.75 USD | 1M |
+| GPT-6 Luna | model_garden_partner | 0.7 ¥ | 3.5 ¥ | 0.01 USD | USD | 0.1 USD / 0.5 USD | 1M |
+| GPT-6 Luna | model_garden_partner | 1.4 ¥ | 5.25 ¥ | 0.02 USD | USD | 0.2 USD / 0.75 USD | 1M |
+| GPT-6 Luna | openai | 0.7 ¥ | 3.5 ¥ | 0.01 USD | USD | 0.1 USD / 0.5 USD | 1M |
+| GPT-6 Luna | openai | 1.4 ¥ | 5.25 ¥ | 0.02 USD | USD | 0.2 USD / 0.75 USD | 1M |
+| GPT-6 Sol | azure_openai | 14 ¥ | 70 ¥ | 0.2 USD | USD | 2 USD / 10 USD | 1M |
+| GPT-6 Sol | azure_openai | 28 ¥ | 105 ¥ | 0.4 USD | USD | 4 USD / 15 USD | 1M |
+| GPT-6 Sol | openai | 14 ¥ | 70 ¥ | 0.2 USD | USD | 2 USD / 10 USD | 1M |
+| GPT-6 Sol | openai | 28 ¥ | 105 ¥ | 0.4 USD | USD | 4 USD / 15 USD | 1M |
+| GPT-6.1 Sol | azure_openai | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 1M |
+| GPT-6.1 Sol | azure_openai | 28 ¥ | 105 ¥ | 0.2 USD | USD | 4 USD / 15 USD | 1M |
+| GPT-6.1 Sol | model_garden_partner | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 1M |
+| GPT-6.1 Sol | model_garden_partner | 28 ¥ | 105 ¥ | 0.2 USD | USD | 4 USD / 15 USD | 1M |
+| GPT-6.1 Sol | openai | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 1M |
+| GPT-6.1 Sol | openai | 28 ¥ | 105 ¥ | 0.2 USD | USD | 4 USD / 15 USD | 1M |
+| GPT-6.1 Terra | azure_openai | 7 ¥ | 35 ¥ | 0.05 USD | USD | 1 USD / 5 USD | 1M |
+| GPT-6.1 Terra | azure_openai | 14 ¥ | 52.5 ¥ | 0.1 USD | USD | 2 USD / 7.5 USD | 1M |
+| GPT-6.1 Terra | model_garden_partner | 7 ¥ | 35 ¥ | 0.05 USD | USD | 1 USD / 5 USD | 1M |
+| GPT-6.1 Terra | model_garden_partner | 14 ¥ | 52.5 ¥ | 0.1 USD | USD | 2 USD / 7.5 USD | 1M |
+| GPT-6.1 Terra | openai | 7 ¥ | 35 ¥ | 0.05 USD | USD | 1 USD / 5 USD | 1M |
+| GPT-6.1 Terra | openai | 14 ¥ | 52.5 ¥ | 0.1 USD | USD | 2 USD / 7.5 USD | 1M |
+| GPT-6.2 Astra | azure_openai | 56 ¥ | 280 ¥ | 0.4 USD | USD | 8 USD / 40 USD | 1M |
+| GPT-6.2 Astra | azure_openai | 112 ¥ | 420 ¥ | 0.8 USD | USD | 16 USD / 60 USD | 1M |
+| GPT-6.2 Astra | model_garden_partner | 56 ¥ | 280 ¥ | 0.4 USD | USD | 8 USD / 40 USD | 1M |
+| GPT-6.2 Astra | model_garden_partner | 112 ¥ | 420 ¥ | 0.8 USD | USD | 16 USD / 60 USD | 1M |
+| GPT-6.2 Astra | openai | 56 ¥ | 280 ¥ | 0.4 USD | USD | 8 USD / 40 USD | 1M |
+| GPT-6.2 Astra | openai | 112 ¥ | 420 ¥ | 0.8 USD | USD | 16 USD / 60 USD | 1M |
+| GPT-6.2 Sol | azure_openai | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 1M |
+| GPT-6.2 Sol | azure_openai | 28 ¥ | 105 ¥ | 0.2 USD | USD | 4 USD / 15 USD | 1M |
+| GPT-6.2 Sol | model_garden_partner | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 1M |
+| GPT-6.2 Sol | model_garden_partner | 28 ¥ | 105 ¥ | 0.2 USD | USD | 4 USD / 15 USD | 1M |
+| GPT-6.2 Sol | openai | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 1M |
+| GPT-6.2 Sol | openai | 28 ¥ | 105 ¥ | 0.2 USD | USD | 4 USD / 15 USD | 1M |
+| GPT-6.3 Astra | azure_openai | 56 ¥ | 280 ¥ | 0.4 USD | USD | 8 USD / 40 USD | 1M |
+| GPT-6.3 Astra | azure_openai | 112 ¥ | 420 ¥ | 0.8 USD | USD | 16 USD / 60 USD | 1M |
+| GPT-6.3 Astra | model_garden_partner | 56 ¥ | 280 ¥ | 0.4 USD | USD | 8 USD / 40 USD | 1M |
+| GPT-6.3 Astra | model_garden_partner | 112 ¥ | 420 ¥ | 0.8 USD | USD | 16 USD / 60 USD | 1M |
+| GPT-6.3 Astra | openai | 56 ¥ | 280 ¥ | 0.4 USD | USD | 8 USD / 40 USD | 1M |
+| GPT-6.3 Astra | openai | 112 ¥ | 420 ¥ | 0.8 USD | USD | 16 USD / 60 USD | 1M |
+| Gemini 3.6 Flash | gemini | 5.25 ¥ | 26.25 ¥ | 0.075 USD | USD | 0.75 USD / 3.75 USD | 1M |
+| Gemini 3.6 Flash | model_garden | 5.25 ¥ | 26.25 ¥ | 0.075 USD | USD | 0.75 USD / 3.75 USD | 1M |
+| Gemini 3.7 Flash | model_garden | 5.25 ¥ | 26.25 ¥ | 0.075 USD | USD | 0.75 USD / 3.75 USD | 1M |
+| Gemini 3.8 Flash | gemini | 5.25 ¥ | 26.25 ¥ | 0.075 USD | USD | 0.75 USD / 3.75 USD | 1M |
+| Gemini 3.8 Flash | model_garden | 5.25 ¥ | 26.25 ¥ | 0.075 USD | USD | 0.75 USD / 3.75 USD | 1M |
+| Grok 4.1 Fast Non-Reasoning | model_garden_partner | 1.4 ¥ | 3.5 ¥ | 0.05 USD | USD | 0.2 USD / 0.5 USD | 1M |
+| Grok 4.1 Fast Reasoning | model_garden_partner | 1.4 ¥ | 3.5 ¥ | 0.05 USD | USD | 0.2 USD / 0.5 USD | 1M |
+| Grok 4.20 Non-Reasoning | model_garden_partner | 8.75 ¥ | 17.5 ¥ | 0.2 USD | USD | 1.25 USD / 2.5 USD | 1M |
+| Grok 4.20 Reasoning | model_garden_partner | 8.75 ¥ | 17.5 ¥ | 0.2 USD | USD | 1.25 USD / 2.5 USD | 1M |
+| Grok 4.3 | model_garden_partner | 8.75 ¥ | 17.5 ¥ | 0.2 USD | USD | 1.25 USD / 2.5 USD | 1M |
 | Grok 4.6 | grok | 14 ¥ | 42 ¥ | 0.5 USD | USD | 2 USD / 6 USD | 500K |
 | Grok 4.6 | grok | 28 ¥ | 84 ¥ | 1 USD | USD | 4 USD / 12 USD | 500K |
-| Grok 4.6 | openrouter | 14 ¥ | 42 ¥ | 0.5 USD | USD | 2 USD / 6 USD | 500K |
+| Grok 4.6 | model_garden_partner | 14 ¥ | 42 ¥ | 0.5 USD | USD | 2 USD / 6 USD | 1M |
+| Grok 4.7 | model_garden_partner | 14 ¥ | 42 ¥ | 0.5 USD | USD | 2 USD / 6 USD | 1M |
 | Kimi K2.6 | aliyun_bailian | 6.5 ¥ | 27 ¥ | 1.3 CNY | CNY | 6.5 CNY / 27 CNY | - |
 | Kimi K2.6 | atlascloud | 6.65 ¥ | 28 ¥ | 0.16 USD | USD | 0.95 USD / 4 USD | 262K |
-| Kimi K2.6 | openrouter | 4.55 ¥ | 23.87 ¥ | 0.15 USD | USD | 0.65 USD / 3.41 USD | 262K |
 | Kimi K2.7 Code | aliyun_bailian | 6.5 ¥ | 27 ¥ | 1.3 CNY | CNY | 6.5 CNY / 27 CNY | - |
 | Kimi K2.7 Code | atlascloud | 6.65 ¥ | 28 ¥ | 0.16 USD | USD | 0.95 USD / 4 USD | 262K |
 | Kimi K3 | aliyun_bailian | 20 ¥ | 100 ¥ | 4 CNY | CNY | 20 CNY / 100 CNY | - |
 | Kimi K3 | atlascloud | 21 ¥ | 105 ¥ | 0.3 USD | USD | 3 USD / 15 USD | 1.04858M |
-| Kimi K3 | openrouter | 1.344 ¥ | 111.3 ¥ | 0.182 USD | USD | 0.192 USD / 15.9 USD | 1.04858M |
+| Kimi-K2-Thinking | model_garden_partner | 4.2 ¥ | 17.5 ¥ | 0.06 USD | USD | 0.6 USD / 2.5 USD | 1M |
 | MiniMax M2.7 | aliyun_bailian | 2.1 ¥ | 8.4 ¥ | 0.42 CNY | CNY | 2.1 CNY / 8.4 CNY | - |
 | MiniMax M3 | aliyun_bailian | 4.2 ¥ | 16.8 ¥ | 0.84 CNY | CNY | 4.2 CNY / 16.8 CNY | - |
-| MiniMax M3 | openrouter | 2.1 ¥ | 8.4 ¥ | 0.06 USD | USD | 0.3 USD / 1.2 USD | 1.04858M |
+| MiniMax-M2 | model_garden_partner | 2.1 ¥ | 8.4 ¥ | 0.03 USD | USD | 0.3 USD / 1.2 USD | 1M |
+| Qwen3-235B-A22B-Instruct | model_garden_partner | 1.54 ¥ | 6.16 ¥ | - | USD | 0.22 USD / 0.88 USD | 1M |
+| Qwen3-Coder-480B-A35B-Instruct | model_garden_partner | 1.54 ¥ | 12.6 ¥ | 0.022 USD | USD | 0.22 USD / 1.8 USD | 1M |
+| Qwen3-Next-80B-Instruct | model_garden_partner | 1.05 ¥ | 8.4 ¥ | - | USD | 0.15 USD / 1.2 USD | 1M |
+| Qwen3-Next-80B-Thinking | model_garden_partner | 1.05 ¥ | 8.4 ¥ | - | USD | 0.15 USD / 1.2 USD | 1M |
 | Qwen3.7 Max | aliyun | 14.4 ¥ | 43.2 ¥ | 2.88 CNY | CNY | 14.4 CNY / 43.2 CNY | - |
 | Qwen3.7 Max | atlascloud | 17.5 ¥ | 52.5 ¥ | 0.5 USD | USD | 2.5 USD / 7.5 USD | 1M |
 | Qwen3.7 Plus | aliyun | 2.4 ¥ | 9.6 ¥ | 0.48 CNY | CNY | 2.4 CNY / 9.6 CNY | - |
@@ -80,26 +197,25 @@
 
 ## 二、周环比变动
 
-| 模型 | 源 | 字段 | 旧值 | 新值 | 货币 |
-| --- | --- | --- | ---: | ---: | --- |
-| GLM-5.3-Flash | openrouter | 输入 | 0.11 | 0.075 | USD |
-| GLM-5.3-Flash | openrouter | 输出 | 0.6 | 0.25 | USD |
+本周无变动。
 
 ## 三、抓取状态
 
 | 源 | 状态 | 记录数 | 说明 |
 | --- | --- | ---: | --- |
-| openai | 成功 | 0 | 抓取 0 条 |
-| zai | 成功 | 16 | 抓取 16 条 |
-| deepseek_us | 成功 | 2 | 抓取 2 条 |
 | deepseek | 成功 | 2 | 抓取 2 条 |
-| openrouter | 成功 | 41 | 抓取 41 条 |
-| grok | 成功 | 2 | 抓取 2 条 |
-| anthropic | 成功 | 0 | 抓取 0 条 |
+| deepseek_us | 成功 | 2 | 抓取 2 条 |
+| zai | 成功 | 16 | 抓取 16 条 |
+| openai | 成功 | 33 | 抓取 33 条 |
+| anthropic | 成功 | 16 | 抓取 16 条 |
+| gemini | 成功 | 2 | 抓取 2 条 |
 | atlascloud | 成功 | 120 | 抓取 120 条 |
-| gemini | 成功 | 0 | 抓取 0 条 |
+| grok | 成功 | 2 | 抓取 2 条 |
+| model_garden | 成功 | 3 | 抓取 3 条 |
 | aliyun | 成功 | 2 | 抓取 2 条 |
 | aliyun_bailian | 成功 | 34 | 抓取 34 条 |
+| model_garden_partner | 成功 | 47 | 抓取 47 条 |
+| azure_openai | 成功 | 30 | 抓取 30 条 |
 | aliyun_intl | 成功 | 0 | 抓取 0 条 |
 | volcengine | 成功 | 0 | 抓取 0 条 |
 | volcengine_intl | 成功 | 0 | 抓取 0 条 |
@@ -111,81 +227,26 @@
 | kimi_ai | 成功 | 0 | 抓取 0 条 |
 | mimo | 成功 | 0 | 抓取 0 条 |
 | mimo_intl | 成功 | 0 | 抓取 0 条 |
-| modelmesh | 成功 | 0 | 抓取 0 条 |
 
-## 四、新模型雷达（待人工登记）
+## ✅ 本轮自动登记的新模型
 
-扫描 OpenRouter 全量 488 个模型，发现 **13** 个未登记候选（疑似旗舰 **7** 个）：
-
-| 模型 | 厂商 | 上架 | 距今 | 输入 $/1M | 输出 $/1M | 判定 |
-|---|---|---|---|---|---|---|
-| `openai/gpt-6.2-cyber`（GPT-6.2 Cyber） | OpenAI | 2026-12-21 | 1 天 | $40 | $200 | 疑似旗舰 |
-| `mistralai/pixtral-large-2502`（Pixtral Large 2502） | Mistral | 2026-11-20 | 33 天 | $2 | $6 | 疑似旗舰 |
-| `qwen/qwen4-max`（Qwen4 Max） | 通义千问 | 2026-11-16 | 37 天 | $1.425 | $4.275 | 疑似旗舰 |
-| `anthropic/claude-fable-5.2`（Claude Fable 5.2） | Anthropic | 2026-11-09 | 43 天 | $8 | $40 | 疑似旗舰 |
-| `anthropic/claude-mythos-5.2`（Claude Mythos 5.2） | Anthropic | 2026-11-09 | 44 天 | $8 | $40 | 疑似旗舰 |
-| `anthropic/claude-mythos-5`（Claude Mythos 5） | Anthropic | 2026-10-29 | 54 天 | $10 | $50 | 疑似旗舰 |
-| `anthropic/claude-mythos-5.1`（Claude Mythos 5.1） | Anthropic | 2026-10-29 | 54 天 | $10 | $50 | 疑似旗舰 |
-| `anthropic/claude-opus-5.6`（Claude Opus 5.6） | Anthropic | 2026-12-21 | 1 天 | $4 | $20 | 新增档位 |
-| `anthropic/claude-sonnet-5.6`（Claude Sonnet 5.6） | Anthropic | 2026-12-21 | 1 天 | $2 | $10 | 新增档位 |
-| `openai/gpt-6.2-astra-pro`（GPT-6.2 Astra Pro） | OpenAI | 2026-11-17 | 35 天 | $8 | $40 | 新增档位 |
-| `openai/gpt-6.2-sol-pro`（GPT-6.2 Sol Pro） | OpenAI | 2026-11-17 | 35 天 | $2 | $10 | 新增档位 |
-| `openai/gpt-5.6-cyber`（GPT-5.6 Cyber） | OpenAI | 2026-10-29 | 54 天 | $12.5 | $75 | 新增档位 |
-| `openai/gpt-6.1-terra-pro`（GPT-6.1 Terra Pro） | OpenAI | 2026-10-26 | 57 天 | $1 | $5 | 新增档位 |
-
-<details><summary>待登记 YAML（粘贴到 <code>config/new_models.yml</code>）</summary>
-
-```yaml
-models:
-  - canonical: GPT-6.2 Cyber
-    family: OpenAI
-    region: overseas
-    status: tracking
-    priority: high
-    aliases: [GPT-6.2 Cyber, gpt-6.2-cyber, openai/gpt-6.2-cyber]
-    note: 雷达自动发现（OpenRouter 2026-12-21 上架，$40/$200）；确认后补官网抓取/白名单并转 active
-  - canonical: Pixtral Large 2502
-    family: Mistral
-    region: overseas
-    status: tracking
-    priority: high
-    aliases: [Pixtral Large 2502, pixtral-large-2502, mistralai/pixtral-large-2502]
-    note: 雷达自动发现（OpenRouter 2026-11-20 上架，$2/$6）；确认后补官网抓取/白名单并转 active
-  - canonical: Qwen4 Max
-    family: 通义千问
-    region: domestic
-    status: tracking
-    priority: high
-    aliases: [Qwen4 Max, qwen4-max, qwen/qwen4-max]
-    note: 雷达自动发现（OpenRouter 2026-11-16 上架，$1.425/$4.275）；确认后补官网抓取/白名单并转 active
-  - canonical: Claude Fable 5.2
-    family: Anthropic
-    region: overseas
-    status: tracking
-    priority: high
-    aliases: [Claude Fable 5.2, claude-fable-5.2, anthropic/claude-fable-5.2]
-    note: 雷达自动发现（OpenRouter 2026-11-09 上架，$8/$40）；确认后补官网抓取/白名单并转 active
-  - canonical: Claude Mythos 5.2
-    family: Anthropic
-    region: overseas
-    status: tracking
-    priority: high
-    aliases: [Claude Mythos 5.2, claude-mythos-5.2, anthropic/claude-mythos-5.2]
-    note: 雷达自动发现（OpenRouter 2026-11-09 上架，$8/$40）；确认后补官网抓取/白名单并转 active
-  - canonical: Claude Mythos 5
-    family: Anthropic
-    region: overseas
-    status: tracking
-    priority: high
-    aliases: [Claude Mythos 5, claude-mythos-5, anthropic/claude-mythos-5]
-    note: 雷达自动发现（OpenRouter 2026-10-29 上架，$10/$50）；确认后补官网抓取/白名单并转 active
-  - canonical: Claude Mythos 5.1
-    family: Anthropic
-    region: overseas
-    status: tracking
-    priority: high
-    aliases: [Claude Mythos 5.1, claude-mythos-5.1, anthropic/claude-mythos-5.1]
-    note: 雷达自动发现（OpenRouter 2026-10-29 上架，$10/$50）；确认后补官网抓取/白名单并转 active
-```
-
-</details>
+| 模型 | 厂商 | 登记日 | 输入 $/1M | 输出 $/1M | 价格来源 |
+|---|---|---|---:|---:|---|
+| GPT-6.3 Astra | GPT | 2026-12-23 | $8 | $40 | 官网原价 |
+| GPT-6.2 Sol | GPT | 2026-12-23 | $2 | $10 | 官网原价 |
+| GPT-6.1 Terra | GPT | 2026-12-23 | $1 | $5 | 官网原价 |
+| GPT-6 Luna | GPT | 2026-12-23 | $0.1 | $0.5 | 官网原价 |
+| GPT-6.2 Astra | GPT | 2026-12-23 | $8 | $40 | 官网原价 |
+| GPT-6.1 Sol | GPT | 2026-12-23 | $2 | $10 | 官网原价 |
+| GPT-6 Sol | GPT | 2026-12-23 | $2 | $10 | 官网原价 |
+| GPT-5.4 | GPT | 2026-12-23 | $2.5 | $15 | 官网原价 |
+| GPT-5.4 Pro | GPT | 2026-12-23 | $30 | $180 | 官网原价 |
+| GPT-5.2 | GPT | 2026-12-23 | $1.75 | $14 | 官网原价 |
+| GPT-5.2 Pro | GPT | 2026-12-23 | $21 | $168 | 官网原价 |
+| Claude Fable 5.2 | Claude | 2026-12-23 | $8 | $40 | 官网原价 |
+| Claude Opus 5.6 | Claude | 2026-12-23 | $4 | $20 | 官网原价 |
+| Claude Sonnet 5.6 | Claude | 2026-12-23 | $2 | $10 | 官网原价 |
+| Claude Haiku 5.5 | Claude | 2026-12-23 | $0.1 | $0.5 | 官网原价 |
+| Claude Fable 5.1 | Claude | 2026-12-23 | $10 | $50 | 官网原价 |
+| Claude Opus 5.5 | Claude | 2026-12-23 | $4 | $20 | 官网原价 |
+| Claude Sonnet 5.5 | Claude | 2026-12-23 | $2 | $10 | 官网原价 |

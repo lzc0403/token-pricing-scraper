@@ -14,13 +14,6 @@
         "after": 0.15,
         "pct": 0.0,
         "status": "未跟进"
-      },
-      {
-        "source": "openrouter",
-        "before": 0.075,
-        "after": 0.075,
-        "pct": 0.0,
-        "status": "未跟进"
       }
     ]
   },
@@ -39,13 +32,6 @@
         "after": 0.5,
         "pct": 0.0,
         "status": "未跟进"
-      },
-      {
-        "source": "openrouter",
-        "before": 0.25,
-        "after": 0.25,
-        "pct": 0.0,
-        "status": "未跟进"
       }
     ]
   },
@@ -62,13 +48,6 @@
         "source": "atlascloud",
         "before": 0.03,
         "after": 0.03,
-        "pct": 0.0,
-        "status": "未跟进"
-      },
-      {
-        "source": "openrouter",
-        "before": 0.015,
-        "after": 0.015,
         "pct": 0.0,
         "status": "未跟进"
       }
@@ -96,13 +75,6 @@
         "after": 3.0,
         "pct": 0.0,
         "status": "未跟进"
-      },
-      {
-        "source": "openrouter",
-        "before": 1.875,
-        "after": 1.7,
-        "pct": -9.33,
-        "status": "幅度背离"
       }
     ]
   }

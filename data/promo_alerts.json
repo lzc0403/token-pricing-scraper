@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-23 14:14:38",
+  "today": "2026-12-23",
+  "warning_days": 30,
+  "alerts": [
+    {
+      "model": "Gemini 3.6 Flash",
+      "source": "gemini",
+      "source_label": "Google Gemini / Model Garden",
+      "url": null,
+      "until": "2026-12-31",
+      "days_left": 8,
+      "urgency": "critical",
+      "fields": [
+        {
+          "field": "input",
+          "label": "输入",
+          "current": 0.75,
+          "after": 1.5,
+          "pct": 100.0
+        },
+        {
+          "field": "output",
+          "label": "输出",
+          "current": 3.75,
+          "after": 7.5,
+          "pct": 100.0
+        },
+        {
+          "field": "cache_hit",
+          "label": "缓存命中",
+          "current": 0.075,
+          "after": 0.15,
+          "pct": 100.0
+        },
+        {
+          "field": "cache_storage",
+          "label": "缓存存储（$/1M/小时）",
+          "current": 0.5,
+          "after": 1.0,
+          "pct": 100.0
+        }
+      ],
+      "message": "Gemini 3.6 Flash（Google Gemini / Model Garden）优惠价截至 2026-12-31（剩 8 天），届时按官网标准价恢复",
+      "also_sources": [
+        "gemini",
+        "model_garden"
+      ]
+    },
+    {
+      "model": "Gemini 3.7 Flash",
+      "source": "model_garden",
+      "source_label": "Model Garden",
+      "url": null,
+      "until": "2026-12-31",
+      "days_left": 8,
+      "urgency": "critical",
+      "fields": [
+        {
+          "field": "input",
+          "label": "输入",
+          "current": 0.75,
+          "after": 1.5,
+          "pct": 100.0
+        },
+        {
+          "field": "output",
+          "label": "输出",
+          "current": 3.75,
+          "after": 7.5,
+          "pct": 100.0
+        }
+      ],
+      "message": "Gemini 3.7 Flash（Model Garden）优惠价截至 2026-12-31（剩 8 天），届时按官网标准价恢复",
+      "also_sources": [
+        "model_garden"
+      ]
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "source": "gemini",
+      "source_label": "Google Gemini / Model Garden",
+      "url": null,
+      "until": "2026-12-31",
+      "days_left": 8,
+      "urgency": "critical",
+      "fields": [
+        {
+          "field": "input",
+          "label": "输入",
+          "current": 0.75,
+          "after": 1.5,
+          "pct": 100.0
+        },
+        {
+          "field": "output",
+          "label": "输出",
+          "current": 3.75,
+          "after": 7.5,
+          "pct": 100.0
+        },
+        {
+          "field": "cache_hit",
+          "label": "缓存命中",
+          "current": 0.075,
+          "after": 0.15,
+          "pct": 100.0
+        },
+        {
+          "field": "cache_storage",
+          "label": "缓存存储（$/1M/小时）",
+          "current": 0.5,
+          "after": 1.0,
+          "pct": 100.0
+        }
+      ],
+      "message": "Gemini 3.8 Flash（Google Gemini / Model Garden）优惠价截至 2026-12-31（剩 8 天），届时按官网标准价恢复",
+      "also_sources": [
+        "gemini",
+        "model_garden"
+      ]
+    }
+  ]
+}
