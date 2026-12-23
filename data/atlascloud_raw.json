@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T08:13:00",
+  "fetched_at": "2026-12-23T08:02:28",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -6395,7 +6395,7 @@
         "maxCompletionTokens": 65536,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.36",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "40",
           "actual": {
@@ -10598,7 +10598,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -10802,7 +10802,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -10904,7 +10904,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -12687,7 +12687,7 @@
         "maxCompletionTokens": 65536,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.36",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "40",
           "actual": {
@@ -12762,7 +12762,7 @@
         "maxCompletionTokens": 65536,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.36",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "actual": {
@@ -13824,6 +13824,121 @@
         }
       },
       {
+        "uuid": "ms-8cb874c39cc5",
+        "model": "pixverse/v7/text-to-video",
+        "type": "Video",
+        "displayName": "PixVerse V7 Text-to-Video",
+        "profile": "PixVerse V7 generates a video from a text prompt: 3-60 seconds, 480p to 2K, eight aspect ratios, with optional synchronized audio.",
+        "logo": "https://static.atlascloud.ai/model/logo/pixverse-v7-text-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/PIXVERSE.png",
+        "background": "https://static.atlascloud.ai/model/background/pixverse-v7-text-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/pixverse-v7-text-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/pixverse-v7-text-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/pixverse-v7-text-to-video.md",
+        "organization": "PIXVERSE",
+        "example": "https://static.atlascloud.ai/model/example/pixverse-v7-text-to-video.json",
+        "priority": 2500,
+        "categories": [
+          "TEXT-TO-VIDEO"
+        ],
+        "tags": [
+          "TEXT-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t04vu17o6kh",
+        "familyName": "pixverse-v7",
+        "familyDisplayName": "PixVerse V7 API: 60 Second Video in 2K",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.036",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.036",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-703325210cc1",
+        "model": "pixverse/v7/image-to-video",
+        "type": "Video",
+        "displayName": "PixVerse V7 Image-to-Video",
+        "profile": "PixVerse V7 animates a single image into a 3-60 second video at 480p to 2K; the aspect ratio follows the input image, with optional synchronized audio.",
+        "logo": "https://static.atlascloud.ai/model/logo/pixverse-v7-image-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/PIXVERSE.png",
+        "background": "https://static.atlascloud.ai/model/background/pixverse-v7-image-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/pixverse-v7-image-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/pixverse-v7-image-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/pixverse-v7-image-to-video.md",
+        "organization": "PIXVERSE",
+        "example": "https://static.atlascloud.ai/model/example/pixverse-v7-image-to-video.json",
+        "priority": 2500,
+        "categories": [
+          "IMAGE-TO-VIDEO"
+        ],
+        "tags": [
+          "IMAGE-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t04vu17o6kh",
+        "familyName": "pixverse-v7",
+        "familyDisplayName": "PixVerse V7 API: 60 Second Video in 2K",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.036",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.036",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-1a015d420246",
+        "model": "pixverse/v7/reference-to-video",
+        "type": "Video",
+        "displayName": "PixVerse V7 Reference-to-Video",
+        "profile": "PixVerse V7 combines up to 30 reference images, 5 reference videos and 5 reference audio clips into a 3-60 second video at 480p to 2K, cited in the prompt as @Image1, @Video1, @Audio1.",
+        "logo": "https://static.atlascloud.ai/model/logo/pixverse-v7-reference-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/PIXVERSE.png",
+        "background": "https://static.atlascloud.ai/model/background/pixverse-v7-reference-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/pixverse-v7-reference-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/pixverse-v7-reference-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/pixverse-v7-reference-to-video.md",
+        "organization": "PIXVERSE",
+        "example": "https://static.atlascloud.ai/model/example/pixverse-v7-reference-to-video.json",
+        "priority": 2500,
+        "categories": null,
+        "tags": [
+          "REFERENCE-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t04vu17o6kh",
+        "familyName": "pixverse-v7",
+        "familyDisplayName": "PixVerse V7 API: 60 Second Video in 2K",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.036",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.036",
+            "unit": "second"
+          }
+        }
+      },
+      {
         "uuid": "ms-ca1a32d65f92",
         "model": "mureka/mureka-v9.5/text-to-song",
         "type": "Audio",
@@ -14815,6 +14930,109 @@
         }
       },
       {
+        "uuid": "ms-aax3h2oa5itw",
+        "model": "openai/gpt-6.3-astra",
+        "type": "Text",
+        "displayName": "GPT 6.3 Astra",
+        "profile": "Frontier intelligence model for elite reasoning, autonomous software engineering, and complex agentic workflows.",
+        "logo": "https://static.atlascloud.ai/model/logo/gpt-4.1-mini.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/OPENAI.png",
+        "background": "https://static.atlascloud.ai/model/background/openai-gpt-6.3-astra.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/951996e6-7717-4f92-9e0f-589ae214e856.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/openai-gpt-6.3-astra.json",
+        "readme": "https://static.atlascloud.ai/model/readme/openai-gpt-5.4.md",
+        "organization": "OPENAI",
+        "example": "https://static.atlascloud.ai/model/example/openai-gpt-5.4.json",
+        "priority": 2007,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM",
+          "NEW",
+          "HOT"
+        ],
+        "familyUUID": "mf-2sr2wf1snm27",
+        "familyName": "gpt-6.3-astra",
+        "familyDisplayName": "GPT-6.3 Astra API for End-to-End Software Builds",
+        "parentFamilyUUID": "mf-2c1b7akvxzln",
+        "parentFamilyName": "openai",
+        "parentFamilyDisplayName": "OpenAI Models on Atlas Cloud | GPT Image Family",
+        "contextLength": 1050000,
+        "maxCompletionTokens": 131072,
+        "avgTotalTPS": "18.54",
+        "avgLatency": "0.76",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "tiered_price": true,
+          "actual": {
+            "type": "flat",
+            "input_price": "8",
+            "output_price": "40",
+            "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
+            "cache_price": "0.4",
+            "prompt_thresholds": [
+              {
+                "threshold": 272000,
+                "input_price": "16",
+                "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
+                "cache_price": "0.8",
+                "output_price": "60"
+              }
+            ]
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "8",
+            "output_price": "40",
+            "cache_creation_price": "10",
+            "cache_creation_30m_price": "10",
+            "cache_creation_12h_price": "20",
+            "cache_price": "0.4",
+            "prompt_thresholds": [
+              {
+                "threshold": 272000,
+                "input_price": "16",
+                "cache_creation_price": "20",
+                "cache_creation_30m_price": "20",
+                "cache_creation_12h_price": "40",
+                "cache_price": "0.8",
+                "output_price": "60"
+              }
+            ]
+          }
+        },
+        "input_modalities": [
+          "text",
+          "image",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ],
+        "coreStrengths": [
+          "Adaptive real-time reasoning",
+          "State-of-the-art performance",
+          "Reduced hallucinations significantly",
+          "Large context (256K-400K tokens)"
+        ],
+        "useCases": [
+          "Mission-critical enterprise applications",
+          "Advanced coding & development",
+          "Human-like content creation",
+          "AI agent & workflow automation"
+        ]
+      },
+      {
         "uuid": "ms-qbr6p2fz6qnl",
         "model": "openai/gpt-6.3-astra-oai",
         "type": "Text",
@@ -14848,7 +15066,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -14951,7 +15169,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -15047,7 +15265,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -15335,7 +15553,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -15539,7 +15757,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -16025,7 +16243,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -16127,7 +16345,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -16229,7 +16447,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -16331,7 +16549,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -16931,7 +17149,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -17033,7 +17251,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -17135,7 +17353,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -17237,7 +17455,7 @@
         "maxCompletionTokens": 131072,
         "avgTotalTPS": "18.54",
         "avgLatency": "0.76",
-        "display_console": true,
+        "display_console": false,
         "price": {
           "discount": "100",
           "tiered_price": true,
@@ -30297,7 +30515,7 @@
         "uuid": "ms-cceaa71a0d30",
         "model": "krea-2-turbo/text-to-image",
         "type": "Image",
-        "displayName": "Krea-2 Trubo Text-to-Image",
+        "displayName": "Krea-2 Turbo Text-to-Image",
         "profile": "Generate high-fidelity images from text in seconds with Krea 2 Turbo, the speed-optimized open-source version of Krea 2, preserving its aesthetic range for rapid ideation.",
         "logo": "https://static.atlascloud.ai/uploads/models/20cc3746-9267-4e45-8adc-1a68c015e713.png",
         "avatar": "https://static.atlascloud.ai/model/avatar/KREA-2.png",
