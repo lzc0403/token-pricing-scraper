@@ -709,7 +709,8 @@ def test_project_catalog_is_valid_and_has_required_vendors():
         "Claude Fable 5", "Claude Opus 5", "Claude Opus 4.8", "Claude Sonnet 5", "Claude Haiku 4.5"
     } <= set(catalog_canons(catalog, "overseas"))
     assert {"GPT-5.6 Sol", "GPT-5.6 Terra", "GPT-5.6 Luna"} <= set(catalog_canons(catalog, "overseas"))
-    assert "GPT-4o" not in set(catalog_canons(catalog, "overseas"))
+    # GPT-4o 依然收录进目录（AGENTS.md 要求必须在榜），但按发布日期归入历史型号而非主力卡片
+    assert "GPT-4o" in set(catalog_canons(catalog, "overseas"))
     assert {"Gemini 3.8 Flash", "Gemini 3.7 Flash", "Gemini 3.6 Flash"} <= set(catalog_canons(catalog, "overseas"))
     assert "Grok 4.6" in catalog_canons(catalog, "overseas")
     assert "Kimi K3" in catalog_canons(catalog, "domestic")

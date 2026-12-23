@@ -987,4 +987,30 @@ const PEAK = __PEAK_DATA__;
   }
   recalc();
   setInterval(recalc, 60000);
+
+  // 按厂家筛选胶囊 + 早期型号价格表批量展开/收起（纯前端，不改动卡片筛选状态）
+  document.querySelectorAll('.ms-vendor-bar').forEach(function(bar){
+    var sec = bar.closest('section.block-mainstream');
+    if (!sec) return;
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.ms-vbtn');
+      if (btn){
+        var vf = btn.getAttribute('data-vfilter') || 'all';
+        bar.querySelectorAll('.ms-vbtn').forEach(function(b){ b.classList.toggle('is-active', b === btn); });
+        sec.querySelectorAll('.vendor-group').forEach(function(g){
+          var show = (vf === 'all') || (g.getAttribute('data-vendor-id') === vf);
+          g.style.display = show ? '' : 'none';
+        });
+        return;
+      }
+      var actBtn = ev.target.closest('.ms-toggle-all-legacy');
+      if (actBtn){
+        var openFlag = actBtn.getAttribute('data-act') === 'open';
+        sec.querySelectorAll('.vendor-group').forEach(function(g){
+          if (g.style.display === 'none') return;
+          g.querySelectorAll('.ms-legacy-details').forEach(function(d){ d.open = openFlag; });
+        });
+      }
+    });
+  });
 })();

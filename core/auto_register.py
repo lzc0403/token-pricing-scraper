@@ -419,7 +419,8 @@ def _official_catalog_lines(items: List[Dict[str, Any]], now: str) -> str:
             f"        display_name: {display}",
             f"        api_id: {api_id}",
             f"        openrouter_id: {c['id']}",
-            "        role: 官网新上架 · 官方 API 价",
+            # release_date 不拿收录日冒充发布日：未核实前不填，先进入历史型号表
+            "        role: 官方 API 标准计费",
             "        availability: official",
             "        modality: text",
             f"        context_tokens: {c.get('context_tokens', 200000)}",
@@ -442,7 +443,7 @@ def _official_catalog_lines(items: List[Dict[str, Any]], now: str) -> str:
             "        unit: per_million_tokens",
             f"        source_url: {c['pricing_url']}",
             f"        verified_at: '{now}'",
-            "        featured: true",
+            "        featured: false",
         ])
     return "\n".join(lines)
 

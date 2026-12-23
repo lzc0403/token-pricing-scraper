@@ -12,6 +12,7 @@ sections:
         api_id: deepseek-chat
         openrouter_id: null
         role: 官方 API 主线 · 通用对话
+        release_date: '2025-12-01'
         availability: official
         modality: text
         context_tokens: 131072
@@ -31,6 +32,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 旗舰 · 1M 上下文
+        release_date: '2026-04-24'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -50,6 +52,8 @@ sections:
         api_id: null
         openrouter_id: null
         role: 轻量高速 · 1M 上下文
+        release_date: '2026-04-24'
+        status_note: 'V4.1 Flash 上线后旧名已路由至 V4.1 Flash'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -69,6 +73,7 @@ sections:
         api_id: deepseek-flash
         openrouter_id: null
         role: 新一代旗舰 Flash · 原生多模态 · 1M 上下文
+        release_date: '2026-09-10'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -92,6 +97,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 旗舰 · 隐式缓存命中
+        release_date: '2026-05-19'
         availability: official
         modality: text
         context_tokens: 131072
@@ -111,6 +117,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 主力 · ≤256K · 隐式缓存命中
+        release_date: '2026-06-01'
         availability: official
         modality: text
         context_tokens: 131072
@@ -130,6 +137,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 旗舰 · 隐式缓存命中
+        release_date: '2026-08-03'
         availability: official
         modality: text
         context_tokens: 131072
@@ -149,6 +157,7 @@ sections:
         api_id: qwen3.8-flash
         openrouter_id: null
         role: Flash 档 · 1M 上下文 · 官方 API 原价
+        release_date: '2026-08-26'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -172,6 +181,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 主力 · 官方 API
+        release_date: '2026-04-07'
         availability: official
         modality: text
         context_tokens: 131072
@@ -190,6 +200,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 旗舰开源 · 744B MoE · 1M上下文
+        release_date: '2026-06-16'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -209,6 +220,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 旗舰 · 1M 上下文
+        release_date: '2026-08-14'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -228,6 +240,7 @@ sections:
         api_id: null
         openrouter_id: z-ai/glm-5.3-flash
         role: 高频 Flash · 官网限时 5 折（约两周）
+        release_date: '2026-08-26'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -250,6 +263,7 @@ sections:
         api_id: kimi-k3
         openrouter_id: null
         role: 旗舰 · 2.8万亿参数 · 1M上下文
+        release_date: '2026-07-16'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -269,6 +283,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 代码专项 · 官方 API
+        release_date: '2026-06-12'
         availability: official
         modality: text
         context_tokens: 256000
@@ -288,6 +303,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 通用对话 · 官方 API
+        release_date: '2026-04-20'
         availability: official
         modality: text
         context_tokens: 256000
@@ -311,6 +327,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 旗舰 · 官方 API
+        release_date: '2026-06-01'
         availability: official
         modality: text
         context_tokens: 1000000
@@ -334,6 +351,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 主力 · 官方 API
+        release_date: '2026-03-18'
         availability: official
         modality: text
         context_tokens: 245760
@@ -357,6 +375,9 @@ sections:
         api_id: mimo-v2.5-pro
         openrouter_id: null
         role: 旗舰 · 万亿参数 · 1M 上下文
+        release_date: '2026-04-23'
+        lifecycle: discontinued
+        status_note: '已于 2026-10-21 官方下线（原模型名失效，由 V2.6 接替）'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -376,6 +397,9 @@ sections:
         api_id: mimo-v2.5
         openrouter_id: null
         role: 原生全模态 · 1M 上下文
+        release_date: '2026-04-23'
+        lifecycle: discontinued
+        status_note: '已于 2026-10-21 官方下线（原模型名失效，由 V2.6 接替）'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -399,6 +423,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 旗舰 · 官方 API
+        release_date: '2026-06-23'
         availability: official
         modality: text
         context_tokens: 262144
@@ -418,6 +443,7 @@ sections:
         api_id: null
         openrouter_id: null
         role: 高频 · 官方 API
+        release_date: '2026-06-23'
         availability: official
         modality: text
         context_tokens: 262144
@@ -444,6 +470,7 @@ sections:
         api_id: gpt-6-astra
         openrouter_id: openai/gpt-6-astra
         role: 旗舰 · 官方 API
+        release_date: '2026-09-03'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -469,6 +496,7 @@ sections:
         api_id: gpt-5.6
         openrouter_id: openai/gpt-5.6
         role: 旗舰 · 官方 API
+        release_date: '2026-07-09'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -495,6 +523,7 @@ sections:
         api_id: gpt-5.6-terra
         openrouter_id: openai/gpt-5.6-terra
         role: 均衡 · 日常办公
+        release_date: '2026-07-09'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -521,6 +550,7 @@ sections:
         api_id: gpt-5.6-luna
         openrouter_id: openai/gpt-5.6-luna
         role: 低成本 · 高速响应
+        release_date: '2026-07-09'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -547,6 +577,7 @@ sections:
         api_id: gpt-5.5
         openrouter_id: openai/gpt-5.5
         role: 前代旗舰 · 官方 API
+        release_date: '2026-04-23'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -571,6 +602,7 @@ sections:
         api_id: gpt-5.5-pro
         openrouter_id: openai/gpt-5.5-pro
         role: 前代旗舰 Pro · 官方 API
+        release_date: '2026-04-23'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -592,7 +624,8 @@ sections:
         display_name: GPT-6.3 Astra
         api_id: gpt-6.3-astra
         openrouter_id: openai/gpt-6.3-astra
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-12-11'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -618,7 +651,8 @@ sections:
         display_name: GPT-6.2 Sol
         api_id: gpt-6.2-sol
         openrouter_id: openai/gpt-6.2-sol
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-11-17'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -644,7 +678,8 @@ sections:
         display_name: GPT-6.1 Terra
         api_id: gpt-6.1-terra
         openrouter_id: openai/gpt-6.1-terra
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-10-26'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -670,7 +705,8 @@ sections:
         display_name: GPT-6 Luna
         api_id: gpt-6-luna
         openrouter_id: openai/gpt-6-luna
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-09-22'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -696,7 +732,8 @@ sections:
         display_name: GPT-6.2 Astra
         api_id: gpt-6.2-astra
         openrouter_id: openai/gpt-6.2-astra
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-11-17'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -722,7 +759,8 @@ sections:
         display_name: GPT-6.1 Sol
         api_id: gpt-6.1-sol
         openrouter_id: openai/gpt-6.1-sol
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-09-29'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -748,7 +786,8 @@ sections:
         display_name: GPT-6 Sol
         api_id: gpt-6-sol
         openrouter_id: openai/gpt-6-sol
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-09-22'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -774,7 +813,8 @@ sections:
         display_name: GPT-5.4
         api_id: gpt-5.4
         openrouter_id: openai/gpt-5.4
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-03-05'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -798,7 +838,8 @@ sections:
         display_name: GPT-5.4 Pro
         api_id: gpt-5.4-pro
         openrouter_id: openai/gpt-5.4-pro
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-03-05'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -820,7 +861,8 @@ sections:
         display_name: GPT-5.2
         api_id: gpt-5.2
         openrouter_id: openai/gpt-5.2
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2025-12-11'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -840,7 +882,8 @@ sections:
         display_name: GPT-5.2 Pro
         api_id: gpt-5.2-pro
         openrouter_id: openai/gpt-5.2-pro
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2025-12-11'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -855,6 +898,28 @@ sections:
         source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
         verified_at: '2026-12-23T22:14:38+08:00'
         featured: true
+      - canonical: GPT-4o
+        display_name: GPT-4o
+        api_id: gpt-4o
+        openrouter_id: openai/gpt-4o
+        role: 经典多模态老款 · 官方 API 在册
+        release_date: '2024-05-13'
+        availability: official
+        modality: text
+        context_tokens: 128000
+        pricing_kind: paid
+        pricing:
+          tiers:
+          - condition: default
+            input_price: 2.5
+            output_price: 10.0
+            cache_input_price: 1.25
+        currency: USD
+        unit: per_million_tokens
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-24T00:35:00+08:00'
+        featured: false
+
     - id: anthropic
       name: Anthropic Claude
       source_id: anthropic
@@ -864,6 +929,7 @@ sections:
         api_id: claude-fable-5
         openrouter_id: anthropic/claude-fable-5
         role: 旗舰 · 官方 API
+        release_date: '2026-06-09'
         availability: official
         modality: text
         context_tokens: 1000000
@@ -885,6 +951,7 @@ sections:
         api_id: claude-opus-5
         openrouter_id: anthropic/claude-opus-5
         role: 旗舰 · 官方 API · 2026-07 发布
+        release_date: '2026-07-24'
         availability: official
         modality: text
         context_tokens: 1000000
@@ -906,6 +973,7 @@ sections:
         api_id: claude-opus-4-8
         openrouter_id: anthropic/claude-opus-4.8
         role: 旗舰 · 官方 API
+        release_date: '2026-05-28'
         availability: official
         modality: text
         context_tokens: 1000000
@@ -927,6 +995,7 @@ sections:
         api_id: claude-opus-4-7
         openrouter_id: anthropic/claude-opus-4.7
         role: 旗舰 · 官方 API
+        release_date: '2026-04-16'
         availability: official
         modality: text
         context_tokens: 1000000
@@ -948,6 +1017,7 @@ sections:
         api_id: claude-opus-4-6
         openrouter_id: anthropic/claude-opus-4.6
         role: 旗舰 · 官方 API
+        release_date: '2026-02-05'
         availability: official
         modality: text
         context_tokens: 1000000
@@ -969,6 +1039,7 @@ sections:
         api_id: claude-opus-4-5
         openrouter_id: anthropic/claude-opus-4.5
         role: 旗舰 · 官方 API
+        release_date: '2025-11-24'
         availability: official
         modality: text
         context_tokens: 1000000
@@ -990,6 +1061,7 @@ sections:
         api_id: claude-sonnet-5
         openrouter_id: anthropic/claude-sonnet-5
         role: 主力 · 官方 API · 原涨价至 2026-09-01 已取消
+        release_date: '2026-06-30'
         availability: official
         modality: text
         context_tokens: 1000000
@@ -1011,6 +1083,7 @@ sections:
         api_id: claude-sonnet-4-6
         openrouter_id: anthropic/claude-sonnet-4.6
         role: 主力 · 官方 API
+        release_date: '2026-02-17'
         availability: official
         modality: text
         context_tokens: 1000000
@@ -1032,6 +1105,7 @@ sections:
         api_id: claude-sonnet-4-5
         openrouter_id: anthropic/claude-sonnet-4.5
         role: 主力 · 官方 API
+        release_date: '2025-09-29'
         availability: official
         modality: text
         context_tokens: 1000000
@@ -1053,6 +1127,7 @@ sections:
         api_id: claude-haiku-4-5-20251001
         openrouter_id: anthropic/claude-haiku-4-5
         role: 高频 · 官方 API
+        release_date: '2025-10-15'
         availability: official
         modality: text
         context_tokens: 200000
@@ -1073,7 +1148,8 @@ sections:
         display_name: Fable 5.2
         api_id: claude-fable-5-2
         openrouter_id: anthropic/claude-fable-5.2
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-11-09'
         availability: official
         modality: text
         context_tokens: 200000
@@ -1094,7 +1170,8 @@ sections:
         display_name: Opus 5.6
         api_id: claude-opus-5-6
         openrouter_id: anthropic/claude-opus-5.6
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-12-21'
         availability: official
         modality: text
         context_tokens: 200000
@@ -1115,7 +1192,8 @@ sections:
         display_name: Sonnet 5.6
         api_id: claude-sonnet-5-6
         openrouter_id: anthropic/claude-sonnet-5.6
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-12-21'
         availability: official
         modality: text
         context_tokens: 200000
@@ -1136,7 +1214,8 @@ sections:
         display_name: Haiku 5.5
         api_id: claude-haiku-5-5
         openrouter_id: anthropic/claude-haiku-5.5
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-10-07'
         availability: official
         modality: text
         context_tokens: 200000
@@ -1157,7 +1236,8 @@ sections:
         display_name: Fable 5.1
         api_id: claude-fable-5-1
         openrouter_id: anthropic/claude-fable-5.1
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-09-15'
         availability: official
         modality: text
         context_tokens: 200000
@@ -1178,7 +1258,8 @@ sections:
         display_name: Opus 5.5
         api_id: claude-opus-5-5
         openrouter_id: anthropic/claude-opus-5.5
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-09-22'
         availability: official
         modality: text
         context_tokens: 200000
@@ -1199,7 +1280,8 @@ sections:
         display_name: Sonnet 5.5
         api_id: claude-sonnet-5-5
         openrouter_id: anthropic/claude-sonnet-5.5
-        role: 官网新上架 · 官方 API 价
+        role: 官方 API 标准计费
+        release_date: '2026-09-28'
         availability: official
         modality: text
         context_tokens: 200000
@@ -1225,6 +1307,7 @@ sections:
         api_id: gemini-3.8-flash
         openrouter_id: google/gemini-3.8-flash
         role: 最新主力 · 长程软件工程/Agent · 2026-09-02 GA · 限时价至 2026-12-31
+        release_date: '2026-09-02'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -1253,6 +1336,8 @@ sections:
         api_id: gemini-3.7-flash
         openrouter_id: google/gemini-3.7-flash
         role: 主力 · 官方 API · 限时价至 2026-12-31
+        release_date: '2026-08-13'
+        status_note: 'AI Studio 已撤下并路由至 3.8 Flash；Google Cloud 模型广场仍挂促销价'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -1281,6 +1366,7 @@ sections:
         api_id: gemini-3.6-flash
         openrouter_id: google/gemini-3.6-flash
         role: 主力 · 官方 API · 限时价至 2026-12-31
+        release_date: '2026-07-21'
         availability: official
         modality: text
         context_tokens: 1048576
@@ -1313,6 +1399,7 @@ sections:
         api_id: grok-4.6
         openrouter_id: x-ai/grok-4.6
         role: 旗舰 · 官方 API · 2026-08 发布 · 500K上下文
+        release_date: '2026-08-12'
         availability: official
         modality: text
         context_tokens: 500000

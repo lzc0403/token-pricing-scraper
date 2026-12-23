@@ -295,6 +295,22 @@ def _validate_model(
     )
     _validate_optional_string(model, "api_id", model_path, errors)
     _validate_optional_string(model, "openrouter_id", model_path, errors)
+    _validate_optional_string(model, "release_date", model_path, errors)
+    _validate_optional_string(model, "lifecycle", model_path, errors)
+    _validate_optional_string(model, "status_note", model_path, errors)
+    rel_val = model.get("release_date")
+    if isinstance(rel_val, str) and rel_val.strip():
+        from datetime import date as _date
+        try:
+            _date.fromisoformat(rel_val.strip())
+        except ValueError:
+            errors.append(
+                _error(
+                    "invalid_release_date",
+                    f"{model_path}.release_date",
+                    "release_date must be YYYY-MM-DD",
+                )
+            )
 
     availability = model.get("availability")
     if (

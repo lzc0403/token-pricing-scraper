@@ -6,6 +6,7 @@
 from __future__ import annotations
 import json
 import os
+from datetime import date, timedelta
 from typing import Any, Dict, List, Optional, Tuple
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -380,6 +381,159 @@ def _tracking_section(items: List[Dict[str, Any]], has: bool) -> str:
     </section>"""
 
 
+def _ms_price_tag(v: Any, sign: str) -> str:
+    if isinstance(v, (int, float)):
+        return f"{sign}{_fmt_num(v)}"
+    return "—"
+
+
+def _render_ms_card(
+    model: Dict[str, Any], vid: str, vname: str, region: str, idx: int
+) -> str:
+    canon = model.get("canonical") or "—"
+    display = model.get("display_name") or canon
+    pricing = model.get("pricing") or {}
+    tiers = pricing.get("tiers") or []
+    cache_input = pricing.get("cache_input_price")
+    ctx_tokens = model.get("context_tokens") or ""
+    role = (model.get("role") or "").replace("官网新上架 · ", "").replace("官网新上架", "")
+    inp = tiers[0].get("input_price") if tiers else None
+    out = tiers[0].get("output_price") if tiers else None
+    currency = model.get("currency") or ""
+    sign = "¥" if currency == "CNY" else "$"
+    has_price = isinstance(inp, (int, float)) and isinstance(out, (int, float))
+
+    store_val = ""
+    if tiers and isinstance(tiers[0], dict):
+        _sv = tiers[0].get("cache_storage_price")
+        if isinstance(_sv, (int, float)):
+            store_val = _fmt_num(_sv)
+
+    if has_price:
+        sep = '<span class="ms-sep">|</span>'
+        price_html = (
+            f'<div class="ms-prices">'
+            f'<span class="ms-pair"><span class="ms-plabel">输入</span><span class="ms-pval">{sign}{_fmt_num(inp)}</span></span>'
+            f'{sep}'
+            f'<span class="ms-pair"><span class="ms-plabel">输出</span><span class="ms-pval">{sign}{_fmt_num(out)}</span></span>'
+        )
+        cache_val = _fmt_num(cache_input) if isinstance(cache_input, (int, float)) else ""
+        if cache_val:
+            price_html += (
+                f'{sep}'
+                f'<span class="ms-pair"><span class="ms-plabel">缓存命中</span><span class="ms-pval">{sign}{cache_val}</span></span>'
+            )
+        if store_val:
+            price_html += (
+                f'{sep}'
+                f'<span class="ms-pair"><span class="ms-plabel">缓存存储<span class="ms-unit">/时</span></span>'
+                f'<span class="ms-pval">{sign}{store_val}</span></span>'
+            )
+        price_html += "</div>"
+    else:
+        price_html = '<div class="ms-prices ms-no-price"><span>价格待公布</span></div>'
+
+    clean_ctx = _clean_ctx_label(ctx_tokens)
+    role_text = role or ""
+    if clean_ctx and "上下文" not in role_text and clean_ctx not in role_text:
+        role_text = f"{role_text} · {clean_ctx} 上下文" if role_text else f"{clean_ctx} 上下文"
+
+    tiers_html = ""
+    if len(tiers) > 1:
+        tiers_list = "".join(
+            f'<li>{_esc(t.get("condition") or "—")}：'
+            f"{_fmt_num(t.get('input_price'))} / {_fmt_num(t.get('output_price'))} {currency}</li>"
+            for t in tiers
+        )
+        tiers_html = (
+            f'<details class="ms-tiers"><summary>分档（{len(tiers)}档）</summary><ul>{tiers_list}</ul></details>'
+        )
+
+    new_badge = '<span class="ms-new" title="按真实发布日期距今不超过 45 天判定">新发布</span>' if model.get("is_new") else ""
+    latest_badge = '<span class="ms-latest-badge" title="该厂商近半年无更新批次，保留最新一代">本厂最新</span>' if model.get("is_latest_batch") else ""
+    availability = model.get("availability")
+    is_pending = availability not in ("official", "preview")
+    tracking_badge = '<span class="ms-tracking" title="官网定价尚未抓取，以下为参考价">待补</span>' if is_pending else ""
+    if is_pending:
+        new_badge = ""
+    badges_row = ""
+    if new_badge or latest_badge or tracking_badge:
+        badges_row = f'<div class="ms-badge-row">{new_badge}{latest_badge}{tracking_badge}</div>'
+
+    rel_label = model.get("release_label") or model.get("release_date") or "日期待核"
+    rel_html = f'<span class="ms-release">{_esc(rel_label)}</span>'
+    ch_html = '<span class="ms-channel-ok">有渠道价</span>' if (region == "domestic" and model.get("has_channel_price")) else ""
+
+    src_url = model.get("source_url") or ""
+    link_html = (
+        f'<a class="ms-src-link" href="{_esc_attr(src_url)}" target="_blank" rel="noopener" '
+        f'onclick="event.stopPropagation()" title="打开厂商官网价格页">官网 ↗</a>'
+        if src_url else ""
+    )
+
+    return (
+        f'<article class="model-pick" data-canonical="{_esc_attr(canon)}" '
+        f'data-context="{_esc_attr(ctx_tokens)}" data-source="{_esc_attr(vid)}" '
+        f'data-region="{_esc_attr(region)}" data-release="{_esc_attr(model.get("release_date") or "")}" '
+        f'data-i="{idx}" style="--i:{idx}" '
+        f'tabindex="0" role="button" aria-label="筛选 {_esc(display)}">'
+        f'<span class="ms-vendor-stripe" data-vendor="{_esc_attr(vid)}" aria-hidden="true"></span>'
+        f'<div class="ms-model-head"><span class="ms-model-name">{_esc(display)}</span></div>'
+        f"{badges_row}"
+        f'<div class="ms-role">{_esc(role_text)}</div>'
+        f"{price_html}"
+        f"{tiers_html}"
+        f'<div class="ms-meta">{rel_html}{ch_html}{link_html}</div>'
+        f"</article>"
+    )
+
+
+def _render_legacy_table(legacy: List[Dict[str, Any]], vid: str, vname: str) -> str:
+    rows_html = []
+    for m in legacy:
+        canon = m.get("canonical") or "—"
+        display = m.get("display_name") or canon
+        pricing = m.get("pricing") or {}
+        tiers = pricing.get("tiers") or []
+        t0 = tiers[0] if tiers else {}
+        cur = m.get("currency") or ""
+        sign = "¥" if cur == "CNY" else "$"
+        cache_v = pricing.get("cache_input_price")
+        if cache_v is None:
+            cache_v = t0.get("cache_input_price")
+        rel = m.get("release_label") or "日期待核"
+        ctx = _clean_ctx_label(m.get("context_tokens")) or m.get("context_label") or "—"
+        note = m.get("status_note") or ""
+        if not note:
+            note = "发布日待核" if not m.get("release_date") else "前代 / 早期型号"
+        note_cls = "lg-note lg-disc" if m.get("is_discontinued") else "lg-note"
+        multi = (
+            f' <span class="lg-multi" title="{_esc_attr("；".join(str(t.get("condition")) for t in tiers))}">多档</span>'
+            if len(tiers) > 1 else ""
+        )
+        src_url = m.get("source_url") or ""
+        link = (
+            f' <a href="{_esc_attr(src_url)}" target="_blank" rel="noopener" class="lg-link">官网 ↗</a>'
+            if src_url else ""
+        )
+        rows_html.append(
+            f'<tr class="ms-legacy-row" data-canonical="{_esc_attr(canon)}" data-source="{_esc_attr(vid)}">'
+            f'<td class="lg-name"><strong>{_esc(canon)}</strong></td>'
+            f'<td class="lg-rel">{_esc(rel)}</td>'
+            f'<td>{_esc(ctx)}</td>'
+            f'<td class="num">{_ms_price_tag(t0.get("input_price"), sign)}{multi}</td>'
+            f'<td class="num">{_ms_price_tag(t0.get("output_price"), sign)}</td>'
+            f'<td class="num">{_ms_price_tag(cache_v, sign)}</td>'
+            f'<td class="{note_cls}">{_esc(note)}{link}</td>'
+            f"</tr>"
+        )
+    return (
+        '<div class="ms-legacy-wrap"><table class="ms-legacy-table">'
+        "<thead><tr><th>型号</th><th>发布日期</th><th>上下文</th><th>输入</th><th>输出</th><th>缓存命中</th><th>状态 / 链接</th></tr></thead>"
+        f'<tbody>{"".join(rows_html)}</tbody></table></div>'
+    )
+
+
 def _mainstream_section(
     section_id: str,
     title: str,
@@ -387,178 +541,114 @@ def _mainstream_section(
     *,
     accent: str = "domestic",
 ) -> str:
-    """渲染国内/海外统一主流模型卡片专区。
+    """按「厂商子区块」渲染主流专区：近期发布型号卡片 + 该厂历史型号折叠价格表。
 
-    采用统一网格布局：所有厂商的型号在同一网格中展示，
-    使用厂商色带（vendor stripe）标记每张卡片的来源，
-    视觉整齐划一，消除各厂商子网格列数不一致的问题。
-
-    排序规则：
-      1) 同厂模型聚合连续（按目录 vendors 顺序 / 厂商序）
-      2) 厂内按 MAINSTREAM_SORT_ORDER 旗舰优先
-    日期统一时仅在顶部展示一次。
-    价格紧凑为单行「入 X · 出 Y · 缓存 Z」。
-
-    accent: domestic（青绿）或 overseas（蓝色）
+    数据由 _build_mainstream_sections 预切分为 card_models / legacy_models；
+    若调用方直接传未切分的 vendors，则兼容全量作为 card_models。
     """
-    total_models = sum(len(v.get("models", [])) for v in vendors)
-    region = "overseas" if accent == "overseas" else "domestic"
-    model_order = {name: i for i, name in enumerate(MAINSTREAM_SORT_ORDER)}
-
-    # ---- 收集全部模型：同厂连续，厂内旗舰优先 ----
-    flat_models: List[Dict[str, Any]] = []
-    # 先按目录 vendors 既有顺序；若缺序再用厂商 id 排序兜底
-    vendor_list = list(vendors)
-    vendor_list.sort(
-        key=lambda v: (
-            _vendor_rank(v.get("id") or v.get("source_id"), region),
-            str(v.get("id") or ""),
-        )
-    )
-    for vendor in vendor_list:
-        vid = vendor.get("id") or "—"
-        vname = vendor.get("name") or vid
-        models = list(vendor.get("models", []) or [])
-        models.sort(
-            key=lambda m: (
-                model_order.get(m.get("canonical", ""), 9999),
-                str(m.get("canonical") or ""),
-            )
-        )
-        for model in models:
-            model["_vid"] = vid
-            model["_vname"] = vname
-            flat_models.append(model)
-
-    # ---- 日期去重检测 ----
-    all_dates = set()
-    for m in flat_models:
-        d = (m.get("verified_at") or "")[:10]
-        if d:
-            all_dates.add(d)
-    uniform_date = all_dates.pop() if len(all_dates) == 1 else ""
-
-    # ---- 渲染卡片 ----
-    all_cards: List[str] = []
-
-    for idx, model in enumerate(flat_models):
-        canon = model.get("canonical") or "—"
-        display = model.get("display_name") or canon
-        pricing = model.get("pricing") or {}
-        tiers = pricing.get("tiers") or []
-        cache_input = pricing.get("cache_input_price")
-        ctx_label = model.get("context_label") or "—"
-        ctx_tokens = model.get("context_tokens") or ""
-        role = model.get("role") or ""
-        inp = tiers[0].get("input_price") if tiers else None
-        out = tiers[0].get("output_price") if tiers else None
-        currency = model.get("currency") or ""
-        has_channel = model.get("has_channel_price")
-        featured = model.get("featured")
-        vid = model.get("_vid", "—")
-        vname = model.get("_vname", vid)
-
-        # 价格：紧凑单行，标签+数值内联，竖线分隔（无边框格子）
-        has_price = isinstance(inp, (int, float)) and isinstance(out, (int, float))
-        cache_val = _fmt_num(cache_input) if isinstance(cache_input, (int, float)) else ""
-        # Gemini 缓存存储价（$/1M tokens/小时，取首档促销期值）：官方「缓存创建」
-        # 类成本按小时计费，与按 token 的缓存命中分属不同维度，追加展示。
-        store_val = ""
-        if tiers and isinstance(tiers[0], dict):
-            _sv = tiers[0].get("cache_storage_price")
-            if isinstance(_sv, (int, float)):
-                store_val = _fmt_num(_sv)
-        if has_price:
-            sep = '<span class="ms-sep">|</span>'
-            price_html = (
-                f'<div class="ms-prices">'
-                f'<span class="ms-pair"><span class="ms-plabel">输入</span><span class="ms-pval">{_fmt_num(inp)}</span></span>'
-                f'{sep}'
-                f'<span class="ms-pair"><span class="ms-plabel">输出</span><span class="ms-pval">{_fmt_num(out)}</span></span>'
-            )
-            if cache_val:
-                price_html += (
-                    f'{sep}'
-                    f'<span class="ms-pair"><span class="ms-plabel">缓存命中</span><span class="ms-pval">{cache_val}</span></span>'
-                )
-            if store_val:
-                price_html += (
-                    f'{sep}'
-                    f'<span class="ms-pair"><span class="ms-plabel">缓存存储<span class="ms-unit">/时</span></span>'
-                    f'<span class="ms-pval">{store_val}</span></span>'
-                )
-            price_html += '</div>'
-        else:
-            price_html = '<div class="ms-prices ms-no-price"><span>价格待公布</span></div>'
-        cache_html = ""
-        # 上下文：并入 role 行，避免与右上角标签重复
-        clean_ctx = _clean_ctx_label(ctx_tokens)
-        role_text = role or ""
-        if clean_ctx and "上下文" not in role_text:
-            role_text = f"{role_text} · {clean_ctx} 上下文" if role_text else f"{clean_ctx} 上下文"
-        tiers_html = ""
-        if len(tiers) > 1:
-            tiers_list = "".join(
-                f'<li>{_esc(t.get("condition") or "—")}：'
-                f"{_fmt_num(t.get('input_price'))} / {_fmt_num(t.get('output_price'))} {currency}</li>"
-                for t in tiers
-            )
-            tiers_html = f'<details class="ms-tiers"><summary>分档（{len(tiers)}档）</summary><ul>{tiers_list}</ul></details>'
-
-        channel_html = (
-            '<span class="ms-channel-ok">渠道✓</span>'
-            if has_channel
-            else '<span data-empty-state="no-channel-price" class="ms-channel-empty">无渠道</span>'
-        )
-        hot_badge = '<span class="ms-featured">热</span>' if featured else ""
-        new_badge = '<span class="ms-new" title="新上架 / 新收录，自动置顶">🆕 新品</span>' if model.get("is_new") else ""
-        availability = model.get("availability")
-        is_pending = availability not in ("official", "preview")
-        tracking_badge = '<span class="ms-tracking" title="官网定价尚未抓取，以下为渠道参考价">待补</span>' if is_pending else ""
-        new_badge = new_badge if not is_pending else ""  # 待补模型不标新品（无官方价）
-
-        all_cards.append(
-            f'<article class="model-pick" data-canonical="{_esc_attr(canon)}" '
-            f'data-context="{_esc_attr(ctx_tokens)}" data-source="{_esc_attr(vid)}" '
-            f'data-region="{_esc_attr(region)}" '
-            f'data-i="{idx}" style="--i:{idx}" '
-            f'tabindex="0" role="button" aria-label="筛选 {_esc(display)}">'
-            f'<span class="ms-vendor-stripe" data-vendor="{_esc_attr(vid)}" aria-hidden="true"></span>'
-            f'<div class="ms-model-head">'
-            f'<span class="ms-model-name">{_esc(display)}{hot_badge}{new_badge}{tracking_badge}</span>'
-            f'</div>'
-            f'<div class="ms-role">{_esc(vname)} · {_esc(role_text)}</div>'
-            f"{price_html}"
-            f"{cache_html}"
-            f"{tiers_html}"
-            f'<div class="ms-meta">{channel_html}</div>'
-            f"</article>"
-        )
-
     accent_class = "ms-overseas" if accent == "overseas" else "ms-domestic"
-    # 日期横幅 + 单位说明（区块级，不每张卡片重复）
-    unit_note = "$ / Million Tokens" if accent == "overseas" else "元 / 百万 Token"
-    date_banner = f'<div class="ms-date-banner">数据更新于 <b>{_esc(uniform_date)}</b> <span class="ms-unit-note">{unit_note}</span></div>' if uniform_date else ""
+    region = "overseas" if accent == "overseas" else "domestic"
+    cutoff_default = (date.today() - timedelta(days=180)).isoformat()
+
+    vendor_list = [v for v in vendors if v.get("models") or v.get("card_models")]
+    vendor_list.sort(
+        key=lambda v: (_vendor_rank(v.get("id") or v.get("source_id"), region), str(v.get("id") or ""))
+    )
+
+    total_models = 0
+    total_cards = 0
+    for _v in vendor_list:
+        _all = _v.get("models") or _v.get("card_models") or []
+        _cards = _v["card_models"] if "card_models" in _v else _all
+        total_models += len(_all)
+        total_cards += len(_cards or [])
+
+    filter_btns = [
+        '<button type="button" class="ms-vbtn is-active" data-vfilter="all">全部厂家</button>'
+    ]
+    groups_html: List[str] = []
+    idx = 0
+    cutoff_used = cutoff_default
+
+    for vendor in vendor_list:
+        vid = str(vendor.get("id") or "—")
+        vname = str(vendor.get("name") or vid)
+        models_all = vendor.get("models") or vendor.get("card_models") or []
+        card_models = vendor.get("card_models") if "card_models" in vendor else models_all
+        legacy = vendor.get("legacy_models") if "legacy_models" in vendor else []
+        card_models = card_models or []
+        legacy = legacy or []
+        cutoff_used = vendor.get("window_cutoff") or cutoff_used
+
+        filter_btns.append(
+            f'<button type="button" class="ms-vbtn" data-vfilter="{_esc_attr(vid)}">'
+            f"{_esc(vname)}<span class='ms-vbtn-n'>{len(models_all)}</span></button>"
+        )
+
+        cards_html = "".join(
+            _render_ms_card(m, vid, vname, region, i) for i, m in enumerate(card_models)
+        )
+        idx += len(card_models)
+        if not cards_html:
+            cards_html = (
+                '<div class="ms-vendor-empty">该厂家近半年暂无在售新型号卡片，全部收录型号见下方历史价格表。</div>'
+            )
+        legacy_html = ""
+        if legacy:
+            legacy_html = (
+                f'<details class="ms-legacy-details">'
+                f'<summary>早期型号价格表（{len(legacy)} 款已收录 · 点击展开非卡片列表）</summary>'
+                f"{_render_legacy_table(legacy, vid, vname)}</details>"
+            )
+
+        groups_html.append(
+            f'<div class="vendor-group" data-vendor-group="{_esc_attr(vid)}" data-vendor-id="{_esc_attr(vid)}">'
+            f'<div class="vendor-group-head">'
+            f'<span class="vg-dot" aria-hidden="true"></span>'
+            f'<h3 class="vg-title">{_esc(vname)}</h3>'
+            f'<span class="vg-meta">近期 {len(card_models)} 款 · 早期收录 {len(legacy)} 款</span>'
+            f"</div>"
+            f'<div class="ms-unified-grid">{cards_html}</div>'
+            f"{legacy_html}"
+            f"</div>"
+        )
+
+    cutoff_banner = next(
+        (str(v.get("window_cutoff")) for v in vendor_list if v.get("window_cutoff")),
+        cutoff_used,
+    )
+    rule_banner = (
+        f'<div class="ms-date-banner">卡片按<b>真实发布日期</b>筛选：展示近 180 天发布（≥ {cutoff_banner}）'
+        f'且未下线的型号；若该厂半年内无新发则保留其最新在售批次。前代与更早型号完整收录于各厂'
+        f'<b>早期型号价格表</b>，「🆕 新发布」仅标发布 ≤45 天型号。'
+        f'<span class="ms-unit-note">{"$ / 百万 tokens" if accent == "overseas" else "元 / 百万 tokens"}</span></div>'
+    )
 
     desc = (
-        "官方 API 参考价 · 点击卡片可联动下方渠道筛选。证据不足的型号不在此展示。"
-        if accent == "domestic"
-        else "OpenAI / Anthropic / Google / xAI 热门主力官方 API 参考价。仅展示 GPT-5 / Claude / Gemini 等核心型号，不堆叠 mini / nano / lite 次级款。点击卡片联动海外渠道筛选。"
+        "按厂家分区的官方 API 参考价。点击卡片联动详情与筛选；右侧「官网 ↗」直达厂商价格页。"
     )
+
     return f"""
     <section class="block-card block-mainstream {accent_class}" data-section="{section_id}-mainstream" aria-labelledby="{section_id}-mainstream-title">
       <div class="block-head">
         <div>
-          <div class="block-kicker">{'DOMESTIC · MAINSTREAM' if accent == 'domestic' else 'GLOBAL · MAINSTREAM'}</div>
+          <div class="block-kicker">{'DOMESTIC · BY VENDOR' if accent == 'domestic' else 'GLOBAL · BY VENDOR'}</div>
           <h2 id="{section_id}-mainstream-title" class="block-title">{_esc(title)}</h2>
           <p class="block-desc">{_esc(desc)}</p>
         </div>
         <div class="block-head-right">
-          <span class="block-count">{total_models} 款</span>
+          <span class="block-count">卡片 {total_cards} 款 · 共收录 {total_models} 款</span>
         </div>
       </div>
-      {date_banner}
-      <div class="ms-unified-grid">{''.join(all_cards)}</div>
+      {rule_banner}
+      <div class="ms-vendor-bar" role="group" aria-label="按厂家筛选">
+        <div class="ms-vbtns">{''.join(filter_btns)}</div>
+        <div class="ms-legacy-acts">
+          <button type="button" class="linkish ms-toggle-all-legacy" data-act="open">展开全部早期表</button>
+          <button type="button" class="linkish ms-toggle-all-legacy" data-act="close">全部收起</button>
+        </div>
+      </div>
+      <div class="ms-vendor-groups">{''.join(groups_html)}</div>
     </section>"""
 
 
@@ -774,7 +864,7 @@ def build_site(data_dir: str, out_path: Optional[str] = None) -> str:
         [
             _stat_card("追踪模型", str(m["models"]), "个"),
             _stat_card("数据源", str(m["sources"]), "个"),
-            _stat_card("官网原价", str(m.get("official_count", 0)), "条"),
+            _stat_card("官网原价条目", str(m.get("official_count", 0) + m.get("overseas_count", 0)), "条"),
             (
                 '<div class="stat-card">'
                 '<div class="label">汇率 USD→CNY</div>'

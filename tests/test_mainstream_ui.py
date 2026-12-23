@@ -32,7 +32,8 @@ def test_model_card_selects_only_one_model(tmp_path):
         page = browser.new_page(viewport={"width": 1440, "height": 900})
         page.route("**/cdn.jsdelivr.net/**", lambda route: route.abort())
         page.goto(out.as_uri(), wait_until="domcontentloaded")
-        card = page.locator('.model-pick[data-canonical="Claude Fable 5"]')
+        card = page.locator('[data-section="overseas-mainstream"] .model-pick').first
+        canon = card.get_attribute("data-canonical")
         card.click()
         page.wait_for_timeout(500)
         selected = page.locator('#modelChips .chip.is-on')
@@ -40,7 +41,7 @@ def test_model_card_selects_only_one_model(tmp_path):
         text = selected.first.inner_text().strip() if count > 0 else ""
         browser.close()
         assert count == 1
-        assert text == "Claude Fable 5"
+        assert text == canon
 
 
 def test_model_card_keyboard_enter(tmp_path):
@@ -50,7 +51,7 @@ def test_model_card_keyboard_enter(tmp_path):
         page = browser.new_page(viewport={"width": 1440, "height": 900})
         page.route("**/cdn.jsdelivr.net/**", lambda route: route.abort())
         page.goto(out.as_uri(), wait_until="domcontentloaded")
-        card = page.locator('.model-pick[data-canonical="DeepSeek V3.2"]')
+        card = page.locator('[data-section="domestic-mainstream"] .model-pick').first
         card.focus()
         page.keyboard.press("Enter")
         page.wait_for_timeout(300)
@@ -58,6 +59,31 @@ def test_model_card_keyboard_enter(tmp_path):
         count = selected.count()
         browser.close()
         assert count == 1
+
+
+def test_vendor_filter_and_legacy_toggle(tmp_path):
+    """厂家筛选按钮只显示对应厂商；展开全部早期表可看到 GPT-4o 等非卡片型号。"""
+    out = _build(tmp_path)
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(viewport={"width": 1440, "height": 900})
+        page.route("**/cdn.jsdelivr.net/**", lambda route: route.abort())
+        page.goto(out.as_uri(), wait_until="domcontentloaded")
+        sec = page.locator('[data-section="overseas-mainstream"]')
+        sec.locator('.ms-vbtn[data-vfilter="openai"]').click()
+        visible_vids = page.evaluate(
+            """Array.from(document.querySelectorAll('[data-section="overseas-mainstream"] .vendor-group'))
+               .filter(e => e.style.display !== 'none').map(e => e.getAttribute('data-vendor-id'))"""
+        )
+        assert visible_vids == ["openai"]
+
+        sec.locator('.ms-toggle-all-legacy[data-act="open"]').click()
+        page.wait_for_timeout(200)
+        assert sec.locator('.ms-legacy-details[open]').count() == 1
+        # GPT-4o 已收录在早期型号表中可见，但不做卡片
+        assert sec.locator('tr.ms-legacy-row[data-canonical="GPT-4o"]').is_visible()
+        assert sec.locator('.model-pick[data-canonical="GPT-4o"]').count() == 0
+        browser.close()
 
 
 @pytest.mark.parametrize("width,height", [(375, 812), (1440, 900)])

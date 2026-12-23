@@ -7,7 +7,7 @@ from __future__ import annotations
 import json
 import os
 import re
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from typing import Any, Dict, List, Optional, Tuple
 from core import currency  # noqa: F401
 from core import mainstream_catalog
@@ -974,16 +974,87 @@ def _build_model_details(norm: List[Dict[str, Any]]) -> Dict[str, Dict[str, Any]
     return details
 
 
+def _norm_release_date(value: Any) -> Optional[str]:
+    s = str(value or "").strip()[:10]
+    try:
+        date.fromisoformat(s)
+        return s
+    except ValueError:
+        return None
+
+
+def _split_models_by_release(
+    models: List[Dict[str, Any]],
+    today: Optional[date] = None,
+    window_days: int = 180,
+    new_days: int = 45,
+) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]], date]:
+    """按真实发布日期把同厂模型拆为「卡片型号」与「历史型号」（纯函数便于测试）。
+
+    规则：
+    - 卡片：发布日期在近 window_days 天内，且未官方下线（lifecycle != discontinued）。
+    - 厂商最新批次保底：若近 window_days 内颗粒无收，保留该厂非下线型号中
+      最新一次发布日期的同批型号为卡片（标记 is_latest_batch=True）。
+    - 历史：其余全部收录型号（前代、超期、已下线、发布日待核），进紧凑价格表。
+    - 「🆕 新品」：仅按真实发布日期 ≤ new_days 判定，绝不使用收录日期冒充发布日。
+    """
+    today_d = today or datetime.now().date()
+    cutoff = today_d - timedelta(days=window_days)
+    recent: List[Dict[str, Any]] = []
+    pool = []
+    for m in models:
+        rel = _norm_release_date(m.get("release_date"))
+        m["release_date"] = rel
+        m["release_label"] = rel or "日期待核"
+        is_disc = m.get("lifecycle") == "discontinued"
+        m["is_discontinued"] = is_disc
+        days = (today_d - date.fromisoformat(rel)).days if rel else None
+        m["release_age_days"] = days
+        m["is_new"] = bool(days is not None and 0 <= days <= new_days and not is_disc)
+        m["_in_win"] = bool(rel and cutoff <= date.fromisoformat(rel))
+        m["is_latest_batch"] = False
+        pool.append(m)
+        if m["_in_win"] and not is_disc:
+            recent.append(m)
+
+    if not recent:
+        valid_dates = [
+            date.fromisoformat(m["release_date"])
+            for m in pool if m["release_date"] and not m["is_discontinued"]
+        ]
+        if valid_dates:
+            max_d = max(valid_dates).isoformat()
+            recent = [
+                m for m in pool
+                if m["release_date"] == max_d and not m["is_discontinued"]
+            ]
+            for m in recent:
+                m["is_latest_batch"] = True
+
+    recent_ids = {id(m) for m in recent}
+    legacy = [m for m in pool if id(m) not in recent_ids]
+    recent.sort(key=lambda m: (m["release_date"] or "", m.get("canonical") or ""), reverse=True)
+    legacy.sort(
+        key=lambda m: (1 if m["release_date"] else 0, m["release_date"] or "", m.get("canonical") or ""),
+        reverse=True,
+    )
+    for m in pool:
+        m.pop("_in_win", None)
+    return recent, legacy, cutoff
+
+
 def _build_mainstream_sections(
     catalog: Dict[str, Any],
     channel_canons: set,
     watchlist: Optional[List[Dict[str, Any]]] = None,
     new_models: Optional[set] = None,
+    today: Optional[date] = None,
 ) -> Dict[str, List[Dict[str, Any]]]:
-    """构建国内/海外主流卡片专区数据，附加展示字段。
+    """构建国内/海外主流专区数据：按真实发布日期区分卡片与历史型号，并保留厂家分组。
 
     会用 watchlist 里最新官网价覆盖目录静态价（含缓存命中），
     避免「解析器已抓到、卡片还显示渠道参考/无缓存」。
+    vendor["models"] 保留全量型号供筛选与 Excel 导出；card_models / legacy_models 供页面渲染。
     """
     rendered = mainstream_catalog.renderable_sections(catalog)
     live = _official_live_prices(watchlist or [])
@@ -991,23 +1062,21 @@ def _build_mainstream_sections(
         _hydrate_catalog_prices(rendered, live)
     for section_id, vendors in rendered.items():
         for vendor in vendors:
-            for model in vendor.get("models", []):
+            models = vendor.get("models", [])
+            for model in models:
                 tiers = model.get("pricing", {}).get("tiers", []) or []
                 model["display_tier"] = tiers[0] if tiers else {}
                 model["context_label"] = _context_label(model.get("context_tokens"))
                 model["source_label"] = source_label(vendor.get("source_id") or vendor.get("id"))
-                # 海外大模型无渠道价：has_channel 只对国内模型有效。
-                # 海外模型（GPT/Claude/Gemini/Grok）即使 prices.json 里有
-                # OpenRouter 等聚合站行，也不显示「渠道✓」。
                 model["has_channel_price"] = (
                     model.get("canonical") in channel_canons
                     and not _is_overseas_model(model.get("canonical"))
                 )
-                # 新品标记：CI 检测到的新模型置顶 + 打「新品」标（7 天内）
-                model["is_new"] = bool(new_models and model.get("canonical") in new_models)
                 model["tier_count"] = len(tiers)
-            # 厂内排序：新品置顶，其余保持目录原始顺序（稳定排序）
-            vendor["models"].sort(key=lambda m: (0 if m.get("is_new") else 1))
+            card_models, legacy_models, cutoff = _split_models_by_release(models, today=today)
+            vendor["card_models"] = card_models
+            vendor["legacy_models"] = legacy_models
+            vendor["window_cutoff"] = cutoff.isoformat()
     return rendered
 
 

@@ -429,3 +429,86 @@ tr[data-source="google"] .pill{background:#e8f8f2;border-color:#a7d8c4;color:#1a
 .follow-已跟进{color:#0a7d43;background:#e6f7ef;border:1px solid #b7e4c7}
 .follow-幅度背离{color:#b45309;background:#fef3c7;border:1px solid #fcd34d}
 .follow-未跟进{color:#b91c1c;background:#fee2e2;border:1px solid #fca5a5}
+
+/* ===== 按厂家分区 + 按真实发布日期区分新旧卡片 ===== */
+.ms-vendor-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:4px 14px 8px;padding:8px 10px;background:#f4f7f6;border:1px solid #e6eeeb;border-radius:12px}
+.ms-vbtns{display:flex;flex-wrap:wrap;gap:6px}
+.ms-vbtn{display:inline-flex;align-items:center;gap:5px;border:1px solid #dfe8e4;background:#fff;color:#374151;font-size:12px;font-weight:600;padding:5px 11px;border-radius:999px;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.ms-vbtn:hover{border-color:#2BAE85;color:#1d8f6b}
+.ms-vbtn.is-active{background:#2BAE85;border-color:#2BAE85;color:#fff}
+.ms-vbtn-n{font-size:10px;opacity:.78;font-variant-numeric:tabular-nums}
+.ms-legacy-acts{display:flex;gap:10px;font-size:12px}
+
+.vendor-group{background:#f8faf9;border:1px solid #e8efec;border-radius:14px;margin:12px 14px;padding:12px 14px 12px}
+.vendor-group-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.vg-dot{width:9px;height:9px;border-radius:50%;background:var(--vc,#2BAE85)}
+.vg-title{margin:0;font-size:15px;font-weight:800;color:var(--ink)}
+.vg-meta{font-size:12px;color:var(--mute);font-weight:500}
+.vendor-group[data-vendor-id="deepseek"]{--vc:#4d6bfe}
+.vendor-group[data-vendor-id="qwen"]{--vc:#f59e0b}
+.vendor-group[data-vendor-id="glm"]{--vc:#2563eb}
+.vendor-group[data-vendor-id="kimi"]{--vc:#7c3aed}
+.vendor-group[data-vendor-id="minimax"]{--vc:#0891b2}
+.vendor-group[data-vendor-id="mimo"]{--vc:#ff6900}
+.vendor-group[data-vendor-id="doubao"]{--vc:#3370ff}
+.vendor-group[data-vendor-id="openai"]{--vc:#10a37f}
+.vendor-group[data-vendor-id="anthropic"]{--vc:#d97757}
+.vendor-group[data-vendor-id="google"]{--vc:#4285f4}
+.vendor-group[data-vendor-id="grok"]{--vc:#334155}
+
+.vendor-group .ms-unified-grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;padding:2px 0 6px}
+.vendor-group .model-pick{padding:11px 13px;border-radius:12px;border-color:#e6ece9;box-shadow:0 1px 3px rgba(16,24,40,.04);gap:5px}
+.vendor-group .model-pick:hover{border-color:#2BAE85;box-shadow:0 6px 18px rgba(43,174,133,.12)}
+.vendor-group .ms-model-name{font-size:14px;font-weight:700}
+.ms-latest-badge{display:inline-block;margin-left:6px;padding:0 6px;font-size:10px;font-weight:700;color:#1d8f6b;background:#e7f7f0;border:1px solid #bfead4;border-radius:5px;vertical-align:middle}
+.ms-release{font-size:11px;color:#475569;background:#f1f5f4;border:1px solid #e2eae6;border-radius:5px;padding:1px 7px;font-variant-numeric:tabular-nums}
+.ms-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ms-src-link{margin-left:auto;font-size:11px;color:#2BAE85;text-decoration:none;font-weight:600}
+.ms-src-link:hover{text-decoration:underline}
+.ms-vendor-empty{grid-column:1/-1;padding:12px 14px;font-size:12px;color:#64748b;background:#fff;border:1px dashed #d9e3de;border-radius:10px}
+
+.ms-legacy-details{margin:6px 0 2px;border:1px solid #e6ece9;border-radius:10px;background:#fff;overflow:hidden}
+.ms-legacy-details > summary{cursor:pointer;list-style:none;padding:9px 12px;font-size:12px;font-weight:600;color:#475569;background:#f3f7f5;user-select:none}
+.ms-legacy-details > summary::-webkit-details-marker{display:none}
+.ms-legacy-details > summary::before{content:"▸ ";color:#2BAE85}
+.ms-legacy-details[open] > summary::before{content:"▾ "}
+.ms-legacy-details[open] > summary{border-bottom:1px solid #e6ece9;color:#1f2937}
+.ms-legacy-wrap{overflow-x:auto}
+.ms-legacy-table{width:100%;border-collapse:collapse;font-size:12px;min-width:680px}
+.ms-legacy-table th{background:#fafcfa;text-align:left;padding:8px 12px;color:#64748b;font-weight:600;font-size:11px;border-bottom:1px solid #eef2f0;white-space:nowrap}
+.ms-legacy-table td{padding:8px 12px;border-bottom:1px solid #f3f6f4;color:#1f2937;vertical-align:middle}
+.ms-legacy-table tr:last-child td{border-bottom:none}
+.ms-legacy-table td.num{font-variant-numeric:tabular-nums;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;white-space:nowrap}
+.lg-name strong{font-weight:600}
+.lg-rel{color:#475569;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lg-note{font-size:11px;color:#64748b}
+.lg-disc{color:#b45309}
+.lg-multi{display:inline-block;font-size:10px;color:#2563eb;background:#eff6ff;border-radius:4px;padding:0 4px;margin-left:3px}
+.lg-link{color:#2BAE85;text-decoration:none;font-weight:600;margin-left:6px;white-space:nowrap}
+.lg-link:hover{text-decoration:underline}
+
+@media (max-width:760px){
+  .ms-vendor-bar{margin:4px 8px 8px}
+  .vendor-group{margin:10px 8px;padding:10px}
+  .vendor-group .ms-unified-grid{grid-template-columns:1fr}
+}
+
+/* 主流卡片厂商分组 v2 精修：发布规则横幅、徽标行、币种符号与字号层级 */
+.ms-date-banner{display:block;font-size:12px;line-height:1.65;color:#52645d;background:#f3f8f5;border:1px solid #e2efe8;border-radius:9px;padding:8px 12px;margin:6px 0 10px;letter-spacing:0}
+.ms-date-banner .ms-unit-note{display:inline-block;margin-left:8px;padding:0 7px;background:#e3f3eb;color:#1d7a5c;border-radius:4px;font-size:11px;font-weight:600;white-space:nowrap}
+.ms-badge-row{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0 4px}
+.vendor-group .ms-model-head{margin-bottom:2px}
+.vendor-group .ms-model-name{font-size:14.5px;font-weight:700;line-height:1.3}
+.vendor-group .ms-role{font-size:11.5px;color:#64748b;line-height:1.45;margin-bottom:5px}
+.vendor-group .ms-prices{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;margin-bottom:4px}
+.vendor-group .ms-pair{padding:0;gap:3px}
+.vendor-group .ms-plabel{font-size:11px;color:#64748b}
+.vendor-group .ms-pval{font-size:13px;font-weight:800;color:#0f172a;text-align:left;min-width:0;font-variant-numeric:tabular-nums}
+.vendor-group .ms-sep{color:#cbd5e1;font-size:11px;margin:0 2px}
+.vendor-group .ms-new{margin-left:0;font-size:10px;font-weight:700;color:#e11d48;background:#fff1f2;border:1px solid #fecdd3;border-radius:5px;padding:0 6px;line-height:18px}
+.vendor-group .ms-latest-badge{margin-left:0;line-height:16px}
+.vendor-group .ms-tracking{margin-left:0;font-size:10px;line-height:16px;padding:0 6px;border-radius:5px}
+@media (max-width:640px){
+  .ms-date-banner{font-size:11.5px;padding:8px 10px}
+  .ms-date-banner .ms-unit-note{margin-left:4px}
+}
