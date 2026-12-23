@@ -69,6 +69,27 @@ jobs:
           else
             gh issue create --title "⛔ 抓取失败 $(date +%F)" --body "main.py 运行失败，数据未更新，需人工排查。" --label pricing
           fi
+      - name: Alert Feishu on failure
+        # 抓取异常 / 门禁拦截时同步推送飞书（未配置 webhook 则跳过；关键词默认「官网价格」）
+        if: failure()
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          PRICE_KEYWORD: ${{ vars.PRICE_KEYWORD }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          url = os.environ.get("FEISHU_WEBHOOK_URL", "").strip()
+          if not url:
+              raise SystemExit(0)
+          kw = os.environ.get("PRICE_KEYWORD") or "官网价格"
+          text = f"⛔ Token 定价抓取或数据门禁失败（{__import__('datetime').date.today()}），本次未更新站点数据，请查看 GitHub Actions 日志。\n[关键词：{kw}]"
+          req = urllib.request.Request(url, data=json.dumps({"msg_type": "text", "content": {"text": text}}, ensure_ascii=False).encode("utf-8"), headers={"Content-Type": "application/json"})
+          try:
+              with urllib.request.urlopen(req, timeout=15) as r:
+                  print("feishu alert:", r.read().decode("utf-8", "ignore")[:200])
+          except Exception as e:
+              print("feishu alert failed:", e)
+          PY
       - name: Upload Pages artifact
         if: steps.scrape.outcome == 'success'
         uses: actions/upload-pages-artifact@v3

@@ -821,18 +821,28 @@ def _post(url: str, data: bytes) -> Tuple[bool, str]:
         return False, str(exc)
 
 
+def _keyword_footer() -> str:
+    """追加自定义关键词脚注，确保机器人开启关键词安全校验时所有消息类型都能过检。"""
+    kw = os.environ.get("PRICE_KEYWORD", "官网价格")
+    return f"[关键词：{kw}]"
+
+
 def _send_feishu(msg: str, url: str) -> bool:
-    """飞书发送纯文本（msg_type=text）。"""
+    """飞书发送纯文本（msg_type=text）。所有非 0 返回均打印原始响应，禁止静默失败。"""
     ok, body = _post(url, json.dumps(_payload(msg, "feishu")).encode("utf-8"))
-    if ok and '"code":0' in body.replace(" ", ""):
+    compact = body.replace(" ", "")
+    if ok and ('"code":0' in compact or '"StatusCode":0' in compact):
         logger.info("webhook 推送成功（feishu）：%s", body[:120])
         return True
-    if '"code":19024' in body.replace(" ", ""):
+    logger.warning("飞书 webhook 推送未成功（原始响应：%s）", body[:240])
+    if "19024" in compact:
         logger.warning(
             "飞书 webhook 被拒（code:19024 = 自定义关键词未命中）。"
             "请将机器人【安全设置-自定义关键词】设为消息中包含的词（如「官网价格」），"
             "或通过 PRICE_KEYWORD 环境变量配置。"
         )
+    elif "19021" in compact:
+        logger.warning("飞书返回 19021 = 加签校验失败：代码不支持签名校验，请改用「自定义关键词」安全设置。")
     return False
 
 
@@ -943,6 +953,7 @@ def _new_model_message(cands: List[Dict[str, Any]], snapshot_date: str) -> str:
             f" · {c.get('created') or '?'} 上架 · {price}"
         )
     lines.append("→ 待人工确认后登记 config/new_models.yml 并补官网抓取/白名单")
+    lines.append(_keyword_footer())
     return "\n".join(lines)
 
 
@@ -967,7 +978,7 @@ def notify_new_models(res: Dict[str, Any], snapshot_date: str) -> bool:
 
 def _auto_registered_message(registered: List[Dict[str, Any]], snapshot_date: str) -> str:
     """自动登记回执 → 纯文本消息（登记已完成，次日进价格表）。"""
-    lines = [f"✅ 新旗舰自动登记 {snapshot_date}（{len(registered)} 个，次日入价格表）"]
+    lines = [f"✅ 官网新模型自动登记 {snapshot_date}（{len(registered)} 个）"]
     for c in registered:
         inp = c.get("input_usd_per_m")
         out = c.get("output_usd_per_m")
@@ -976,7 +987,8 @@ def _auto_registered_message(registered: List[Dict[str, Any]], snapshot_date: st
             f"• {c.get('name')}（{c.get('id')}）· {c.get('family') or c.get('vendor')}"
             f" · {c.get('created') or '?'} 上架 · {price}"
         )
-    lines.append("取 OpenRouter API 真价，官网价待人工确认；详情见站点与 REPORT.md")
+    lines.append("已按官网实时价写入卡片目录并生效；详情见站点与 REPORT.md")
+    lines.append(_keyword_footer())
     return "\n".join(lines)
 
 
@@ -1000,9 +1012,10 @@ def _promo_alerts_message(alerts: List[Dict[str, Any]], snapshot_date: str) -> s
         lines = [f"⏰ 官方优惠期到期提醒 {snapshot_date}（{len(alerts)} 个模型需调价）"]
         lines.extend(promo_watch.format_lines(alerts))
         lines.append("以上为官网小字标明的促销截止日，请在生效日前核对并调整价格")
+        lines.append(_keyword_footer())
         return "\n".join(lines)
     except Exception:
-        return f"⏰ 官方优惠期到期提醒 {snapshot_date}：{len(alerts)} 个模型需调价"
+        return f"⏰ 官方优惠期到期提醒 {snapshot_date}：{len(alerts)} 个模型需调价\n{_keyword_footer()}"
 
 
 def notify_promo_alerts(alerts: List[Dict[str, Any]], snapshot_date: str) -> bool:
