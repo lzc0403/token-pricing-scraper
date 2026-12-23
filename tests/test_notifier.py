@@ -477,8 +477,10 @@ def test_official_price_changes_sends_official_only(monkeypatch):
     assert len(sent) == 1
     payload = sent[0]
     assert payload["msg_type"] == "interactive"
+    assert payload["card"]["header"]["template"] == "orange"
     assert payload["card"]["header"]["title"]["content"] == "🔔 官网价格变动（2 款）"
     raw = json.dumps(payload, ensure_ascii=False)
+    assert "调整前" in raw and "调整后" in raw
     assert "GPT-5.5" in raw and "Claude Opus 5.6" in raw
     assert "$10" in raw and "$8" in raw and "$22" in raw
     assert "OpenRouter" not in raw and "openrouter" not in raw
@@ -504,10 +506,11 @@ def test_official_new_models_dedup_and_tiers(monkeypatch):
     assert len(sent) == 1
     card = sent[0]["card"]
     assert sent[0]["msg_type"] == "interactive"
+    assert card["header"]["template"] == "green"
     assert card["header"]["title"]["content"] == "🆕 官网新模型上新（2 个）"
     raw = json.dumps(card, ensure_ascii=False)
     assert "GPT-6.3 Astra" in raw and "DeepSeek-V5" in raw
-    assert "短文本 · ≤272K：输入 **$8** / 输出 **$40**" in raw
+    assert "短文本 · ≤272K" in raw and "输入 **$8** · 输出 **$40**" in raw
     assert raw.count("GPT-6.3 Astra") == 1
     assert "官网价格" in raw
 

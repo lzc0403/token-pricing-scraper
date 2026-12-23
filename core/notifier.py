@@ -55,6 +55,8 @@ SOURCE_LABELS = {
     "openrouter": "OpenRouter",
     "atlascloud": "AtlasCloud",
     "modelmesh": "胜算云",
+    "model_garden": "Google Cloud 模型广场",
+    "model_garden_partner": "Google Cloud 模型广场合作模型",
 }
 
 # 官方调价预警区块用的字段中文全称（区分缓存命中/写入两种计费动作）
@@ -1103,13 +1105,57 @@ def build_promo_card(
     return _build_simple_card(template, title, elements)
 
 
+_OFFICIAL_PAGE_URL = {
+    "openai": "https://developers.openai.com/zh-Hans/api/docs/pricing",
+    "anthropic": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "gemini": "https://ai.google.dev/gemini-api/docs/pricing",
+    "google": "https://ai.google.dev/gemini-api/docs/pricing",
+    "grok": "https://docs.x.ai/overview",
+    "deepseek": "https://api-docs.deepseek.com/quick_start/pricing",
+    "deepseek_us": "https://api-docs.deepseek.com/quick_start/pricing",
+    "bigmodel": "https://bigmodel.cn/pricing",
+    "zai": "https://docs.z.ai/guides/overview/pricing",
+    "kimi": "https://platform.moonshot.cn/docs/pricing/chat",
+    "minimax": "https://platform.minimaxi.com/document/Price",
+}
+
+
+def _official_url(src: str, fallback: str = SITE_URL) -> str:
+    return _OFFICIAL_PAGE_URL.get(str(src or "").strip(), fallback)
+
+
+def _grey_panel(left_lines: List[str], right_lines: List[str]) -> Dict[str, Any]:
+    """C 版标志性灰底双栏面板。"""
+    return {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "background_style": "grey",
+        "columns": [
+            _md_weight_col("\n".join(left_lines), 50),
+            _md_weight_col("\n".join(right_lines), 50),
+        ],
+    }
+
+
+def _model_head_div(title: str, tag: str, url: str, link_text: str) -> Dict[str, Any]:
+    return {
+        "tag": "div",
+        "text": {
+            "tag": "lark_md",
+            "content": f"**{title}**　<font color='grey'>{tag} · </font>[{link_text} ↗]({url})",
+        },
+    }
+
+
 def build_official_changes_card(
     deltas: List[Dict[str, Any]], snapshot_date: str, keyword: Optional[str] = None
 ) -> Dict[str, Any]:
-    """官网原厂价格变动卡片（仅官网源，云转售/渠道已过滤）。"""
+    """官网原厂价格变动卡片（C 版统一风格，橙色头部：左调整前 / 右调整后）。"""
     kw = keyword if keyword else os.environ.get("PRICE_KEYWORD", "官网价格")
-    grouped: Dict[Tuple[str, str, str], List[Dict[str, Any]]] = {}
-    order: List[Tuple[str, str, str]] = []
+    # 按模型分组，再按档位分子面板，避免同一模型多档拆成多块重复模型名
+    by_model: Dict[Tuple[str, str], Dict[str, List[Dict[str, Any]]]] = {}
+    model_src: Dict[str, str] = {}
+    model_order: List[Tuple[str, str]] = []
     for d in deltas:
         canon = str(d.get("canonical") or "")
         src = str(d.get("source") or "")
@@ -1117,53 +1163,92 @@ def build_official_changes_card(
         old_v, new_v = d.get("old"), d.get("new")
         if not is_official_source(canon, src) or field not in _PRICE_FIELD_CN:
             continue
-        if old_v is None or new_v is None or old_v == new_v:
+        if not isinstance(old_v, (int, float)) or not isinstance(new_v, (int, float)) or old_v == new_v:
             continue
         cond = str(d.get("condition") or "").strip()
-        key = (canon, SOURCE_LABELS.get(src, src), cond)
-        if key not in grouped:
-            grouped[key] = []
-            order.append(key)
-        grouped[key].append(
+        mkey = (canon, src)
+        if mkey not in by_model:
+            by_model[mkey] = {}
+            model_src[canon] = src
+            model_order.append(mkey)
+        by_model[mkey].setdefault(cond, []).append(
             {
-                "field_cn": _PRICE_FIELD_CN[field],
-                "old": old_v,
-                "new": new_v,
+                "label": _PRICE_FIELD_CN.get(field, field),
+                "old": float(old_v),
+                "new": float(new_v),
                 "pct": _pct(old_v, new_v),
-                "cur": str(d.get("currency") or "USD"),
+                "cur": str(d.get("currency") or "USD").upper(),
             }
         )
-    model_keys = {(k[0], k[1]) for k in order}
-    item_count = sum(len(v) for v in grouped.values())
+
+    n_models = len(model_order)
+    item_count = sum(len(items) for k in model_order for items in by_model[k].values())
     elements: List[Dict[str, Any]] = [
         {
             "tag": "div",
             "text": {
                 "tag": "lark_md",
                 "content": (
-                    f"本次共 **{len(model_keys)}** 款官网原厂模型调价（{item_count} 项），"
-                    "仅含厂商官网价，不含渠道及云转售价。"
+                    f"本次共 **{n_models}** 款官网原厂模型调价（{item_count} 项）。"
+                    "左列为调整前价格，右列为调整后价格（涨幅红 / 跌幅绿）。"
                 ),
             },
         }
     ]
-    for canon, src_lbl, cond in order:
-        items = grouped[(canon, src_lbl, cond)]
-        sign = _CUR_SIGN.get(items[0]["cur"].upper(), "$")
-        cond_txt = f" · {cond}" if cond and cond != "default" else ""
+    for canon, src in model_order:
+        conds = by_model[(canon, src)]
+        src_lbl = SOURCE_LABELS.get(src, src)
         elements.append({"tag": "hr"})
         elements.append(
-            {
-                "tag": "div",
-                "text": {
-                    "tag": "lark_md",
-                    "content": f"**{canon}**　<font color='grey'>{src_lbl}{cond_txt}</font>",
-                },
-            }
+            _model_head_div(canon, src_lbl, _official_url(src), "核对官网")
         )
-        elements.extend(_price_change_md_rows(items, sign))
-    elements.extend(_card_footer(f"{snapshot_date} · {kw} · 详情见站点完整对比"))
-    return _build_simple_card("blue", f"🔔 官网价格变动（{len(model_keys)} 款）", elements)
+        for cond, items in conds.items():
+            cond_txt = cond if cond and cond != "default" else "标准档"
+            sign = _CUR_SIGN.get(items[0]["cur"], "$")
+            if cond_txt != "标准档" or len(conds) > 1:
+                elements.append(
+                    {
+                        "tag": "div",
+                        "text": {
+                            "tag": "lark_md",
+                            "content": f"<font color='grey'>档位：{cond_txt}（{items[0]['cur']} / 百万 tokens）</font>",
+                        },
+                    }
+                )
+            left_lines = ["<font color='grey'>调整前</font>"]
+            right_lines = ["<font color='grey'>调整后</font>"]
+            for f in items:
+                left_lines.append(f"{f['label']}　{sign}{f['old']:g}")
+                pct = f.get("pct")
+                color = "red" if (pct or 0) > 0 else "green"
+                pct_s = f"{pct:+.0f}%" if isinstance(pct, (int, float)) else ""
+                pct_seg = f"（{pct_s}）" if pct_s else ""
+                right_lines.append(
+                    f"{f['label']}　<font color='{color}'>**{sign}{f['new']:g}{pct_seg}**</font>"
+                )
+            elements.append(_grey_panel(left_lines, right_lines))
+    elements.extend(_card_footer(f"{snapshot_date} · {kw}变动 · 仅含厂商官网价，不含渠道与云平台转售价"))
+    return _build_simple_card("orange", f"🔔 官网价格变动（{n_models} 款）", elements)
+
+
+def _load_prices_lookup() -> Dict[str, List[Dict[str, Any]]]:
+    """尽力读取当前官网价格快照，给 official_changes 新上架条目补齐价格面板数据。"""
+    repo_data = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "prices.json")
+    for path in ("data/prices.json", repo_data):
+        if not os.path.exists(path):
+            continue
+        try:
+            with open(path, encoding="utf-8") as f:
+                raw = json.load(f)
+            rows = raw if isinstance(raw, list) else (raw.get("records") or raw.get("prices") or [])
+            lookup: Dict[str, List[Dict[str, Any]]] = {}
+            for r in rows:
+                if isinstance(r, dict) and r.get("canonical"):
+                    lookup.setdefault(str(r["canonical"]), []).append(r)
+            return lookup
+        except (OSError, ValueError):
+            continue
+    return {}
 
 
 def build_new_models_card(
@@ -1171,60 +1256,82 @@ def build_new_models_card(
     extra: List[Dict[str, Any]],
     snapshot_date: str,
     keyword: Optional[str] = None,
+    price_lookup: Optional[Dict[str, List[Dict[str, Any]]]] = None,
 ) -> Dict[str, Any]:
-    """官网新模型上新卡片。"""
+    """官网新模型上新卡片（C 版统一风格，绿色头部：左档位 / 右官网定价）。"""
     kw = keyword if keyword else os.environ.get("PRICE_KEYWORD", "官网价格")
+    if price_lookup is None:
+        price_lookup = _load_prices_lookup()
     seen: set[str] = set()
-    elements: List[Dict[str, Any]] = []
+    # 统一收集模型块：(name, src_id, src_label, [(档位, 价格markdown), ...] 或 None)
+    blocks: List[Tuple[str, str, str, Optional[List[Tuple[str, str]]]]] = []
+
+    def _mk_price(inp_v: Any, out_v: Any, cur: str = "USD") -> str:
+        sym = _CUR_SIGN.get(str(cur or "USD").upper(), "$")
+        inp_s = f"{sym}{inp_v:g}" if isinstance(inp_v, (int, float)) else "—"
+        out_s = f"{sym}{out_v:g}" if isinstance(out_v, (int, float)) else "—"
+        return f"输入 **{inp_s}** · 输出 **{out_s}**"
+
     for c in registered:
         name = str(c.get("canonical") or c.get("name") or c.get("id") or "")
         if not name or name in seen:
             continue
         seen.add(name)
-        src_lbl = SOURCE_LABELS.get(
-            str(c.get("official_source") or c.get("source") or ""), "厂商官网"
-        )
-        lines = [f"**{name}**　<font color='grey'>{src_lbl}</font>"]
-        tiers = c.get("tiers") if isinstance(c.get("tiers"), list) else []
-        if tiers:
-            for t in tiers:
-                cond = str(t.get("condition") or "default")
-                cond_lbl = cond if cond and cond != "default" else "标准档"
-                seg = (
-                    f"{cond_lbl}：输入 **{_fmt_money(t.get('input_price'), 'USD')}** / "
-                    f"输出 **{_fmt_money(t.get('output_price'), 'USD')}**"
-                )
-                extras = []
-                if isinstance(t.get("cache_hit"), (int, float)):
-                    extras.append(f"缓存命中 {_fmt_money(t['cache_hit'], 'USD')}")
-                if isinstance(t.get("cache_write"), (int, float)):
-                    extras.append(f"写入 {_fmt_money(t['cache_write'], 'USD')}")
-                if extras:
-                    seg += "（" + "，".join(extras) + "）"
-                lines.append(seg)
-        else:
-            inp_raw, out_raw = c.get("input_usd_per_m"), c.get("output_usd_per_m")
-            if inp_raw is not None and out_raw is not None:
-                lines.append(
-                    f"标准档：输入 **{_fmt_money(inp_raw, 'USD')}** / "
-                    f"输出 **{_fmt_money(out_raw, 'USD')}**"
-                )
-        if elements:
-            elements.append({"tag": "hr"})
-        elements.append({"tag": "div", "text": {"tag": "lark_md", "content": "\n".join(lines)}})
+        src = str(c.get("official_source") or c.get("source") or "")
+        src_lbl = SOURCE_LABELS.get(src, "厂商官网")
+        t_obj = c.get("tiers")
+        raw_tiers: List[Any] = t_obj if isinstance(t_obj, list) else []
+        tiers: List[Tuple[str, str]] = []
+        for t in raw_tiers:
+            cond = str(t.get("condition") or "default")
+            cond_lbl = cond if cond and cond != "default" else "标准档"
+            tiers.append((cond_lbl, _mk_price(t.get("input_price"), t.get("output_price"), "USD")))
+        if not tiers and c.get("input_usd_per_m") is not None and c.get("output_usd_per_m") is not None:
+            tiers.append(("标准档", _mk_price(c.get("input_usd_per_m"), c.get("output_usd_per_m"), "USD")))
+        blocks.append((name, src, src_lbl, tiers or None))
 
-    extra_lines: List[str] = []
     for e in extra:
         name = str(e.get("canonical") or "")
         if not name or name in seen:
             continue
         seen.add(name)
-        src_lbl = str(e.get("source_label") or SOURCE_LABELS.get(str(e.get("source") or ""), "厂商官网"))
-        extra_lines.append(f"**{name}**　<font color='grey'>{src_lbl}</font>")
-    if extra_lines:
-        if elements:
-            elements.append({"tag": "hr"})
-        elements.append({"tag": "div", "text": {"tag": "lark_md", "content": "\n".join(extra_lines)}})
+        src = str(e.get("source") or "")
+        src_lbl = str(e.get("source_label") or SOURCE_LABELS.get(src, "厂商官网"))
+        uniq: List[Tuple[str, str]] = []
+        seen_cond: set[str] = set()
+        for r in price_lookup.get(name, []):
+            if src and str(r.get("source") or "") != src:
+                continue
+            cond = str(r.get("condition") or "标准档")
+            cond_lbl = cond if cond != "default" else "标准档"
+            if cond_lbl in seen_cond:
+                continue
+            seen_cond.add(cond_lbl)
+            uniq.append((cond_lbl, _mk_price(r.get("input"), r.get("output"), str(r.get("currency") or "USD"))))
+        blocks.append((name, src, src_lbl, uniq or None))
+
+    elements: List[Dict[str, Any]] = [
+        {
+            "tag": "div",
+            "text": {
+                "tag": "lark_md",
+                "content": f"本次发现 **{len(seen)}** 个厂商官网新上架型号，价格单位：每百万 tokens（币种按符号区分）。",
+            },
+        }
+    ]
+    for name, src, src_lbl, block_tiers in blocks:
+        elements.append({"tag": "hr"})
+        elements.append(_model_head_div(name, src_lbl, _official_url(src), "查看官网"))
+        left_lines = ["<font color='grey'>计费档位</font>"]
+        right_lines = ["<font color='grey'>官网定价</font>"]
+        if block_tiers:
+            for cond_lbl, price_md in block_tiers:
+                left_lines.append(cond_lbl)
+                right_lines.append(price_md)
+        else:
+            left_lines.append("标准档")
+            right_lines.append("<font color='grey'>已上架官网价格表，点上方链接查看报价</font>")
+        elements.append(_grey_panel(left_lines, right_lines))
 
     elements.extend(
         _card_footer(f"{snapshot_date} · {kw}上新 · 均为厂商官网新上架型号，不含渠道新货")
