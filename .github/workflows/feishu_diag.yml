@@ -1,0 +1,42 @@
+name: Feishu webhook diagnostic (temp)
+on:
+  workflow_dispatch:
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe FEISHU_WEBHOOK_URL
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+
+          url = os.environ.get("FEISHU_WEBHOOK_URL") or ""
+          print("url configured:", bool(url), "len:", len(url), "prefix_ok:", url.startswith("https://open.feishu.cn/") or url.startswith("https://open.larksuite.com/"))
+          if not url:
+              raise SystemExit(0)
+
+          payload = {
+              "msg_type": "text",
+              "content": {
+                  "text": "✅ Token 价格机器人自检（官网价格 / 定价）：如果你看到这条消息，说明原来的飞书机器人仍然正常在线，群和权限都没问题。"
+              },
+          }
+          req = urllib.request.Request(
+              url,
+              data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+              headers={"Content-Type": "application/json"},
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=15) as resp:
+                  print("HTTP_STATUS:", resp.status)
+                  print("RESP_BODY:", resp.read().decode("utf-8", "replace"))
+          except urllib.error.HTTPError as e:
+              print("HTTP_ERROR_STATUS:", e.code)
+              print("HTTP_ERROR_BODY:", e.read().decode("utf-8", "replace"))
+          except Exception as e:
+              print("EXCEPTION:", type(e).__name__, str(e))
+          PY
