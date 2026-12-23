@@ -34,14 +34,62 @@ def _candidate(mid: str, name: str, provider: str, family: str, region: str,
     }
 
 
+# CI 自动登记会改写真实 config/ 并推回仓库；fixture 按 auto_register 写入的专属标记剥离这些自动项，
+# 使测试始终在「干净基线」上运行，不随线上目录增长而失败（保留 GPT-5.5 等手工存量项用于对照）。
+
+
+def _strip_list_blocks(text: str, item_prefix: str, should_drop) -> str:
+    """剔除 YAML 列表中匹配的顶层 item 文本块（不触碰其余行的缩进与格式）。"""
+    lines = text.splitlines(keepends=True)
+    indent = len(item_prefix) - len(item_prefix.lstrip())
+    out: list[str] = []
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith(item_prefix):
+            j = i + 1
+            while j < len(lines):
+                nxt = lines[j]
+                nxt_stripped = nxt.strip()
+                nxt_indent = len(nxt) - len(nxt.lstrip())
+                if nxt_stripped and (nxt.startswith(item_prefix) or nxt_indent < indent):
+                    break
+                # 空行归属前一个块（跳过它以免残留多余空行），非空行且缩进更浅也结束
+                j += 1
+            block = "".join(lines[i:j])
+            if not should_drop(block):
+                out.append(block)
+            i = j
+        else:
+            out.append(line)
+            i += 1
+    return "".join(out)
+
+
 @pytest.fixture
 def sandbox(tmp_path: Path):
     cfg = tmp_path / "config"
     data = tmp_path / "data"
     cfg.mkdir()
     data.mkdir()
+    nm_doc = yaml.safe_load((ROOT / "config" / "new_models.yml").read_text(encoding="utf-8")) or {}
+    auto_canons = {m["canonical"] for m in (nm_doc.get("models") or []) if m.get("auto_registered") and m.get("canonical")}
+
+    def _has_canon(b: str) -> bool:
+        return any(line.strip() in {f"- canonical: {c}" for c in auto_canons} for line in b.splitlines())
+
     for name in CONFIG_FILES:
-        shutil.copyfile(ROOT / "config" / name, cfg / name)
+        raw = (ROOT / "config" / name).read_text(encoding="utf-8")
+        if name == "mainstream_models.yml":
+            raw = _strip_list_blocks(raw, "      - canonical: ", _has_canon)
+        elif name == "new_models.yml":
+            raw = _strip_list_blocks(raw, "  - canonical: ", _has_canon)
+        elif name == "openrouter.yml":
+            raw = _strip_list_blocks(
+                raw, "  - id: ",
+                lambda b: any(line.strip() in {f"model: {c}" for c in auto_canons} for line in b.splitlines()),
+            )
+        (cfg / name).write_text(raw, encoding="utf-8")
     cands = [
         _candidate("openai/gpt-6.2-cyber", "GPT-6.2 Cyber", "openai", "OpenAI", "overseas", 40.0, 200.0),
         _candidate("anthropic/claude-mythos-5", "Claude Mythos 5", "anthropic", "Anthropic", "overseas", 10.0, 50.0),
