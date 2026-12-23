@@ -16,6 +16,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import urllib.error
 import urllib.request
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -816,6 +817,12 @@ def _post(url: str, data: bytes) -> Tuple[bool, str]:
         with urllib.request.urlopen(req, timeout=10) as resp:
             body = resp.read().decode("utf-8", "ignore")
         return True, body
+    except urllib.error.HTTPError as exc:
+        # 飞书机器人被拒（如 19007 Bot Not Enabled / 19021 加签失败）常返回 HTTP 400，
+        # 响应体里才有真实错误码，必须读出，不能被异常信息掩盖。
+        body = exc.read().decode("utf-8", "replace")
+        logger.warning("webhook 返回 HTTP %s：%s", exc.code, body[:300])
+        return False, body
     except Exception as exc:  # 网络/格式异常不应中断抓取主流程
         logger.warning("webhook 推送失败：%s", exc)
         return False, str(exc)
@@ -843,6 +850,11 @@ def _send_feishu(msg: str, url: str) -> bool:
         )
     elif "19021" in compact:
         logger.warning("飞书返回 19021 = 加签校验失败：代码不支持签名校验，请改用「自定义关键词」安全设置。")
+    elif "19007" in compact:
+        logger.warning(
+            "飞书返回 19007 Bot Not Enabled = 机器人已被停用/移出群聊，或企业管理员禁用了自定义机器人。"
+            "请到对应群【设置-群机器人】重新启用（或重新添加自定义机器人），必要时更新 GitHub Secret FEISHU_WEBHOOK_URL。"
+        )
     return False
 
 
