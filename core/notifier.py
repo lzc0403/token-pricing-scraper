@@ -835,7 +835,10 @@ def _keyword_footer() -> str:
 
 
 def _send_feishu(msg: str, url: str) -> bool:
-    """飞书发送纯文本（msg_type=text）。所有非 0 返回均打印原始响应，禁止静默失败。"""
+    """飞书发送纯文本（msg_type=text）。自动补齐关键词，所有非 0 返回打印原始响应。"""
+    kw = os.environ.get("PRICE_KEYWORD", "官网价格")
+    if kw and kw not in msg:
+        msg = f"{msg}\n{_keyword_footer()}"
     ok, body = _post(url, json.dumps(_payload(msg, "feishu")).encode("utf-8"))
     compact = body.replace(" ", "")
     if ok and ('"code":0' in compact or '"StatusCode":0' in compact):
