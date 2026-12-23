@@ -1031,7 +1031,9 @@ def build_promo_card(
             )
             fields = a.get("fields") or []
             if fields:
-                elements.extend(_price_change_md_rows(fields, "$"))
+                elements.extend(
+                    _price_change_md_rows(fields, "$", old_key="current", new_key="after")
+                )
     elements.extend(
         _card_footer(
             f"{snapshot_date} · {kw}提醒：单位 USD / 百万 tokens（缓存存储为每小时），以官网小字为准"

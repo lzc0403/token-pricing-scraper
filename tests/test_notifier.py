@@ -532,6 +532,8 @@ def test_promo_card_style_and_keyword(monkeypatch):
     assert card["card"]["header"]["template"] == "orange"
     raw = json.dumps(notifier._ensure_card_keyword(card), ensure_ascii=False)
     assert "**Gemini 3.6 Flash**" in raw
+    assert "$0.75" in raw and "$1.5" in raw and "$0.5" in raw and "$1" in raw
+    assert "— → —" not in raw
     assert "Model Garden" not in raw and "Google 官方价" in raw
     assert "缓存存储/时" in raw
     assert "官网价格" in raw and "[关键词：" not in raw
