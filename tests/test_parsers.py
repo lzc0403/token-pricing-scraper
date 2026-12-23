@@ -656,3 +656,153 @@ def test_grok_official_dual_tier():
     assert longr["output"] == 12.0
     # 官网无缓存写入价字段
     assert all(r.get("cache_write") is None for r in recs)
+
+
+def test_anthropic_official_two_level_header():
+    """Anthropic 官网改版后：两级表头 + 描述贴型号 + rowspan 双档取基准档。"""
+    html = """
+    <table>
+      <tr><th>Model</th><th>Base tokens</th><th>Prompt caching</th></tr>
+      <tr><th>Name</th><th>Input</th><th>Output</th><th>5m writes</th>
+          <th>1h writes</th><th>Hits and refreshes</th></tr>
+      <tr data-featured=""><td><a href="/docs/en/models/opus-5-6/overview">Claude Opus 5.6</a>
+          <span>For long-running agentic coding and knowledge work</span></td>
+          <td>$4 / MTok</td><td>$20 / MTok</td><td>$5 / MTok</td><td>$8 / MTok</td><td>$0.20 / MTok</td></tr>
+      <tr data-featured=""><td><a>Claude Sonnet 5.6</a><span>The best combination</span></td>
+          <td>$2 / MTok</td><td>$10 / MTok</td><td>$2.50 / MTok</td><td>$4 / MTok</td><td>$0.10 / MTok</td></tr>
+      <tr><td rowspan="2"><a>Claude Haiku 5.5</a><span>For high-volume tasks</span></td>
+          <td>$0.10 / MTokfor prompts up to 100,000 tokens</td><td>$0.50 / MTok</td>
+          <td>$0.125 / MTok</td><td>$0.20 / MTok</td><td>$0.01 / MTok</td></tr>
+      <tr><td>$0.50 / MTokfor prompts over 100,000 tokens</td><td>$2.50 / MTok</td>
+          <td>$0.625 / MTok</td><td>$1 / MTok</td><td>$0.05 / MTok</td></tr>
+      <tr><td>Claude Opus 4.1\ue0f0</td><td>$15 / MTok</td><td>$75 / MTok</td>
+          <td>$18.75 / MTok</td><td>$30 / MTok</td><td>$1.50 / MTok</td></tr>
+      <tr><td>Claude Mythos 5.2\ue0a1</td><td>$8 / MTok</td><td>$40 / MTok</td>
+          <td>$10 / MTok</td><td>$16 / MTok</td><td>$0.20 / MTok</td></tr>
+    </table>
+    """
+    from scrapers.anthropic import AnthropicScraper
+
+    src = SOURCES["anthropic"]
+    recs = AnthropicScraper(src).parse(html)
+    assert [r["model_raw"] for r in recs] == [
+        "Claude Opus 5.6", "Claude Sonnet 5.6", "Claude Haiku 5.5",
+    ]
+    opus = recs[0]
+    assert (opus["input"], opus["output"], opus["cache_write"], opus["cache_hit"]) == (4.0, 20.0, 5.0, 0.2)
+    assert opus["openrouter_id"] == "anthropic/claude-opus-5.6"
+    assert opus["official_featured"] is True
+    sonnet = recs[1]
+    assert (sonnet["input"], sonnet["output"], sonnet["cache_write"], sonnet["cache_hit"]) == (2.0, 10.0, 2.5, 0.1)
+    haiku = recs[2]
+    # 多档位单元格取基准档 prices[0]
+    assert (haiku["input"], haiku["output"], haiku["cache_write"], haiku["cache_hit"]) == (0.1, 0.5, 0.125, 0.01)
+
+
+def test_gemini_markdown_layout_and_promo_metadata():
+    """Gemini 官网改版（无 h2/h3，Markdown 标题）+ 促销截止日与调后价。"""
+    html = """
+    ## Gemini 3.8 Flash {#gemini-3.8-flash}
+    *[`gemini-3.8-flash`](/docs/models/gemini-3.8-flash)*
+    Standard
+    <table>
+      <tr><th>Feature</th><th>Free Tier</th><th>Paid Tier, per 1M tokens in USD</th></tr>
+      <tr><td>Input price</td><td>Free of charge</td>
+          <td>$0.75 through December 31, 2026. $1.50 starting January 1, 2027.</td></tr>
+      <tr><td>Output price (including thinking tokens)</td><td>Free of charge</td>
+          <td>$3.75 through December 31, 2026. $7.50 starting January 1, 2027.</td></tr>
+      <tr><td>Context caching price</td><td>Free of charge</td>
+          <td>$0.075 through December 31, 2026. $0.15 starting January 1, 2027.
+              $0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
+              $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.</td></tr>
+    </table>
+    ## Gemini 3.8 Flash TTS {#gemini-3.8-flash-tts}
+    <table><tr><td>Input price</td><td>Free</td><td>$0.10</td></tr></table>
+    """
+    from scrapers.gemini import GeminiScraper
+
+    recs = GeminiScraper(SOURCES["gemini"]).parse(html)
+    assert len(recs) == 1
+    r = recs[0]
+    assert (r["model_raw"], r["input"], r["output"], r["cache_hit"], r["cache_storage"]) == (
+        "Gemini 3.8 Flash", 0.75, 3.75, 0.075, 0.5,
+    )
+    assert r["promo_until"] == "2026-12-31"
+    assert r["promo_after"] == {
+        "input": 1.5, "output": 7.5, "cache_hit": 0.15, "cache_storage": 1.0,
+    }
+
+
+def test_openai_deprecated_label_dict():
+    """OpenAI 官网把 deprecated 行模型名包成 dict，需解出 label 不崩溃。"""
+    from scrapers.openai import OpenaiScraper
+
+    rows = [1, [[1, [[0, {"label": [0, "gpt-4o"], "deprecated": [0, True]}],
+                     [0, 2.5], [0, 1.25], [0, 10]]]]]
+    items = OpenaiScraper._parse_rows_value(rows)
+    assert items == [("gpt-4o", [2.5, 1.25, 10.0])]
+
+
+def test_openai_zh_short_long_context_tiers():
+    """zh-Hans 官网页：Standard 11 列长短上下文分档 + deprecated/mini 过滤 + GPT-4o 保留。"""
+    import json as _json
+
+    from scrapers.openai import OpenaiScraper
+
+    props_standard = {
+        "tier": [0, "standard"],
+        "rows": [1, [
+            [1, [[0, "gpt-6.3-astra"], [0, 8], [0, 0.4], [0, 10], [0, 40]]],
+            [1, [[0, "gpt-5.5 (<272K 上下文长度)"], [0, 5], [0, 0.5], [0, "-"], [0, 30]]],
+            [1, [[0, "gpt-5.4-mini"], [0, 0.75], [0, 0.075], [0, 4.5]]],
+            [1, [[0, {"label": [0, "gpt-5.1"], "deprecated": [0, True]}], [0, 1.25], [0, 0.125], [0, 10]]],
+            [1, [[0, {"label": [0, "gpt-4o"], "deprecated": [0, True]}], [0, 2.5], [0, 1.25], [0, 10]]],
+        ]],
+    }
+    props_fast = {
+        "tier": [0, "fast"],
+        "rows": [1, [
+            [1, [[0, "gpt-6.3-astra"], [0, 16], [0, 0.8], [0, 20], [0, 80]]],
+        ]],
+    }
+    md = (
+        "# 定价\n\n### Standard pricing data\n\n"
+        "| 模型 | 短上下文输入 | 短上下文输出 | 短上下文已缓存输入 | 短上下文缓存写入（30 分钟） | 短上下文缓存写入（12 小时） | 长上下文输入 | 长上下文输出 | 长上下文已缓存输入 | 长上下文缓存写入（30 分钟） | 长上下文缓存写入（12 小时） |\n"
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n"
+        "| gpt-6.3-astra | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 | $16.00 | $60.00 | $0.80 | $20.00 | $40.00 |\n"
+        "| gpt-5.5 (<272K 上下文长度) | $5.00 | $30.00 | $0.50 | - | - | $10.00 | $45.00 | $1.00 | - | - |\n\n"
+        "| 模型 | 输入 | 输出 | 缓存输入 |\n| --- | --- | --- | --- |\n"
+        "| gpt-5.1 | $1.25 | $10.00 | $0.125 |\n"
+        "| gpt-4o | $2.50 | $10.00 | $1.25 |\n\n"
+        "### Fast pricing data\n\n"
+        "| 模型 | 输入 | 输出 | 缓存输入 |\n| --- | --- | --- | --- |\n"
+        "| gpt-6.3-astra | $16.00 | $80.00 | $0.80 |\n"
+    )
+    html = (
+        f'<astro-island component-export="TextTokenPricingTables" props=\'{_json.dumps(props_standard)}\'></astro-island>'
+        f'<astro-island component-export="TextTokenPricingTables" props=\'{_json.dumps(props_fast)}\'></astro-island>'
+        f'<script type="application/json" data-localized-copy>{_json.dumps(md)}</script>'
+    )
+    s = OpenaiScraper({"id": "openai", "parser": "openai", "currency": "USD", "url": "https://developers.openai.com/zh-Hans/api/docs/pricing"})
+    rs = s.parse(html)
+    by_key = {(r["canonical"], r["condition"]): r for r in rs}
+    canons = {r["canonical"] for r in rs}
+
+    # 新型号 GPT-6.3 Astra 短/长双档 + 缓存命中 + 30m 缓存写入，不受 fast 档干扰
+    assert by_key[("GPT-6.3 Astra", "短文本 · ≤272K")]["input"] == 8.0
+    assert by_key[("GPT-6.3 Astra", "短文本 · ≤272K")]["output"] == 40.0
+    assert by_key[("GPT-6.3 Astra", "短文本 · ≤272K")]["cache_write"] == 10.0
+    long_r = by_key[("GPT-6.3 Astra", "长文本 · >272K")]
+    assert (long_r["input"], long_r["output"], long_r["cache_hit"], long_r["cache_write"]) == (16.0, 60.0, 0.8, 20.0)
+
+    # 中文 (<272K 上下文长度) 后缀剥离
+    assert by_key[("GPT-5.5", "长文本 · >272K")]["model_raw"] == "gpt-5.5"
+    assert by_key[("GPT-5.5", "长文本 · >272K")]["output"] == 45.0
+
+    # 过滤规则：deprecated 的 5.1 剔除，mini 剔除，GPT-4o 保留且不进卡片目录登记
+    assert "GPT-5.1" not in canons
+    assert "GPT-5.4 Mini" not in canons
+    assert "GPT-4o" in canons
+    r4o = by_key[("GPT-4o", "default")]
+    assert (r4o["input"], r4o["output"], r4o["cache_hit"]) == (2.5, 10.0, 1.25)
+    assert r4o["official_featured"] is False

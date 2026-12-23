@@ -117,7 +117,7 @@ def main(argv: List[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true",
                         help="照常抓取并写 data/，仅额外打印摘要（不写 $GITHUB_OUTPUT）")
     parser.add_argument("--verify-only", action="store_true",
-                        help="纯只读验证：不抓取、不写 data/，仅对磁盘现有 data/ 跑审计门禁 + OpenRouter 二次验证")
+                        help="纯只读验证：不抓取、不写 data/，仅对磁盘现有 data/ 跑审计门禁")
     args = parser.parse_args(argv)
 
     # ⛔ 纯只读验证入口：供本机 cron / 巡检使用，避免与本机抓取 write data/ 造成云端竞争。
@@ -126,7 +126,9 @@ def main(argv: List[str] | None = None) -> int:
         return _verify_existing(DATA_DIR)
 
     print("== 读取配置 ==")
-    sources = _load_yaml(os.path.join(CONFIG_DIR, "sources.yml")) or []
+    all_sources = _load_yaml(os.path.join(CONFIG_DIR, "sources.yml")) or []
+    # enabled:false 的源（如 openrouter/modelmesh 渠道源）不抓取，也不计入抓取状态
+    sources = [s for s in all_sources if s.get("enabled", True)]
     models_cfg = _load_yaml(os.path.join(CONFIG_DIR, "models.yml")) or {"models": []}
     logger.info("源数量: %d，目标模型: %d", len(sources), len(models_cfg.get("models", [])))
 
@@ -137,32 +139,93 @@ def main(argv: List[str] | None = None) -> int:
     currency.enrich(records)
 
     # OpenRouter / 海外厂商官网白名单模型强制 canonical（热门主力即使不在 models.yml 也要进页面）
-    # 海外官网源（openai/anthropic/gemini/grok）的记录自带 openrouter_id，复用同一白名单映射。
-    _WHITELIST_SOURCES = ("openrouter", "openai", "anthropic", "gemini", "grok")
+    # 海外官网源（openai/anthropic/gemini/grok）与云官方托管源（Azure / Model Garden）的记录自带
+    # openrouter_id 或 canonical，复用同一白名单映射对齐 canonical 做跨平台比价。
+    _WHITELIST_SOURCES = (
+        "openrouter", "openai", "anthropic", "gemini", "grok",
+        "azure_openai", "model_garden", "model_garden_partner",
+    )
+
+    def _apply_whitelist_canonical() -> None:
+        try:
+            or_rules = _load_yaml(os.path.join(CONFIG_DIR, "openrouter.yml")) or {}
+            id_to_canon = {
+                w.get("id"): w.get("model")
+                for w in (or_rules.get("whitelist") or [])
+                if w.get("id") and w.get("model")
+            }
+            for r in records:
+                if r.get("source") in _WHITELIST_SOURCES and r.get("openrouter_id") in id_to_canon:
+                    r["canonical"] = id_to_canon[r["openrouter_id"]]
+        except Exception as _exc:
+            print(f"  [warn] openrouter whitelist canonical: {_exc}")
+
+    _apply_whitelist_canonical()
+
+    print("== 官网新模型自动登记 ==")
+    official_reg: Dict[str, Any] = {"registered": [], "skipped": [], "reason": "skipped"}
     try:
-        or_rules = _load_yaml(os.path.join(CONFIG_DIR, "openrouter.yml")) or {}
-        id_to_canon = {
-            w.get("id"): w.get("model")
-            for w in (or_rules.get("whitelist") or [])
-            if w.get("id") and w.get("model")
-        }
-        for r in records:
-            if r.get("source") in _WHITELIST_SOURCES and r.get("openrouter_id") in id_to_canon:
-                r["canonical"] = id_to_canon[r["openrouter_id"]]
-    except Exception as _exc:
-        print(f"  [warn] openrouter whitelist canonical: {_exc}")
+        from core import auto_register
+
+        official_reg = auto_register.register_official_models(
+            records, CONFIG_DIR, DATA_DIR, dry_run=args.dry_run
+        )
+        if official_reg.get("registered"):
+            # 本轮立即生效：重新映射 canonical + 刷新排序表/官方源映射，
+            # 使新模型当轮即进入 prices.json、官方调价监控与站点。
+            _apply_whitelist_canonical()
+            from core import site_data as _site_data
+
+            _site_data._extend_order_with_auto_registered()
+            for c in official_reg["registered"]:
+                mark = "[dry-run] 待登记" if args.dry_run else "✅ 官网登记"
+                print(f"    {mark} {c['name']}（{c['id']}）"
+                      f"${c['input_usd_per_m']:g}/${c['output_usd_per_m']:g}")
+    except Exception as exc:  # 自动登记失败不阻断抓取主流程
+        logger.warning("官网新模型自动登记失败: %s", exc)
+        official_reg = {"registered": [], "skipped": [], "reason": "error"}
 
     annotated, watchlist = matcher.build_watchlist(records, models_cfg)
     # 合并：matcher 命中 + 白名单已写 canonical 的记录
-    seen = {(r.get("source"), r.get("model_raw"), r.get("input"), r.get("output")) for r in watchlist}
+    seen = {(r.get("source"), r.get("model_raw"), r.get("condition"), r.get("input"), r.get("output")) for r in watchlist}
     for r in annotated:
         if r.get("source") in _WHITELIST_SOURCES and r.get("canonical"):
-            key = (r.get("source"), r.get("model_raw"), r.get("input"), r.get("output"))
+            key = (r.get("source"), r.get("model_raw"), r.get("condition"), r.get("input"), r.get("output"))
             if key not in seen:
                 watchlist.append(r)
                 seen.add(key)
 
     print(f"  全量记录: {len(annotated)}，命中目标模型: {len(watchlist)}")
+
+    print("== 官方优惠期到期监控 ==")
+    promo_res: Dict[str, Any] = {"alerts": []}
+    try:
+        from core import promo_watch
+
+        promo_res = promo_watch.scan(annotated, DATA_DIR)
+        for a in promo_res.get("alerts") or []:
+            print(f"    {a['urgency']} {a['model']}：优惠截至 {a['until']}（剩 {a['days_left']} 天）")
+    except Exception as exc:
+        logger.warning("优惠期到期监控失败: %s", exc)
+
+    print("== 跨平台同模型价差对比（官网 vs Azure vs Model Garden） ==")
+    try:
+        from core import cloud_compare
+
+        cc = cloud_compare.write_comparison(annotated, DATA_DIR)
+        st = cc["stats"]
+        print(
+            f"  对比 {st['compared']} 组：同价 {st['same']} / 云侧更贵 {st['higher']} / "
+            f"云侧更便宜 {st['lower']}（另无官网同档对照 {st['no_official_match']} 条）"
+        )
+        for p in cc["pairs"]:
+            if p["status"] in ("higher", "lower", "mixed"):
+                print(
+                    f"    [{p['status']}] {p['canonical']} ({p['cloud_label']}) "
+                    f"最大出入价差异 {p['max_io_diff_pct']}%"
+                )
+    except Exception as exc:
+        logger.warning("跨平台价差对比失败: %s", exc)
 
     print("== 写出 data/ ==")
     # 先备份已提交的 prices.json 用于对比，再覆盖
@@ -211,33 +274,21 @@ def main(argv: List[str] | None = None) -> int:
     else:
         deltas = []
 
-    print("== 新模型雷达 ==")
-    # 从 OpenRouter 全量原始缓存（data/openrouter_raw.json）与「已登记集合」做差集，
-    # 找出新上架但尚未收录的疑似旗舰模型 → 候选 JSON + 报告/issue 告警 + webhook 推送。
-    # 只读 data/、零额外网络请求；不自动改 config/（登记属决策，需人工拍板）。
+    # 2026-12-23 用户拍板：只抓官方原厂价，OpenRouter 渠道源停用。
+    # 依赖 openrouter_raw.json 的雷达与雷达登记入口一并停用，新模型发现改由
+    # 官网解析器 + auto_register.register_official_models 唯一驱动。
     radar_res: Dict[str, Any] = {}
-    try:
-        from core import model_radar
 
-        radar_res = model_radar.scan(DATA_DIR, CONFIG_DIR)
-        out_path = model_radar.write_output(DATA_DIR, radar_res)
-        _fs = model_radar.flagships(radar_res)
-        print(f"  扫描 {radar_res.get('scanned', 0)} 个模型 / 已登记 {radar_res.get('known_count', 0)}"
-              f" → 候选 {len(radar_res.get('candidates') or [])}（疑似旗舰 {len(_fs)}）")
-        for c in _fs:
-            print(f"    🆕 {c.get('name')}（{c.get('id')}）{c.get('created')} 上架 "
-                  f"${c.get('input_usd_per_m')}/${c.get('output_usd_per_m')}")
-        if out_path:
-            logger.info("雷达候选已写出: %s", out_path)
-    except Exception as exc:  # 雷达是辅助能力，失败不阻断主流程
-        logger.warning("新模型雷达失败: %s", exc)
-        radar_res = {}
+    print("== 官网新模型自动登记 ==")
+    reg_res = official_reg
 
     print("== 生成报告 ==")
     from datetime import datetime
     report_md, issue_body_md = report.build_report(
         watchlist, deltas, scrape_status, generated_at=datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         radar=radar_res,
+        auto_registered=reg_res,
+        promo_alerts=promo_res,
     )
     report.write_outputs(DATA_DIR, report_md, issue_body_md)
 
@@ -250,6 +301,11 @@ def main(argv: List[str] | None = None) -> int:
         notifier.notify_new_models(radar_res, _today.today().strftime("%Y-%m-%d"))
     except Exception as e:
         logger.warning("新模型雷达推送失败: %s", e)
+    # 自动登记回执推送（仅 webhook 配置后生效）
+    try:
+        notifier.notify_auto_registered(reg_res.get("registered") or [], _today.today().strftime("%Y-%m-%d"))
+    except Exception as e:
+        logger.warning("自动登记推送失败: %s", e)
     # 渠道跟进监督结果推送（国内渠道是否随官方调价同步调整）
     try:
         import json as _json2
@@ -258,6 +314,11 @@ def main(argv: List[str] | None = None) -> int:
         notifier.notify_channel_follow(_cf, _today.today().strftime("%Y-%m-%d"))
     except (OSError, ValueError) as e:
         logger.warning("渠道跟进监督推送失败: %s", e)
+    # 官方优惠期到期提醒（临近 30 天 / 已到期，需人工调价）
+    try:
+        notifier.notify_promo_alerts(promo_res.get("alerts") or [], _today.today().strftime("%Y-%m-%d"))
+    except Exception as e:
+        logger.warning("优惠期到期提醒推送失败: %s", e)
 
     print("== 数据核对（防幻觉自我检查）==")
     audit_res = audit.run(DATA_DIR, sources_cfg=sources)
@@ -280,12 +341,7 @@ def main(argv: List[str] | None = None) -> int:
         else:
             return 2
 
-    print("== OpenRouter 二次验证 ==")
-    or_recs = [r for r in annotated if r.get("source") == "openrouter"]
-    or_verify = openrouter_verify.verify(DATA_DIR, records=or_recs)
-    os_ = or_verify.get("stats") or {}
-    print(f"  OpenRouter parsed={os_.get('parsed',0)} ok={or_verify.get('ok')} suspects={os_.get('suspects',0)} high={os_.get('high',0)}")
-
+    # OpenRouter 渠道源已停用，跳过二次验证
     print("== 生成美化网页 ==")
     # 主流模型目录校验：非法目录不得静默通过
     from core import mainstream_catalog
@@ -307,12 +363,12 @@ def main(argv: List[str] | None = None) -> int:
     site_path = site.build_site(DATA_DIR)
     print(f"  site -> {site_path}")
 
-    # changed 决定 CI 是否开 issue 告警：有价格变动**或**雷达发现新旗舰候选都要开
-    # （否则「只上新模型、没调价」的天数里，新模型告警会被静默吞掉）。
-    radar_hits = len([c for c in (radar_res.get("candidates") or []) if c.get("flagship")])
-    changed = len(deltas) > 0 or radar_hits > 0
+    # changed 决定 CI 是否开 issue 告警：价格变动 / 官网新模型登记 / 优惠到期提醒都要开
+    reg_hits = len(reg_res.get("registered") or [])
+    promo_hits = len(promo_res.get("alerts") or [])
+    changed = len(deltas) > 0 or reg_hits > 0 or promo_hits > 0
     print(f"== 完成 == 记录总数 {len(annotated)}，命中 {len(watchlist)}，变动 {len(deltas)}，"
-          f"新模型候选 {radar_hits}")
+          f"自动登记 {reg_hits}，优惠到期提醒 {promo_hits}")
     print(f"changed={'true' if changed else 'false'}")
 
     if not args.dry_run:
@@ -327,7 +383,7 @@ def main(argv: List[str] | None = None) -> int:
 def _verify_existing(data_dir: str) -> int:
     """纯只读验证磁盘上已有的 data/ 数据。（供本机 cron / 巡检消费云端提交的数据）
 
-    零写入、零抓取——只跑审计门禁 + OpenRouter 二次验证，判断远端数据是否健康。
+    零写入、零抓取——只跑审计门禁，判断远端数据是否健康。
     返回 0 = 数据健康（Tier1 high = 0）；返回 2 = 检测到 Tier1 high 级结构性错误。
     """
     print("== 只读验证磁盘数据 ==")
@@ -335,7 +391,7 @@ def _verify_existing(data_dir: str) -> int:
         print(f"  [error] 数据目录不存在: {data_dir}（请先 git pull 云端提交）")
         return 2
 
-    sources = _load_yaml(os.path.join(CONFIG_DIR, "sources.yml")) or []
+    sources = [s for s in (_load_yaml(os.path.join(CONFIG_DIR, "sources.yml")) or []) if s.get("enabled", True)]
 
     print("== 数据核对（防幻觉自我检查）==")
     audit_res = audit.run(data_dir, sources_cfg=sources, write_audit=False)
@@ -352,11 +408,7 @@ def _verify_existing(data_dir: str) -> int:
             print(f"    [{s['code']}] {s.get('source')} | {s.get('canonical')} | {s.get('msg')}")
         return 2
 
-    print("== OpenRouter 二次验证 ==")
-    or_verify = openrouter_verify.verify(data_dir, write_audit=False)
-    os_ = or_verify.get("stats") or {}
-    print(f"  OpenRouter parsed={os_.get('parsed',0)} ok={or_verify.get('ok')} suspects={os_.get('suspects',0)} high={os_.get('high',0)}")
-
+    # OpenRouter 渠道源已停用，跳过二次验证
     print("== 只读验证通过：云端数据健康 ==")
     return 0
 

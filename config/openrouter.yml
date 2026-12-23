@@ -1,4 +1,5 @@
-# OpenRouter 抓取规则
+# OpenRouter 抓取规则（2026-12-23 起 openrouter 源 enabled:false，不再抓取）
+# whitelist 现仅作「官方模型 id → canonical」映射供官网源使用；top_weekly_extra / verify 已停用
 # 自动从 https://openrouter.ai/api/v1/models?sort=top-weekly 更新
 #
 # 规则：

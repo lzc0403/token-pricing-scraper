@@ -27,5 +27,5 @@ ignore_missing_imports = false
 
 [[tool.mypy.overrides]]
 # 第三方库无类型 stub，放行导入检查（运行时已验证可用）
-module = ["yaml.*", "parsel.*", "requests.*", "playwright.*", "xlsx.*"]
+module = ["yaml.*", "parsel.*", "requests.*", "playwright.*", "xlsx.*", "lxml.*"]
 ignore_missing_imports = true

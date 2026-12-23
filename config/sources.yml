@@ -193,20 +193,21 @@
   parser: modelmesh
   currency: CNY
   js: true
+  enabled: false   # 2026-12-23 用户拍板：只抓官方原厂价，停用渠道源
 
 
 - id: openai
   name: OpenAI
-  url: https://developers.openai.com/api/docs/pricing
+  url: https://developers.openai.com/zh-Hans/api/docs/pricing
   parser: openai
   currency: USD
   js: false
   note: >-
-    OpenAI 官方定价页（developers.openai.com，USD）。页面为 Astro 预渲染，
-    价格数据在 TextTokenPricingTables 组件的 props JSON 内。取 standard 档
-    （默认展示档位），收录 GPT-5.5 / GPT-5.5-Pro / GPT-5.6 Sol·Terra·Luna，
-    旗舰区（5.6 系列）区分短文本（≤272K）与长文本（>272K）双档价格。
-    canonical 由 openrouter.yml 白名单同 id 映射（source=openai 特殊通道）。
+    OpenAI 官方定价页（zh-Hans，USD）。取 standard 档官方列价：内嵌
+    data-localized-copy Markdown 的 Standard pricing data 表提供完整
+    短上下文（输入 Token 数 ≤ 272K）与长上下文（> 272K）双档价（含缓存命中与
+    30 分钟缓存写入），props 的 deprecated 标记用于剔除退役型号；另保留
+    GPT-4o。mini/nano/lite 不收；新型号自动登记入目录并纳入官方调价监控。
 
 - id: anthropic
   name: Anthropic
@@ -259,6 +260,7 @@
   js: false
   cache_path: data/openrouter_raw.json
   rules_path: config/openrouter.yml
+  enabled: false   # 2026-12-23 用户拍板：只抓官方原厂价，停用渠道源；config/openrouter.yml 白名单保留作官方模型 ID → canonical 映射
   note: 公开 Models API，自动缓存 JSON 并二次验证；收录热门白名单 + top-weekly 补充
 
 - id: atlascloud
@@ -272,3 +274,44 @@
     AtlasCloud（atlascloud.ai）AI 网关，OpenAI 兼容。稳定 JSON API 返回全量模型，
     取 type=Text 的 LLM 模型，价格为「美元/百万 tokens」。与 OpenRouter 同类，作为渠道源展示，
     便于与官网/官方价、其他渠道价横向对比（此前误归到 OpenRouter 的报价即来自此源）。
+
+- id: azure_openai
+  name: Azure OpenAI
+  url: https://azure.microsoft.com/en-us/pricing/details/azure-openai/
+  parser: azure_openai
+  currency: USD
+  js: false
+  # 价格藏在 span.price-data 的 data-amount 属性 JSON 中（可见文本是 $- 占位符），
+  # 静态可见文本核对不适用，跳过 Tier2（Tier1 数值/缓存/重复校验照常运行）。
+  tier2_skip: true
+  note: >-
+    Azure OpenAI 官方定价页（USD）。只取 Global 部署（用户拍板，跳过 Data Zone / Regional）
+    的标准按 token 计费列（跳过 Flex / Priority / Batch / PTU）。价格取自单元格内
+    span.price-data 的 data-amount 属性（us-east 基准区域），缓存写入取 30 分钟档（不取 12 小时档）。
+    型号与 OpenAI 官网在册主力对齐，长短上下文 condition 与官网一致，供跨平台同模型比价。
+
+- id: model_garden
+  name: Model Garden
+  url: https://cloud.google.com/model-garden/pricing?hl=en
+  parser: model_garden
+  currency: USD
+  js: false
+  # 国内网络访问 cloud.google.com 易超时，且多档行结构复杂，跳过 Tier2 文本核对
+  tier2_skip: true
+  note: >-
+    Google Cloud Model Garden 主站（Gemini 模型，USD）。只取 Standard Model 档 Tab 的
+    Global 区域行（跳过 Non-global、Priority、Batch）；按项目口径仅保留 Gemini 3.8/3.7/3.6 Flash。
+    自动识别 through / Starting 促销块取当前生效价，并附 promo_until/promo_after 接入到期调价提醒。
+
+- id: model_garden_partner
+  name: Model Garden 合作模型
+  url: https://cloud.google.com/model-garden/partner-models/pricing?hl=en
+  parser: model_garden
+  currency: USD
+  js: false
+  tier2_skip: true
+  note: >-
+    Google Model Garden 合作模型页（Anthropic Claude / OpenAI GPT / Grok 等第三方模型托管价，USD）。
+    按 aria-labelledby 精确绑定区域 Tab，只取 Global 区域（US/EU Multi-Region 等区域价贵 10% 不混入）。
+    取 Input/Output/Cache Hit/5m Cache Write，跳过 Batch 与 1h Cache Write；canonical 与原厂官网对齐，
+    供与官网、Azure OpenAI 同模型比价。

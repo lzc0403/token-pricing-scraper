@@ -45,14 +45,18 @@ def _build_watchlist_table(watchlist: List[Dict[str, Any]]) -> str:
 def _build_delta_table(deltas: List[Dict[str, Any]]) -> str:
     if not deltas:
         return "本周无变动。"
-    rows = ["| 模型 | 源 | 字段 | 旧值 | 新值 | 货币 |",
-            "| --- | --- | --- | ---: | ---: | --- |"]
+    from core.store import _is_official_row
+
+    rows = ["| 模型 | 源 | 口径 | 字段 | 旧值 | 新值 | 货币 |",
+            "| --- | --- | --- | --- | ---: | ---: | --- |"]
     for d in deltas:
         field_cn = "输入" if d["field"] == "input" else "输出"
+        scope = "官网" if _is_official_row(d.get("source")) else "渠道"
         rows.append(
-            "| {canonical} | {source} | {field} | {old} | {new} | {cur} |".format(
+            "| {canonical} | {source} | {scope} | {field} | {old} | {new} | {cur} |".format(
                 canonical=d.get("canonical", ""),
                 source=d.get("source", ""),
+                scope=scope,
                 field=field_cn,
                 old=_fmt(d.get("old")),
                 new=_fmt(d.get("new")),
@@ -60,6 +64,32 @@ def _build_delta_table(deltas: List[Dict[str, Any]]) -> str:
             )
         )
     return "\n".join(rows)
+
+
+def _build_auto_registered_section(registered: List[Dict[str, Any]]) -> str:
+    """本轮自动登记的新模型段落（官网价优先；当日站点卡片可见）。"""
+    if not registered:
+        return ""
+    lines = [
+        "\n## ✅ 本轮自动登记的新模型\n",
+        "| 模型 | 厂商 | 登记日 | 输入 $/1M | 输出 $/1M | 价格来源 |",
+        "|---|---|---|---:|---:|---|",
+    ]
+    for c in registered:
+        inp = c.get("input_usd_per_m")
+        out = c.get("output_usd_per_m")
+        origin = "官网原价" if c.get("price_origin") == "official" or c.get("official_source") else "OpenRouter 真价"
+        lines.append(
+            "| {name} | {fam} | {created} | {inp} | {out} | {origin} |".format(
+                name=c.get("name", ""),
+                fam=c.get("family") or c.get("vendor") or "",
+                created=c.get("created") or "—",
+                inp=f"${inp:g}" if inp is not None else "—",
+                out=f"${out:g}" if out is not None else "—",
+                origin=origin,
+            )
+        )
+    return "\n".join(lines)
 
 
 def _build_status_section(scrape_status: Dict[str, Dict[str, Any]]) -> str:
@@ -80,6 +110,8 @@ def build_report(
     scrape_status: Dict[str, Dict[str, Any]],
     generated_at: Optional[str] = None,
     radar: Optional[Dict[str, Any]] = None,
+    auto_registered: Optional[Dict[str, Any]] = None,
+    promo_alerts: Optional[Dict[str, Any]] = None,
 ) -> Tuple[str, str]:
     """构造 (REPORT.md, issue_body.md)。
 
@@ -90,19 +122,36 @@ def build_report(
         generated_at: 可选的时间戳字符串。
         radar: 新模型雷达结果（core.model_radar.scan 的返回值）；有候选时
             追加「新模型雷达」段落，issue 里同样带上，保证告警可见。
+        auto_registered: core.auto_register.register_flagships 的返回值；
+            本轮自动登记的新旗舰列表，写入报告与 issue 供复核。
     """
     if generated_at is None:
         generated_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
     report = []
+    promo_md = ""
+    if promo_alerts and (promo_alerts.get("alerts") or []):
+        try:
+            from core import promo_watch as _promo
+
+            promo_md = _promo.report_section(promo_alerts)
+        except Exception:
+            promo_md = ""
+
     report.append("# 大模型 Token 定价周报\n")
     report.append(f"> 生成时间：{generated_at}\n")
+    if promo_md:
+        report.append(promo_md)
     report.append("## 一、目标模型跨源对照（已换算人民币）\n")
     report.append(_build_watchlist_table(watchlist))
     report.append("\n## 二、周环比变动\n")
     report.append(_build_delta_table(deltas))
     report.append("\n## 三、抓取状态\n")
     report.append(_build_status_section(scrape_status))
+    reg_items = (auto_registered or {}).get("registered") or []
+    reg_md = _build_auto_registered_section(reg_items)
+    if reg_md:
+        report.append(reg_md)
     if radar:
         # 雷达段落：新上架但未登记的模型（含可粘贴的 new_models.yml 片段）
         try:
@@ -113,7 +162,7 @@ def build_report(
             pass
     report_md = "\n".join(report)
 
-    # issue body：变动明细 + 新模型雷达告警
+    # issue body：变动明细 + 自动登记清单 + 新模型雷达告警
     radar_md = ""
     if radar and (radar.get("candidates") or []):
         try:
@@ -125,13 +174,17 @@ def build_report(
         except Exception:
             radar_md = ""
 
-    if deltas or radar_md:
+    if deltas or radar_md or reg_md or promo_md:
         issue = []
         issue.append("## 🔔 Token 定价变动（%s）\n" % generated_at)
+        if promo_md:
+            issue.append(promo_md)
         if deltas:
             issue.append(_build_delta_table(deltas))
         else:
             issue.append("本次无价格变动。\n")
+        if reg_md:
+            issue.append(reg_md)
         if radar_md:
             issue.append(radar_md)
         issue_body_md = "\n".join(issue)

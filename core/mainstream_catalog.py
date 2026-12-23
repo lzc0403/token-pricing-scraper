@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from copy import deepcopy
 from datetime import datetime
 from math import isfinite
@@ -26,6 +27,34 @@ _CLAUDE_OFFICIAL = {
     "Claude Sonnet 4.5": ("Sonnet 4.5", "claude-sonnet-4-5"),
     "Claude Haiku 4.5": ("Haiku 4.5", "claude-haiku-4-5-20251001"),
 }
+
+_ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _claude_official_approved(config_dir: Optional[str] = None) -> Dict[str, tuple]:
+    """批准清单 = 静态白名单 + 官网自动登记条目（new_models.yml）。
+
+    官网自动登记由 ``core.auto_register.register_official_models`` 写入，
+    带 ``auto_registered: true`` 与 ``official_source: anthropic``，
+    按规范派生 (display_name, api_id)，无需为新模型改本文件代码。
+    """
+    approved = dict(_CLAUDE_OFFICIAL)
+    path = os.path.join(config_dir or os.path.join(_ROOT_DIR, "config"), "new_models.yml")
+    try:
+        with open(path, encoding="utf-8") as f:
+            cfg = yaml.safe_load(f) or {}
+    except (OSError, ValueError):
+        return approved
+    for m in (cfg.get("models") or []):
+        if not isinstance(m, dict) or not m.get("auto_registered") or m.get("official_source") != "anthropic":
+            continue
+        canon = str(m.get("canonical") or "").strip()
+        if not canon.startswith("Claude "):
+            continue
+        short = canon[len("Claude "):].strip()
+        api_id = "claude-" + short.lower().replace(".", "-").replace(" ", "-")
+        approved[canon] = (short, api_id)
+    return approved
 
 _CATALOG_FIELDS = ("updated_at", "sections")
 _SECTION_FIELDS = ("title", "vendors")
@@ -242,6 +271,7 @@ def _validate_model(
     vendor: Dict[str, Any],
     model_path: str,
     errors: List[Dict[str, str]],
+    approved_claude: Optional[Dict[str, tuple]] = None,
 ) -> None:
     if not isinstance(model, dict):
         errors.append(_error("invalid_model", model_path, "model must be an object"))
@@ -400,7 +430,7 @@ def _validate_model(
         and _is_claude_vendor(vendor)
         and isinstance(canonical, str)
     ):
-        expected = _CLAUDE_OFFICIAL.get(canonical)
+        expected = (approved_claude if approved_claude is not None else _claude_official_approved()).get(canonical)
         if expected is None or (
             model.get("display_name"), model.get("api_id")
         ) != expected:
@@ -413,8 +443,9 @@ def _validate_model(
             )
 
 
-def validate_catalog(catalog: Dict[str, Any]) -> List[Dict[str, str]]:
+def validate_catalog(catalog: Dict[str, Any], config_dir: Optional[str] = None) -> List[Dict[str, str]]:
     errors: List[Dict[str, str]] = []
+    approved_claude = _claude_official_approved(config_dir)
     if not isinstance(catalog, dict):
         return [_error("invalid_catalog", "", "catalog must be an object")]
 
@@ -463,7 +494,7 @@ def validate_catalog(catalog: Dict[str, Any]) -> List[Dict[str, str]]:
 
             for model_index, model in enumerate(models):
                 model_path = f"{vendor_path}.models[{model_index}]"
-                _validate_model(model, vendor, model_path, errors)
+                _validate_model(model, vendor, model_path, errors, approved_claude)
                 if not isinstance(model, dict):
                     continue
                 canonical = model.get("canonical")
@@ -484,10 +515,10 @@ def validate_catalog(catalog: Dict[str, Any]) -> List[Dict[str, str]]:
     return errors
 
 
-def load_catalog(path: str) -> Dict[str, Any]:
+def load_catalog(path: str, config_dir: Optional[str] = None) -> Dict[str, Any]:
     with open(path, encoding="utf-8") as file:
         data = yaml.safe_load(file) or {}
-    errors = validate_catalog(data)
+    errors = validate_catalog(data, config_dir=config_dir or os.path.dirname(path))
     if errors:
         detail = "; ".join(f"{item['code']}: {item['message']}" for item in errors)
         raise ValueError(f"mainstream catalog invalid: {detail}")

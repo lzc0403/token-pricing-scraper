@@ -312,6 +312,7 @@ def build_official_changes(
                 "canonical": cur["canonical"],
                 "source": cur["source"],
                 "source_label": SOURCE_LBL.get(cur["source"], cur["source"]),
+                "condition": cur.get("condition") or "default",
                 "field": field,
                 "field_cn": _FIELD_CN.get(field, field),
                 "old": old_v,

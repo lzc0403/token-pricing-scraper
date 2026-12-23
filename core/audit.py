@@ -261,10 +261,11 @@ def _check_structural(watchlist: List[Dict[str, Any]], rate: float) -> List[Dict
                              "msg": f"跨源输入价离散 {hi/lo:.1f}× (最低 {lo} / 最高 {hi})，建议人工核对是否同规格模型",
                              "record": {"min": lo, "max": hi, "ratio": round(hi / lo, 1)}})
 
-    # 7. OpenAI 硬编码长上下文价 vs OpenRouter 交叉校验
-    # openai.py 的 _LONG_CONTEXT_PRICES 是硬编码值（TODO：待改动态抓取），
-    # 此处与 OpenRouter 同模型价格对比，偏差超 15% 告警，防止硬编码价过期。
-    for r in watchlist:
+    # 7. OpenAI 长上下文价 vs OpenRouter 交叉校验（仅当本轮有 OpenRouter 数据时运行）
+    # 2026-12-23 起 OpenAI 长上下文价已改为官网 Standard pricing data 表动态抓取，
+    # 不再硬编码；且 OpenRouter 源已停用（enabled: false），无 OR 记录时不产生噪声告警。
+    _has_or = any(r.get("source") == "openrouter" for r in watchlist)
+    for r in (watchlist if _has_or else []):
         if r.get("source") != "openai" or not r.get("openrouter_id"):
             continue
         cond = str(r.get("condition") or "")

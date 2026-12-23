@@ -39,6 +39,9 @@ SOURCE_LABELS: Dict[str, str] = {
     "zai": "智谱Z.ai",
     "mimo": "小米MiMo",
     "mimo_intl": "小米MiMo海外",
+    "azure_openai": "Azure OpenAI",
+    "model_garden": "Model Garden",
+    "model_garden_partner": "Model Garden合作模型",
 }
 
 # 厂商官网（官方原价）来源
@@ -76,6 +79,7 @@ OFFICIAL_SOURCE: Dict[str, str] = {
     "GPT-5.6 Luna": "openai",
     "GPT-5.5": "openai",
     "GPT-5.5 Pro": "openai",
+    "GPT-4o": "openai",
     # Anthropic 官方（platform.claude.com，USD）
     "Claude Fable 5": "anthropic",
     "Claude Opus 5": "anthropic",
@@ -256,6 +260,42 @@ DOMESTIC_MODELS = {
     "Doubao Seed 2.1 Turbo",
     "Seedance 2.0",
 }
+
+
+def _extend_order_with_auto_registered() -> None:
+    """把雷达自动登记的新旗舰追加进排序表（不手改代码即可上新）。
+
+    只认 config/new_models.yml 中 ``auto_registered: true`` 且 ``status: active``
+    的条目，避免手工登记项被误追加。重复运行幂等。
+    """
+    path = os.path.join(_ROOT_DIR, "config", "new_models.yml")
+    if not os.path.exists(path):
+        return
+    try:
+        import yaml
+
+        with open(path, encoding="utf-8") as f:
+            cfg = yaml.safe_load(f) or {}
+    except (OSError, ValueError):
+        return
+    for m in (cfg.get("models") or []):
+        if not isinstance(m, dict) or not m.get("auto_registered") or m.get("status") != "active":
+            continue
+        canon = str(m.get("canonical") or "").strip()
+        if not canon:
+            continue
+        if canon not in MAINSTREAM_SORT_ORDER:
+            MAINSTREAM_SORT_ORDER.append(canon)
+        if canon not in MODEL_ORDER:
+            MODEL_ORDER.append(canon)
+        if m.get("region") == "domestic" and canon not in DOMESTIC_MODELS:
+            DOMESTIC_MODELS.add(canon)
+        # 官网权威源自动登记的新模型：纳入官方价表与官方调价监控
+        if m.get("official_source") and canon not in OFFICIAL_SOURCE:
+            OFFICIAL_SOURCE[canon] = str(m["official_source"])
+
+
+_extend_order_with_auto_registered()
 
 # 海外主流模型官方数据已迁移到 config/mainstream_models.yml
 # 旧 OVERSEAS_OFFICIAL 硬编码已移除；_overseas_official_rows() 改为从目录读取。
@@ -895,7 +935,8 @@ def _build_model_details(norm: List[Dict[str, Any]]) -> Dict[str, Dict[str, Any]
     - Anthropic 官方缓存写入分 5m（1.25× 输入）与 1h（2× 输入）两档，
       1h 档为官方公开规则，数据层派生展示（cache_write_1h），不写回抓取数据。
     - Google「缓存创建」= 缓存存储（$/1M tokens/小时），落在 cache_storage。
-    - OpenAI 长档（>272K）cache_writes 官网前端注入抓不到，如实为 None。
+    - OpenAI 短/长档（≤272K / >272K）价格与缓存写入（30 分钟档）均实时取自
+      developers.openai.com 内嵌 Standard pricing data 官方表。
     """
     details: Dict[str, Dict[str, Any]] = {}
     for r in norm:

@@ -418,7 +418,9 @@ def _official_alert_lines(alerts: List[Dict[str, Any]]) -> List[str]:
     """
     lines: List[str] = []
     for a in alerts:
-        lines.append(f"• {a['canonical']} · {a['source_label']}")
+        cond = str(a.get("condition") or "")
+        cond_tag = f"（{cond}）" if cond and cond.lower() != "default" else ""
+        lines.append(f"• {a['canonical']}{cond_tag} · {a['source_label']}")
         for idx, it in enumerate(a["items"]):
             arrow = "↑" if it["pct"] > 0 else "↓"
             branch = "└" if idx == len(a["items"]) - 1 else "├"
@@ -562,11 +564,15 @@ def build_message(
     lines = [
         f"📊 Token 定价日报 {snapshot_date}",
         f"变动 {len(groups)} 模型 / {len(consolidated)} 处｜涨 {ups} · 跌 {downs}",
+        "口径：官网=厂商原价；渠道=OpenRouter/云厂商挂牌价",
         "",
     ]
     if alerts:
         lines.append(f"🏛️ 官方调价（{len(alerts)} 个模型，需跟进）")
         lines.extend(_official_alert_lines(alerts))
+        lines.append("")
+    elif deltas:
+        lines.append("⚠️ 本次未检出官网调价；以下为渠道/OpenRouter 挂牌价变动（非官网价）")
         lines.append("")
     lines.append("模型｜来源｜变动")
     lines.extend(_table_rows(groups))
@@ -694,6 +700,16 @@ def build_card(
             {
                 "tag": "div",
                 "text": {"tag": "lark_md", "content": "\n".join(alert_md)},
+            }
+        )
+    elif deltas:
+        elements.append(
+            {
+                "tag": "div",
+                "text": {
+                    "tag": "lark_md",
+                    "content": "⚠️ 本次未检出官网调价；以下为渠道/OpenRouter 挂牌价变动（非官网价）",
+                },
             }
         )
 
@@ -947,3 +963,55 @@ def notify_new_models(res: Dict[str, Any], snapshot_date: str) -> bool:
         return False
     url, wh_type = cfg
     return send_webhook(_new_model_message(cands, snapshot_date), url, wh_type)
+
+
+def _auto_registered_message(registered: List[Dict[str, Any]], snapshot_date: str) -> str:
+    """自动登记回执 → 纯文本消息（登记已完成，次日进价格表）。"""
+    lines = [f"✅ 新旗舰自动登记 {snapshot_date}（{len(registered)} 个，次日入价格表）"]
+    for c in registered:
+        inp = c.get("input_usd_per_m")
+        out = c.get("output_usd_per_m")
+        price = f"${float(inp):g}/${float(out):g}" if inp is not None and out is not None else "—"
+        lines.append(
+            f"• {c.get('name')}（{c.get('id')}）· {c.get('family') or c.get('vendor')}"
+            f" · {c.get('created') or '?'} 上架 · {price}"
+        )
+    lines.append("取 OpenRouter API 真价，官网价待人工确认；详情见站点与 REPORT.md")
+    return "\n".join(lines)
+
+
+def notify_auto_registered(registered: List[Dict[str, Any]], snapshot_date: str) -> bool:
+    """自动登记回执推送入口；未配置 webhook 则静默跳过。"""
+    if not registered:
+        return False
+    cfg = _webhook_config()
+    if not cfg:
+        logger.info("未配置 webhook（FEISHU_WEBHOOK_URL/WECOM_WEBHOOK_URL），跳过自动登记推送")
+        return False
+    url, wh_type = cfg
+    return send_webhook(_auto_registered_message(registered, snapshot_date), url, wh_type)
+
+
+def _promo_alerts_message(alerts: List[Dict[str, Any]], snapshot_date: str) -> str:
+    """官方优惠期到期提醒 → 纯文本消息（需人工调价）。"""
+    try:
+        from core import promo_watch
+
+        lines = [f"⏰ 官方优惠期到期提醒 {snapshot_date}（{len(alerts)} 个模型需调价）"]
+        lines.extend(promo_watch.format_lines(alerts))
+        lines.append("以上为官网小字标明的促销截止日，请在生效日前核对并调整价格")
+        return "\n".join(lines)
+    except Exception:
+        return f"⏰ 官方优惠期到期提醒 {snapshot_date}：{len(alerts)} 个模型需调价"
+
+
+def notify_promo_alerts(alerts: List[Dict[str, Any]], snapshot_date: str) -> bool:
+    """促销到期提醒推送入口；未配置 webhook 则静默跳过。"""
+    if not alerts:
+        return False
+    cfg = _webhook_config()
+    if not cfg:
+        logger.info("未配置 webhook（FEISHU_WEBHOOK_URL/WECOM_WEBHOOK_URL），跳过促销到期推送")
+        return False
+    url, wh_type = cfg
+    return send_webhook(_promo_alerts_message(alerts, snapshot_date), url, wh_type)

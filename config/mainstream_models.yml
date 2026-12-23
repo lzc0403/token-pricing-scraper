@@ -443,41 +443,27 @@ sections:
         display_name: GPT-6 Astra
         api_id: gpt-6-astra
         openrouter_id: openai/gpt-6-astra
-        role: 新一代旗舰 · 官方 API
+        role: 旗舰 · 官方 API
         availability: official
         modality: text
         context_tokens: 1048576
         pricing_kind: paid
         pricing:
           tiers:
-          - condition: default
+          - condition: 短文本 · ≤272K
             input_price: 10.0
             output_price: 50.0
             cache_input_price: 1.0
+            cache_write_price: 12.5
+          - condition: 长文本 · >272K
+            input_price: 20.0
+            output_price: 75.0
+            cache_input_price: 2.0
+            cache_write_price: 25.0
         currency: USD
         unit: per_million_tokens
-        source_url: https://developers.openai.com/api/docs/pricing
-        verified_at: '2026-09-09T15:45:00+08:00'
-      - canonical: GPT-6 Astra Pro
-        display_name: GPT-6 Astra Pro
-        api_id: gpt-6-astra-pro
-        openrouter_id: openai/gpt-6-astra-pro
-        role: 旗舰 Pro 档 · OpenRouter 实时价（官网暂未列价）
-        availability: preview
-        modality: text
-        context_tokens: 1050000
-        pricing_kind: paid
-        pricing:
-          tiers:
-          - condition: default
-            input_price: 10.0
-            output_price: 50.0
-            cache_input_price: 1.0
-        currency: USD
-        unit: per_million_tokens
-        source_url: https://openrouter.ai/openai/gpt-6-astra-pro
-        verified_at: '2026-09-09T16:30:00+08:00'
-        featured: true
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T16:30:00+08:00'
       - canonical: GPT-5.6 Sol
         display_name: GPT-5.6 Sol
         api_id: gpt-5.6
@@ -493,14 +479,16 @@ sections:
             input_price: 5.0
             output_price: 30.0
             cache_input_price: 0.5
+            cache_write_price: 6.25
           - condition: 长文本 · >272K
             input_price: 10.0
             output_price: 45.0
             cache_input_price: 1.0
+            cache_write_price: 12.5
         currency: USD
         unit: per_million_tokens
-        source_url: https://developers.openai.com/api/docs/pricing
-        verified_at: '2026-08-21T20:00:00+08:00'
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T16:30:00+08:00'
         featured: true
       - canonical: GPT-5.6 Terra
         display_name: GPT-5.6 Terra
@@ -517,14 +505,16 @@ sections:
             input_price: 2.0
             output_price: 12.0
             cache_input_price: 0.2
+            cache_write_price: 2.5
           - condition: 长文本 · >272K
             input_price: 4.0
             output_price: 18.0
             cache_input_price: 0.4
+            cache_write_price: 5.0
         currency: USD
         unit: per_million_tokens
-        source_url: https://developers.openai.com/api/docs/pricing
-        verified_at: '2026-08-21T20:00:00+08:00'
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T16:30:00+08:00'
         featured: true
       - canonical: GPT-5.6 Luna
         display_name: GPT-5.6 Luna
@@ -541,14 +531,16 @@ sections:
             input_price: 0.2
             output_price: 1.2
             cache_input_price: 0.02
+            cache_write_price: 0.25
           - condition: 长文本 · >272K
             input_price: 0.4
             output_price: 1.8
             cache_input_price: 0.04
+            cache_write_price: 0.5
         currency: USD
         unit: per_million_tokens
-        source_url: https://developers.openai.com/api/docs/pricing
-        verified_at: '2026-08-21T20:00:00+08:00'
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T16:30:00+08:00'
         featured: true
       - canonical: GPT-5.5
         display_name: GPT-5.5
@@ -561,14 +553,18 @@ sections:
         pricing_kind: paid
         pricing:
           tiers:
-          - condition: default
+          - condition: 短文本 · ≤272K
             input_price: 5.0
             output_price: 30.0
             cache_input_price: 0.5
+          - condition: 长文本 · >272K
+            input_price: 10.0
+            output_price: 45.0
+            cache_input_price: 1.0
         currency: USD
         unit: per_million_tokens
-        source_url: https://developers.openai.com/api/docs/pricing
-        verified_at: '2026-08-21T20:00:00+08:00'
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T16:30:00+08:00'
         featured: false
       - canonical: GPT-5.5 Pro
         display_name: GPT-5.5 Pro
@@ -581,33 +577,16 @@ sections:
         pricing_kind: paid
         pricing:
           tiers:
-          - condition: default
+          - condition: 短文本 · ≤272K
             input_price: 30.0
             output_price: 180.0
+          - condition: 长文本 · >272K
+            input_price: 60.0
+            output_price: 270.0
         currency: USD
         unit: per_million_tokens
-        source_url: https://developers.openai.com/api/docs/pricing
-        verified_at: '2026-08-21T20:00:00+08:00'
-        featured: false
-      - canonical: GPT-5
-        display_name: GPT-5
-        api_id: gpt-5
-        openrouter_id: openai/gpt-5
-        role: 前代主力 · 官方 API
-        availability: official
-        modality: text
-        context_tokens: 1048576
-        pricing_kind: paid
-        pricing:
-          tiers:
-          - condition: default
-            input_price: 1.25
-            output_price: 10.0
-            cache_input_price: 0.125
-        currency: USD
-        unit: per_million_tokens
-        source_url: https://developers.openai.com/api/docs/pricing
-        verified_at: '2026-09-06T00:00:00+08:00'
+        source_url: https://developers.openai.com/zh-Hans/api/docs/pricing
+        verified_at: '2026-12-23T16:30:00+08:00'
         featured: false
     - id: anthropic
       name: Anthropic Claude

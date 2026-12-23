@@ -8,7 +8,8 @@
 #   ✅ 零额外网络请求  ✅ 不抓取  ✅ 不写权威数据
 #
 # 产出：data/new_model_candidates.json + REPORT.md/issue_body.md 段落 + webhook 告警。
-# ⛔ 不自动改 config/：登记新模型属决策，需人工拍板，告警附可直接粘贴的 YAML 片段。
+# 本模块只读；自动登记由 core/auto_register.py 接续：仅限已支持厂商的疑似旗舰
+# （取 OpenRouter API 真价，标 preview），陌生厂商与次级档位仍留给人工拍板。
 
 enabled: true
 
