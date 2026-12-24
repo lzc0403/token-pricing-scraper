@@ -1111,7 +1111,7 @@ _OFFICIAL_PAGE_URL = {
     "anthropic": "https://platform.claude.com/docs/en/about-claude/pricing",
     "gemini": "https://ai.google.dev/gemini-api/docs/pricing",
     "google": "https://ai.google.dev/gemini-api/docs/pricing",
-    "grok": "https://docs.x.ai/overview",
+    "grok": "https://docs.x.ai/developers/pricing",
     "deepseek": "https://api-docs.deepseek.com/quick_start/pricing",
     "deepseek_us": "https://api-docs.deepseek.com/quick_start/pricing",
     "bigmodel": "https://bigmodel.cn/pricing",
