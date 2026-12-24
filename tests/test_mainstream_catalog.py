@@ -703,7 +703,7 @@ def test_project_catalog_is_valid_and_has_required_vendors():
     catalog = load_catalog(os.path.join(ROOT, "config", "mainstream_models.yml"))
     domestic = catalog["sections"]["domestic"]["vendors"]
     overseas = catalog["sections"]["overseas"]["vendors"]
-    assert [v["id"] for v in domestic] == ["deepseek", "qwen", "glm", "kimi", "minimax", "mimo", "doubao"]
+    assert [v["id"] for v in domestic] == ["deepseek", "qwen", "glm", "kimi", "minimax"]
     assert [v["id"] for v in overseas] == ["openai", "anthropic", "google", "grok"]
     assert {
         "Claude Fable 5", "Claude Opus 5", "Claude Opus 4.8", "Claude Sonnet 5", "Claude Haiku 4.5"
@@ -714,6 +714,17 @@ def test_project_catalog_is_valid_and_has_required_vendors():
     assert {"Gemini 3.8 Flash", "Gemini 3.7 Flash", "Gemini 3.6 Flash"} <= set(catalog_canons(catalog, "overseas"))
     assert "Grok 4.6" in catalog_canons(catalog, "overseas")
     assert "Kimi K3" in catalog_canons(catalog, "domestic")
+    # 2026-12-24 补录新型号；小米 MiMo 与豆包按用户拍板移出主流目录
+    dom_canons = set(catalog_canons(catalog, "domestic"))
+    ovs_canons = set(catalog_canons(catalog, "overseas"))
+    assert {
+        "GLM-5.4", "Qwen4-Max", "Kimi K3.1 Pro", "Kimi K3.2 Flash",
+        "MiniMax M4", "MiniMax M3.1 Flash",
+    } <= dom_canons
+    assert {
+        "Gemini Carbon", "Gemini Neon", "Gemini Helium", "Gemini Hydrogen", "Grok 4.7",
+    } <= ovs_canons
+    assert not any(c.startswith(("MiMo", "Doubao")) for c in dom_canons)
 
 
 def test_project_catalog_claude_official_models_have_exact_api_ids():

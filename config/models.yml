@@ -20,16 +20,26 @@ models:
     aliases: [GLM-5.3, glm-5.3]
   - canonical: GLM-5.3-Flash
     aliases: [GLM-5.3-Flash, glm-5.3-flash, GLM 5.3 Flash, z-ai/glm-5.3-flash, zai-org/glm-5.3-flash]
+  - canonical: GLM-5.4
+    aliases: [GLM-5.4, glm-5.4]
   - canonical: Kimi K2.6
     aliases: [kimi-k2.6, Kimi K2.6]
   - canonical: Kimi K2.7 Code
     aliases: [kimi-k2.7-code, Kimi K2.7 Code]
   - canonical: Kimi K3
     aliases: [kimi-k3, Kimi K3, moonshotai/kimi-k3]
+  - canonical: Kimi K3.1 Pro
+    aliases: [kimi-k3.1-pro, Kimi K3.1 Pro]
+  - canonical: Kimi K3.2 Flash
+    aliases: [kimi-k3.2-flash, Kimi K3.2 Flash]
   - canonical: MiniMax M2.7
     aliases: [MiniMax-M2.7, minimax-m2.7]
   - canonical: MiniMax M3
     aliases: [MiniMax-M3, minimax-m3, MiniMax M3]
+  - canonical: MiniMax M4
+    aliases: [MiniMax-M4, minimax-m4, MiniMax M4]
+  - canonical: MiniMax M3.1 Flash
+    aliases: [MiniMax-M3.1-Flash, minimax-m3.1-flash, MiniMax M3.1 Flash]
   - canonical: Doubao Seed 2.1 Pro
     aliases: [doubao-seed-2.1-pro, Doubao-Seed-2.1-Pro]
   - canonical: Doubao Seed 2.1 Turbo
@@ -44,6 +54,8 @@ models:
     aliases: [qwen3.8-max, Qwen3.8-Max]
   - canonical: Qwen3.8 Flash
     aliases: [qwen3.8-flash, Qwen3.8-Flash, Qwen3.8 Flash]
+  - canonical: Qwen4-Max
+    aliases: [qwen4-max, Qwen4-Max]
   - canonical: DeepSeek V4.1 Flash
     aliases: [DeepSeek-V4.1-Flash, deepseek-v4.1-flash, deepseek-flash, DeepSeek V4.1 Flash]
   - canonical: MiMo V2.5 Pro

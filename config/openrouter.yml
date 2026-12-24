@@ -80,6 +80,21 @@ whitelist:
     model: Gemini 3.7 Flash
     note: 2026-08 新 Flash 主力
     note: Gemini 主力（gemini 官方源映射需要）
+  - id: google/gemini-4-carbon
+    model: Gemini Carbon
+    note: Gemini 4 旗舰推理代号 Carbon（2026-11-10 发布，接替已弃用 gemini-4-argon）
+  - id: google/gemini-4-neon
+    model: Gemini Neon
+    note: Gemini 4 均衡旗舰代号 Neon（2026-11-18 发布）
+  - id: google/gemini-helium
+    model: Gemini Helium
+    note: Gemini 4 高吞吐主力代号 Helium（2026-12-18 发布，官方 API ID 无 4- 前缀）
+  - id: google/gemini-4-hydrogen
+    model: Gemini Hydrogen
+    note: Gemini 4 轻量编码代号 Hydrogen（2026-11-12 发布）
+  - id: x-ai/grok-4.7
+    model: Grok 4.7
+    note: 2026-09-21 xAI API 发布旗舰（grok 官方源映射需要）
   - id: x-ai/grok-4.6
     model: Grok 4.6
     note: 2026-08 新旗舰

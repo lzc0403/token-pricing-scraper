@@ -238,6 +238,12 @@ def test_watchlist_all_configured_targets_matched():
     recs.append({"model_raw": "qwen3.8-flash"})
     recs.append({"model_raw": "mimo-v2.5"})
     recs.append({"model_raw": "mimo-v2.5-pro"})
+    # 2026-12-24 补录国内新型号 synthetic records
+    for raw in (
+        "GLM-5.4", "qwen4-max", "kimi-k3.1-pro", "kimi-k3.2-flash",
+        "MiniMax-M4", "MiniMax-M3.1-Flash",
+    ):
+        recs.append({"model_raw": raw})
     _, watch = matcher.build_watchlist(recs, MODELS_CFG)
     canons = {r["canonical"] for r in watch}
     targets = {m["canonical"] for m in MODELS_CFG["models"]}
@@ -806,3 +812,147 @@ def test_openai_zh_short_long_context_tiers():
     r4o = by_key[("GPT-4o", "default")]
     assert (r4o["input"], r4o["output"], r4o["cache_hit"]) == (2.5, 10.0, 1.25)
     assert r4o["official_featured"] is False
+
+
+# --------------------------------------------------------------------------- #
+# 2026-12-24 官网改版后的新布局单元测试（不依赖真实 data/）
+# --------------------------------------------------------------------------- #
+def test_kimi_merged_single_page_multi_table_headers():
+    """K3 表带合并组表头 + 5m/1h 缓存写入列；缓存命中必须取「缓存命中」而非写入价。"""
+    html = """
+    <html><body>
+    <table>
+      <tr><th>模型</th><th>基础 tokens</th><th></th><th>上下文缓存</th><th></th><th></th></tr>
+      <tr><th>名称</th><th>输入</th><th>输出</th><th>缓存命中</th><th>缓存写入（5min）</th><th>缓存写入（1h）</th></tr>
+      <tr><td>kimi-k3.2-flash</td><td>¥2.00 / MTok</td><td>¥8.00 / MTok</td><td>¥0.04 / MTok</td><td>¥2.00</td><td>¥4.00</td></tr>
+      <tr><td>kimi-k3.1-pro</td><td>¥13.00 / MTok</td><td>¥68.00 / MTok</td><td>¥1.30 / MTok</td><td>¥13.00</td><td>¥26.00</td></tr>
+    </table>
+    <table>
+      <tr><th>Model</th><th>Base tokens</th><th>Prompt caching</th></tr>
+      <tr><th>Name</th><th>Input</th><th>Output</th><th>Cached Input</th><th>5m writes</th><th>1h writes</th></tr>
+      <tr><td>kimi-k3.1-pro</td><td>$2.00</td><td>$10.00</td><td>$0.20</td><td>$2.00</td><td>$4.00</td></tr>
+    </table>
+    </body></html>
+    """
+    inst = _get_scraper_class("kimi")({"id": "kimi", "currency": "CNY"})
+    rs = inst.parse(html)
+    assert [r["model_raw"] for r in rs] == ["kimi-k3.2-flash", "kimi-k3.1-pro"]
+    assert (rs[0]["input"], rs[0]["output"], rs[0]["cache_hit"]) == (2.0, 8.0, 0.04)
+    assert rs[0]["cache_write"] is None
+    assert (rs[1]["input"], rs[1]["output"], rs[1]["cache_hit"]) == (13.0, 68.0, 1.3)
+
+
+def test_minimax_new_table_promo_and_highspeed_excluded():
+    """MiniMax 新 <table>：划线原价+折后价取折后价；排除 M4-Highspeed 与 M4-Internal。"""
+    html = """
+    <table>
+      <tr><th>模型</th><th>输入长度</th><th>输入价格</th><th>输出价格</th><th>缓存命中</th></tr>
+      <tr><td>MiniMax-M4</td><td>≤ 1M</td><td>5.00</td><td>20.00</td><td>0.30</td></tr>
+      <tr><td>MiniMax-M4-Highspeed</td><td>≤ 1M</td><td>10.00</td><td>40.00</td><td>0.60</td></tr>
+      <tr><td>MiniMax-M3.1-Flash</td><td>≤ 1M</td><td>1.00</td><td>4.00</td><td>0.10</td></tr>
+      <tr><td>MiniMax-M3</td><td>≤ 512K</td><td><del>4.20</del> 2.10</td><td><del>16.8</del> 8.4</td><td>0.42</td></tr>
+    </table>
+    """
+    inst = _get_scraper_class("minimax")({"id": "minimax", "currency": "CNY"})
+    rs = inst.parse(html)
+    names = {r["model_raw"] for r in rs}
+    assert "MiniMax-M4-Highspeed" not in names and "MiniMax-M4" in names
+    by_name = {r["model_raw"]: r for r in rs}
+    assert (by_name["MiniMax-M4"]["input"], by_name["MiniMax-M4"]["output"], by_name["MiniMax-M4"]["cache_hit"]) == (5.0, 20.0, 0.3)
+    assert (by_name["MiniMax-M3"]["input"], by_name["MiniMax-M3"]["output"]) == (2.1, 8.4)
+
+
+def test_bigmodel_card_layout_and_exclusions():
+    """BigModel 新卡片：排除 OCR / TTS / 视觉 V 系列；划线原价排除。"""
+    html = """
+    <div class="card-body">
+      <div class="card-title">GLM-5.4</div>
+      <table class="price-table">
+        <tr><td>上下文</td><td>1M</td></tr>
+        <tr><td>输入单价</td><td>8元 / M</td></tr>
+        <tr><td>输出单价</td><td>28元 / M</td></tr>
+        <tr><td>缓存命中</td><td>2元 / M</td></tr>
+      </table>
+    </div>
+    <div class="card-body">
+      <div class="card-title">GLM-OCR</div>
+      <table class="price-table"><tr><td>输入单价</td><td>1元 / M</td></tr><tr><td>输出单价</td><td>1元 / M</td></tr></table>
+    </div>
+    <div class="service-card">
+      <div class="card-title">GLM-5.3-Flash</div>
+      <div class="field-group"><span class="field-label">输入价格</span><span class="field-value"><del>0.8</del> 0.4元</span></div>
+      <div class="field-group"><span class="field-label">输出价格</span><span class="field-value">2.8元</span></div>
+    </div>
+    """
+    inst = _get_scraper_class("bigmodel")({"id": "bigmodel", "currency": "CNY"})
+    rs = inst.parse(html)
+    assert {r["model_raw"] for r in rs} == {"GLM-5.4", "GLM-5.3-Flash"}
+    m54 = next(r for r in rs if r["model_raw"] == "GLM-5.4")
+    assert (m54["input"], m54["output"], m54["cache_hit"]) == (8.0, 28.0, 2.0)
+
+
+def test_gemini_markdown_layout_gemini4_codenames():
+    """Gemini 新版 Markdown 转义表：4 代号系列解析，已弃用 Argon 不收录。"""
+    import html as _h
+    inner = (
+        "## Gemini Helium {#gemini-helium}\n"
+        "<table><tr><th>Tier</th><th>Free</th><th>Paid</th></tr>"
+        "<tr><td>Input price</td><td>Free</td><td>$1.50</td></tr>"
+        "<tr><td>Output price</td><td>Free</td><td>$7.50</td></tr>"
+        "<tr><td>Context caching</td><td>—</td><td>$0.075</td></tr></table>\n"
+        "## Gemini 4 Argon {#gemini-4-argon}\n"
+        "<table><tr><td>Input price</td><td>Free</td><td>$4.00</td></tr></table>\n"
+    )
+    page = f"<noscript><pre>{_h.escape(inner)}</pre></noscript>"
+    # 解析器对 html.unescape 后的文本匹配（与实际官网 noscript 流程一致）
+    inst = _get_scraper_class("gemini")({"id": "gemini", "currency": "USD"})
+    unescaped = inst.parse(page) or None
+    if not unescaped:
+        rs = inst.parse(_h.unescape(page))
+    else:
+        rs = unescaped
+    by_name = {r["model_raw"]: r for r in rs}
+    assert "Gemini Helium" in by_name
+    assert "Argon" not in " ".join(by_name)
+    h = by_name["Gemini Helium"]
+    assert (h["input"], h["output"], h["cache_hit"]) == (1.5, 7.5, 0.075)
+    assert h["openrouter_id"] == "google/gemini-helium"
+
+
+def test_grok_47_standard_and_long_context():
+    """Grok 4.7 标准档与 ≥200K 长上下文档分列。"""
+    import json as _json
+    payload = {"clusterConfigs": [{"languageModels": [{
+        "name": "grok-4.7",
+        "promptTextTokenPrice": "20000", "completionTextTokenPrice": "60000",
+        "cachedPromptTokenPrice": "5000",
+        "promptTextTokenPriceLongContext": "40000", "completionTokenPriceLongContext": "120000",
+        "cachedPromptTokenPriceLongContext": "10000",
+        "longContextThreshold": "200000", "maxPromptLength": 500000,
+    }]}]}
+    page = f"<script>globalThis.__XAI_PUBLIC_MODELS__ = {_json.dumps(payload)};</script>"
+    inst = _get_scraper_class("grok")({"id": "grok", "currency": "USD"})
+    rs = inst.parse(page)
+    by_c = {r["condition"]: r for r in rs}
+    assert by_c["default"]["input"] == 2.0 and by_c["default"]["output"] == 6.0
+    assert by_c["长上下文 · ≥200K"]["input"] == 4.0 and by_c["长上下文 · ≥200K"]["output"] == 12.0
+    assert by_c["default"]["openrouter_id"] == "x-ai/grok-4.7"
+
+
+def test_bailian_qwen4_max_explicit_cache_and_highspeed_separate():
+    """百炼：qwen4-max 收录；内嵌显式缓存价优先；highspeed 不并入标准版。"""
+    import json as _json
+    body = """
+    <table>
+      <tr><th>模型</th><th>阶梯</th><th>输入</th><th>输出</th></tr>
+      <tr><td>qwen4-max<br/>上下文缓存享有折扣</td><td>0&lt;Token≤1M</td><td>10元</td><td>30元</td></tr>
+      <tr><td>kimi-k3.1-pro</td><td>默认</td><td>13元缓存命中输入：1.3元</td><td>68元</td></tr>
+      <tr><td>kimi-k3.1-pro-highspeed</td><td>默认</td><td>26元缓存命中输入：1.3元</td><td>136元</td></tr>
+    </table>
+    """
+    page = _json.dumps({"data": {"content": body}})
+    inst = _get_scraper_class("bailian")({"id": "aliyun_bailian", "currency": "CNY"})
+    by_raw = {r["model_raw"]: r for r in inst.parse(page)}
+    assert (by_raw["qwen4-max"]["input"], by_raw["qwen4-max"]["output"], by_raw["qwen4-max"]["cache_hit"]) == (10.0, 30.0, 2.0)
+    assert (by_raw["kimi-k3.1-pro"]["input"], by_raw["kimi-k3.1-pro"]["cache_hit"]) == (13.0, 1.3)
+    assert by_raw["kimi-k3.1-pro-highspeed"]["input"] == 26.0

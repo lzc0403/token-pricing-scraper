@@ -9,7 +9,8 @@
 2. 新版：无 <h1>~<h4> 标签，模型标题以纯文本 ``## Gemini 3.8 Flash {#gemini-3.8-flash}``
    出现，其后第一张 <table> 即 Standard 档。
 
-收录口径（2026-09 起）：Gemini 只保留 3.8 / 3.7 / 3.6 Flash。
+收录口径（2026-12 更新）：Gemini 4 在册四代号（Carbon / Neon / Helium / Hydrogen，
+Argon 已弃用不收录）+ 3.8 / 3.7 / 3.6 Flash。
 官网 2026-12 已移除 3.7 Flash 条目，保留映射以便回归时自动恢复，不编造价格。
 
 促销价陷阱：Paid Tier 单元格形如
@@ -34,7 +35,14 @@ from parsel import Selector
 from scrapers.base import BaseScraper
 
 # h2 / Markdown 标题 → OpenRouter id（白名单通道用）。仅收录站内在册文本模型。
+# Gemini 4 系列官网采用代号命名（Carbon/Neon/Helium/Hydrogen）：
+# - gemini-4-argon 已于 2026-12-15 弃用并路由至 gemini-4-carbon，不再单列收录
+# - Gemini Helium 官方模型 ID 为 gemini-helium（无 4- 前缀）
 _MODEL_OR_ID: Dict[str, str] = {
+    "Gemini Carbon": "google/gemini-4-carbon",
+    "Gemini Neon": "google/gemini-4-neon",
+    "Gemini Helium": "google/gemini-helium",
+    "Gemini Hydrogen": "google/gemini-4-hydrogen",
     "Gemini 3.8 Flash": "google/gemini-3.8-flash",
     "Gemini 3.7 Flash": "google/gemini-3.7-flash",
     "Gemini 3.6 Flash": "google/gemini-3.6-flash",

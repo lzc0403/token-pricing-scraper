@@ -218,6 +218,7 @@ _OFFICIAL_SINGLE: Tuple[Tuple[str, str], ...] = (
     ("MiniMax", "minimax"),
     # Qwen3.8 Flash 官网价取百炼（Hologres 侧为其 1.2 倍加价口径），须先于通用 "Qwen"
     ("Qwen3.8 Flash", "aliyun_bailian"),
+    ("Qwen4-Max", "aliyun_bailian"),
     ("Qwen", "aliyun"),
     ("Doubao", "volcengine"),
     ("MiMo", "mimo"),

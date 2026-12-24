@@ -54,18 +54,24 @@ OFFICIAL_SOURCE: Dict[str, str] = {
     # 智谱官方
     "GLM-5.1": "bigmodel",
     "GLM-5.2": "bigmodel",
+    "GLM-5.4": "bigmodel",
     # Kimi 官方
     "Kimi K3": "kimi",
     "Kimi K2.6": "kimi",
     "Kimi K2.7 Code": "kimi",
+    "Kimi K3.1 Pro": "kimi",
+    "Kimi K3.2 Flash": "kimi",
     # MiniMax 官方
     "MiniMax M2.7": "minimax",
     "MiniMax M3": "minimax",
+    "MiniMax M4": "minimax",
+    "MiniMax M3.1 Flash": "minimax",
     # 通义千问官方（阿里云）
     "Qwen3.7 Max": "aliyun",
     "Qwen3.7 Plus": "aliyun",
-    # Qwen3.8-Flash 官方 API 原价取百炼（Hologres 侧为其 1.2 倍加价口径）
+    # Qwen3.8-Flash / Qwen4-Max 官方 API 原价取百炼（Hologres 侧存在加价口径）
     "Qwen3.8 Flash": "aliyun_bailian",
+    "Qwen4-Max": "aliyun_bailian",
     # 小米 MiMo 官方（platform.xiaomimimo.com）
     "MiMo V2.5 Pro": "mimo",
     "MiMo V2.5": "mimo",
@@ -91,12 +97,17 @@ OFFICIAL_SOURCE: Dict[str, str] = {
     "Claude Sonnet 4.6": "anthropic",
     "Claude Sonnet 4.5": "anthropic",
     "Claude Haiku 4.5": "anthropic",
-    # Google Gemini 官方（ai.google.dev，USD）——只收 3.8/3.7/3.6 Flash
+    # Google Gemini 官方（ai.google.dev → aistudio.google.com，USD）
     "Gemini 3.8 Flash": "gemini",
     "Gemini 3.7 Flash": "gemini",
     "Gemini 3.6 Flash": "gemini",
+    "Gemini Carbon": "gemini",
+    "Gemini Neon": "gemini",
+    "Gemini Helium": "gemini",
+    "Gemini Hydrogen": "gemini",
     # xAI Grok 官方（docs.x.ai，USD）
     "Grok 4.6": "grok",
+    "Grok 4.7": "grok",
 }
 
 # 渠道源：非官网聚合/转售渠道
@@ -114,17 +125,23 @@ MAINSTREAM_SORT_ORDER: List[str] = [
     "DeepSeek V4 Flash",
     "DeepSeek V3.2",
     # 通义千问
+    "Qwen4-Max",
     "Qwen3.7 Max",
     "Qwen3.7 Plus",
     "Qwen3.8 Flash",
     # 智谱
+    "GLM-5.4",
     "GLM-5.2",
     "GLM-5.1",
     # Kimi
+    "Kimi K3.1 Pro",
+    "Kimi K3.2 Flash",
     "Kimi K3",
     "Kimi K2.7 Code",
     "Kimi K2.6",
     # MiniMax
+    "MiniMax M4",
+    "MiniMax M3.1 Flash",
     "MiniMax M3",
     "MiniMax M2.7",
     # 小米 MiMo
@@ -150,9 +167,14 @@ MAINSTREAM_SORT_ORDER: List[str] = [
     "Claude Sonnet 4.6",
     "Claude Sonnet 4.5",
     "Claude Haiku 4.5",
+    "Gemini Helium",
+    "Gemini Carbon",
+    "Gemini Neon",
+    "Gemini Hydrogen",
     "Gemini 3.8 Flash",
     "Gemini 3.7 Flash",
     "Gemini 3.6 Flash",
+    "Grok 4.7",
 ]
 
 # 国内厂商顺序（与 config/mainstream_models.yml 目录一致）
@@ -204,14 +226,20 @@ MODEL_ORDER: List[str] = [
     "DeepSeek V4 Pro",
     "DeepSeek V4 Flash",
     "DeepSeek V3.2",
+    "Qwen4-Max",
     "Qwen3.7 Max",
     "Qwen3.7 Plus",
     "Qwen3.8 Flash",
+    "GLM-5.4",
     "GLM-5.2",
     "GLM-5.1",
+    "Kimi K3.1 Pro",
+    "Kimi K3.2 Flash",
     "Kimi K3",
     "Kimi K2.7 Code",
     "Kimi K2.6",
+    "MiniMax M4",
+    "MiniMax M3.1 Flash",
     "MiniMax M3",
     "MiniMax M2.7",
     "MiMo V2.5 Pro",
@@ -237,9 +265,14 @@ MODEL_ORDER: List[str] = [
     "Claude Sonnet 4.5",
     "Claude Haiku 4.5",
     "Claude 5",
+    "Gemini Helium",
+    "Gemini Carbon",
+    "Gemini Neon",
+    "Gemini Hydrogen",
     "Gemini 3.8 Flash",
     "Gemini 3.7 Flash",
     "Gemini 3.6 Flash",
+    "Grok 4.7",
 ]
 
 # 国内模型（筛选用：仅国内模型）
@@ -249,13 +282,19 @@ DOMESTIC_MODELS = {
     "DeepSeek V3.2",
     "Qwen3.7 Max",
     "Qwen3.7 Plus",
+    "Qwen4-Max",
     "GLM-5.1",
     "GLM-5.2",
+    "GLM-5.4",
     "Kimi K2.6",
     "Kimi K3",
     "Kimi K2.7 Code",
+    "Kimi K3.1 Pro",
+    "Kimi K3.2 Flash",
     "MiniMax M2.7",
     "MiniMax M3",
+    "MiniMax M4",
+    "MiniMax M3.1 Flash",
     "Doubao Seed 2.1 Pro",
     "Doubao Seed 2.1 Turbo",
     "Seedance 2.0",

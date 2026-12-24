@@ -45,10 +45,10 @@
     bailian.console.aliyun.com/cn-beijing?tab=doc#/doc/?type=model&url=2987148
     （doc id 2987148 = /model-studio/model-pricing）。静态帮助 JSON 含全量定价表
     （元/百万 tokens）。仅取国内（全球/大陆）价，跳过「国际/美国/日本」区域行。
-    缓存命中价按用户给定规则 = 输入单价 × 20% 计算（页面仅标注「上下文缓存享有折扣」）。
-    覆盖 DeepSeek / GLM / Kimi / MiniMax 等转售模型；Qwen 主流型号（3.7-Max/Plus）由
-    aliyun（Hologres）源负责，本源仅额外收录 qwen3.8-flash —— 该模型 2026-09 起在售，
-    Hologres 侧为其 1.2 倍加价口径，官方 API 原价以百炼为准，故由本源作为其官网价来源。
+    缓存命中优先取单元格显式「缓存命中输入：X元」，无显式值时按输入单价 × 20% 估算。
+    覆盖 DeepSeek / GLM / Kimi / MiniMax 等模型；Qwen 主流型号（3.7-Max/Plus）由
+    aliyun（Hologres）源负责，本源额外收录 qwen3.8-flash 与 qwen4-max —— 官方 API
+    原价以百炼为准（Hologres 侧存在加价口径）。不剥除 -highspeed 后缀以免串价。
 
 - id: volcengine
   name: 火山引擎
@@ -95,7 +95,10 @@
   parser: bigmodel
   currency: CNY
   js: true
-  note: 智谱国内站（open.bigmodel.cn，CNY）。与 `zai`（国际站 docs.z.ai，USD）区分展示。
+  note: >-
+    智谱国内站（open.bigmodel.cn，CNY）。与 `zai`（国际站 docs.z.ai，USD）区分展示。
+    2026-12 页面改为 div.card-body / div.service-card 卡片布局，解析器遍历卡片提取
+    输入单价 / 输出单价 / 缓存命中 / 上下文（排除 OCR / TTS / 视觉 V 系列），GLM-5.4 等新款由此收录。
 
 - id: zai
   name: 智谱Z.ai
@@ -123,43 +126,44 @@
 
 - id: minimax
   name: MiniMax
-  url: https://platform.minimaxi.com/subscribe/token-plan?tab=api-enterprise
+  url: https://platform.minimax.cn/docs/pricing/overview?tab=api-enterprise
   parser: minimax
   currency: CNY
   js: true
+  note: >-
+    MiniMax 国内开放平台模型定价页（platform.minimax.cn，原 minimaxi.com 301 至此，CNY）。
+    2026-12 改版回标准 <table>（模型 / 输入长度区间 / 输入价格 / 输出价格 / 缓存命中），
+    促销格含划线原价与折后价时取最后一个数字（折后实际价）；只取标准档首次出现行，
+    排除 -Highspeed 与内部型号。与旧 grid 卡片布局向后兼容。
 
 - id: kimi
   name: Kimi
+  url: https://platform.kimi.com/docs/pricing/chat
   urls:
-    - https://platform.kimi.com/docs/pricing/chat-k3
-    - https://platform.kimi.com/docs/pricing/chat-k26
-    - https://platform.kimi.com/docs/pricing/chat-k25
-    - https://platform.kimi.com/docs/pricing/chat-k27-code
+    - https://platform.kimi.com/docs/pricing/chat
   parser: kimi
   currency: CNY
   js: true
   note: >-
-    Kimi 官方中文站（platform.kimi.com，CNY 结算），模型定价入口
-    /docs/pricing/chat。各模型子页（chat-k3 / chat-k26 / chat-k25 /
-    chat-k27-code）为定义式表格：模型 / 计费单位 / 输入价格（缓存命中）/
-    输入价格（缓存未命中）/ 输出价格 / 上下文窗口。与 kimi_ai（国际站 USD）区分展示。
+    Kimi 官方中文站（platform.kimi.com，CNY 结算）。2026-12 起 chat-k3 / chat-k26 等
+    子页 301 合并到 /docs/pricing/chat 单页多表：K3 表含合并组表头（模型 | 基础 tokens |
+    上下文缓存），第二行为列名（名称 | 输入 | 输出 | 缓存命中 | 缓存写入 5min / 1h）；
+    K2 表无缓存写入列。解析器自动定位表头行并跳过缓存写入列，缓存命中取「缓存命中」列。
+    与 kimi_ai（国际站 USD）区分展示。
 
 - id: kimi_ai
   name: Kimi国际站
   url: https://platform.kimi.ai/docs/pricing/chat
   urls:
-    - https://platform.kimi.ai/docs/pricing/chat-k3
-    - https://platform.kimi.ai/docs/pricing/chat-k26
-    - https://platform.kimi.ai/docs/pricing/chat-k25
-    - https://platform.kimi.ai/docs/pricing/chat-k27-code
+    - https://platform.kimi.ai/docs/pricing/chat
   parser: kimi
   currency: USD
   js: true
   note: >-
-    Kimi 官方国际站（platform.kimi.ai，USD 结算），模型定价入口
-    /docs/pricing/chat。子页结构与中文站一致，表头为英文（Model / Unit /
-    Input Price (Cache Hit) / Input Price (Cache Miss) / Output Price /
-    Context Window），解析器已兼容双语表头。与 kimi（国内站 CNY）区分展示。
+    Kimi 官方国际站（platform.kimi.ai，USD 结算），与中文站同为合并后的
+    /docs/pricing/chat 单页多表。英文列名为 Name / Input / Output / Cached Input /
+    5m writes / 1h writes，解析器已兼容（缓存命中匹配 Cached Input，排除 writes）。
+    与 kimi（国内站 CNY）区分展示。
 
 - id: mimo
   name: 小米MiMo
@@ -233,8 +237,9 @@
     h3 分档（Standard/Batch/Flex/Priority），只取 Standard 档 Paid Tier 列。
     促销单元格形如「$0.75 through December 31, 2026.$1.50 starting January 1, 2027.」，
     解析器按日期取当前生效价（促销未过期取促销价，过期取标准价）。
-    收录口径（2026-09 起）：Gemini 只保留 3.8 / 3.7 / 3.6 Flash 三个在售主力，
-    其余（3.5 Pro / 3.5 Flash / 2.5 Pro / 2.5 Flash）已下架不收录。
+    2026-12 页面 301 到 aistudio.google.com/docs/pricing，正文在 noscript Markdown 表格中。
+    收录口径（2026-12 更新）：Gemini 4 系列四个在册代号（Carbon / Neon / Helium / Hydrogen，
+    已弃用 Argon 不收）+ 3.8 / 3.7 / 3.6 Flash（3.7 若官网撤下则无行）。
 
 - id: grok
   name: xAI Grok
@@ -248,7 +253,7 @@
   tier2_skip: true
   note: >-
     xAI 官方模型页（docs.x.ai，USD）。模型数据内嵌于 globalThis.__XAI_PUBLIC_MODELS__
-    JSON（price / 10000 = USD per 1M tokens）。收录 Grok 4.6，标准档与长上下文档
+    JSON（price / 10000 = USD per 1M tokens）。收录 Grok 4.7 / 4.6，标准档与长上下文档
     （prompt ≥200K 全量按高档计）分列，缓存命中价单列。官网无缓存写入价字段，
     cache_write 恒为 None。canonical 由 openrouter.yml 白名单同 id 映射。
 

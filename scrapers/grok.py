@@ -18,10 +18,10 @@
 grok-4.6 示例：input "20000" → $2.0/M；cached "5000" → $0.5/M；output "60000" → $6.0/M。
 
 收录策略：
-- 只收站内在册模型（Grok 4.6）；长上下文档用 condition 区分
+- 只收站内在册模型（Grok 4.7 / Grok 4.6）；长上下文档用 condition 区分
   （「长上下文 · ≥200K」），与 OpenAI 官网分档口径一致。
 - 官网无缓存写入价字段 → cache_write 恒为 None。
-- canonical 由 openrouter.yml 白名单同 id 映射（source=grok，白名单 id=x-ai/grok-4.6）。
+- canonical 由 openrouter.yml 白名单同 id 映射（source=grok，白名单 id=x-ai/grok-4.7 等）。
 """
 
 from __future__ import annotations
@@ -39,6 +39,7 @@ _SCALE = 10_000
 
 # 模型名 → OpenRouter id（白名单通道用）。仅收录站内在册模型。
 _MODEL_OR_ID: Dict[str, str] = {
+    "grok-4.7": "x-ai/grok-4.7",
     "grok-4.6": "x-ai/grok-4.6",
 }
 

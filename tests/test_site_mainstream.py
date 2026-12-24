@@ -22,10 +22,10 @@ def test_site_data_merges_catalog_canons_into_filters():
     assert catalog_canons <= set(data["filter_meta"]["models"])
 
 
-def test_site_data_has_six_domestic_vendor_slots():
+def test_site_data_has_five_domestic_vendor_slots():
     data = site._build_site_data(os.path.join(ROOT, "data"))
     assert [v["id"] for v in data["mainstream_sections"]["domestic"]] == [
-        "deepseek", "qwen", "glm", "kimi", "minimax", "mimo", "doubao"
+        "deepseek", "qwen", "glm", "kimi", "minimax"
     ]
 
 
@@ -146,7 +146,7 @@ def test_domestic_vendor_groups_and_release_split(tmp_path):
     domestic = html[domestic_start:overseas_start]
 
     vgroups = re.findall(r'data-vendor-group="([^"]+)"', domestic)
-    assert vgroups[:7] == ["deepseek", "qwen", "glm", "kimi", "minimax", "mimo", "doubao"]
+    assert vgroups[:5] == ["deepseek", "qwen", "glm", "kimi", "minimax"]
 
     # DeepSeek 卡片只有近半年新品 V4.1 Flash；V4 Pro / V3.2 进历史表而非卡片
     card_canons = re.findall(r'<article class="model-pick" data-canonical="([^"]+)"', domestic)
@@ -155,13 +155,17 @@ def test_domestic_vendor_groups_and_release_split(tmp_path):
     assert "DeepSeek V4 Pro" not in card_canons
     assert "DeepSeek V3.2" in re.findall(r'<tr class="ms-legacy-row" data-canonical="([^"]+)"', domestic)
 
-    # 海外 GPT-4o 收录在册但不做卡片（2024 年发布）；小米已下线型号不做卡片
+    # 海外 GPT-4o 收录在册但不做卡片（2024 年发布）
     overseas = html[overseas_start:]
     overseas_cards = re.findall(r'<article class="model-pick" data-canonical="([^"]+)"', overseas)
     assert "GPT-4o" not in overseas_cards
     assert 'data-canonical="GPT-4o"' in overseas
-    assert "MiMo V2.5 Pro" not in card_canons
-    assert "已于 2026-10-21 官方下线" in domestic
+
+    # 小米 MiMo / 豆包按用户拍板彻底移出国内主流区（卡片与早期型号表都不出现）
+    assert "mimo" not in vgroups
+    assert "doubao" not in vgroups
+    assert "MiMo" not in domestic
+    assert "Doubao" not in domestic
 
 
 def test_official_rows_vendor_grouped_with_qwen_cache(tmp_path):

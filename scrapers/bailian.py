@@ -15,13 +15,12 @@ DeepSeek 来源类型区分：
 - 非 DeepSeek 模型（GLM / Kimi / MiniMax）condition=None。
 
 解析规则：
-- 仅取模型 ID 命中目标家族（deepseek / glm / kimi / minimax / qwen3.8-flash）的行；
+- 仅取模型 ID 命中目标家族（deepseek / glm / kimi / minimax / qwen3.8-flash / qwen4-max）的行；
   Qwen 其余型号仍由 aliyun（Hologres）源负责，此处仅额外收录
-  **qwen3.8-flash**（2026-09 新增在售主力，Hologres 侧定价为其 1.2 倍加价口径，
-  官方 API 原价以百炼为准，故由本源作为该模型官网价来源）。
+  **qwen3.8-flash** 与 **qwen4-max**（官方 API 原价以百炼为准，Hologres 侧存在加价口径）。
 - 跳过「国际 / 美国 / 日本」区域行，仅保留国内（全球 / 大陆，无区域标记或「全球」）价。
 - 模型 ID 去噪：剥离 kimi/ 与 MiniMax/ 命名空间前缀、日期快照（-2026-xx-xx）、
-  -us / -preview / -exp / -fast / -highspeed 后缀，取基准名
+  -us / -preview / -exp / -fast 后缀，取基准名（保留 -highspeed 避免与标准版混淆）
   （如 deepseek-v4-flash、MiniMax-M3、kimi-k3）。
 - 价格列：取行内形如「数字元」的两个单元格（输入 / 输出）。
 - 缓存命中价按用户给定规则 = 输入单价 × 0.2 计算
@@ -38,11 +37,14 @@ from typing import Any, Dict, List, Optional
 from scrapers.base import BaseScraper, clean_price
 
 # 后缀清洗：日期快照 / 短快照号 / 区域或预览标记
-_SUFFIX = re.compile(r"-(?:\d{4}-\d{2}-\d{2}|\d{4}|us|preview|exp|fast|highspeed)$", re.IGNORECASE)
+_SUFFIX = re.compile(r"-(?:\d{4}-\d{2}-\d{2}|\d{4}|us|preview|exp|fast)$", re.IGNORECASE)
 _OVERSEAS_MARK = ("国际", "美国", "日本")
-_TARGET_PREFIX = ("deepseek", "glm", "kimi", "minimax", "qwen3.8-flash")
-# 严格匹配「数字元」价格单元格（排除「原价2元 限时8折」「100万Token」等）
-_PRICE_CELL = re.compile(r"^\s*\d+(?:\.\d+)?\s*元\s*$")
+_TARGET_PREFIX = ("deepseek", "glm", "kimi", "minimax", "qwen3.8-flash", "qwen4-max")
+# 匹配「数字元」价格单元格，兼容「13元缓存命中输入：1.3元」内嵌缓存价写法
+# （排除「原价2元 限时8折」「100万Token」等）
+_PRICE_CELL = re.compile(
+    r"^\s*(\d+(?:\.\d+)?)\s*元(?:\s*缓存命中输入[：:]\s*(\d+(?:\.\d+)?)\s*元)?\s*$"
+)
 # 用户给定：缓存命中 = 输入单价 × 20%
 CACHE_HIT_RATIO = 0.2
 
@@ -51,9 +53,11 @@ def _norm_id(raw: str) -> Optional[str]:
     """模型 ID 去噪，返回基准名；非目标家族返回 None。"""
     if not raw:
         return None
-    # 去掉命名空间前缀（kimi/ 、MiniMax/ 等）
+    # 去掉命名空间前缀（kimi/ 、MiniMax/ 、ZHIPU/ 等）
     mid = raw.split("/")[-1].strip()
-    # 取首个空白前基础名（去掉「上下文缓存享有折扣」等注释）
+    # 去掉紧贴或分隔的「上下文缓存享有折扣」注释（部分单元格无空格直接粘连）
+    mid = re.sub(r"\s*上下文缓存.*$", "", mid).strip()
+    # 取首个空白前基础名
     mid = mid.split()[0].strip() if mid.split() else mid
     # 去日期 / 后缀
     while True:
@@ -114,7 +118,12 @@ class BailianScraper(BaseScraper):
                 if norm in seen:
                     continue
                 seen.add(norm)
-                cache = round(inp * CACHE_HIT_RATIO, 6) if inp is not None else None
+                explicit_cache = _PRICE_CELL.match(price_cells[-2])
+                exp_val = explicit_cache.group(2) if explicit_cache else None
+                if exp_val is not None:
+                    cache = float(exp_val)
+                else:
+                    cache = round(inp * CACHE_HIT_RATIO, 6) if inp is not None else None
                 # DeepSeek 来源类型：页面无「原厂直供」标记 → 阿里云自部署
                 if norm.startswith("deepseek"):
                     condition = "阿里云自部署"

@@ -1,15 +1,15 @@
 """Kimi 开放平台 Token 定价解析器。
 
-定价页（chat-k3 / chat-k2.6 / chat-k2.5 / chat-k2.7-code）为一张定义式表格：
-首行表头（模型 / 计费单位 / 输入价格（缓存命中）/ 输入价格（缓存未命中）/
-输出价格 / 上下文窗口），其后每行一个模型。本解析器按表头关键词定位列，
-抽取缓存命中 / 输入 / 输出价格与上下文窗口。
+定价页（2026-12 改版后合并为 https://platform.kimi.com/docs/pricing/chat 单页）：
+- 页面含多张 <table>（K3 系列表、K2 系列表）。
+- K3 表首行是合并分组表头「模型 | 基础 tokens | 上下文缓存」，第二行才是列名：
+  「名称 | 输入 | 输出 | 缓存命中 | 缓存写入（5min） | 缓存写入（1h）」。
+- K2 表列名为「名称 | 输入 | 输出 | 缓存命中」。
+- 旧版子页（chat-k3 / chat-k26 等）为单层表头：
+  「模型 | 计费单位 | 输入价格（缓存命中） | 输入价格（缓存未命中） | 输出价格 | 上下文窗口」。
 
-中英文双站兼容：
-- platform.kimi.com（中文站）：表头为中文，价格 CNY
-- platform.kimi.ai（国际站）：表头为英文（Model / Input Price (Cache Hit) /
-  Input Price (Cache Miss) / Output Price / Context Window），价格 USD
-两站表结构一致，仅表头语言不同；本解析器同时匹配中英文关键词。
+兼容中英文表头与上述版式：按表头关键词定位列，价格单元格形如「¥13.00 / MTok」
+或「¥1.10」，取首个金额数字；缓存命中只取「缓存命中 / Cache Hit」列（不与缓存写入混淆）。
 """
 
 from __future__ import annotations
@@ -18,58 +18,99 @@ from typing import Any, Dict, List, Optional
 
 from scrapers.base import BaseScraper, clean_price
 
+_MODEL_EXACT = {"名称", "模型", "model", "model name", "name"}
+_OUT_EXACT = {"输出", "output"}
+
+
+def _header_cells(row: Any) -> List[str]:
+    return [
+        " ".join(c.xpath("string(.)").get(default="").split())
+        for c in row.css("td,th")
+    ]
+
+
+def _find_col(header: List[str], exact: set, contains: tuple, exclude: tuple = ()) -> int:
+    for i, h in enumerate(header):
+        hl = h.lower()
+        if hl in exact or h in exact:
+            return i
+    for i, h in enumerate(header):
+        hl = h.lower()
+        if any(k in h or k in hl for k in contains) and not any(k in h or k in hl for k in exclude):
+            return i
+    return -1
+
+
+def _locate_columns(header: List[str]) -> Optional[Dict[str, int]]:
+    i_model = _find_col(header, _MODEL_EXACT, ("模型", "model"))
+    i_output = _find_col(header, _OUT_EXACT, ("输出价格", "output price"), exclude=("缓存", "cache"))
+    if i_output < 0:
+        for i, h in enumerate(header):
+            if ("输出" in h or "output" in h.lower()) and ("缓存" not in h and "cache" not in h.lower()):
+                i_output = i
+                break
+    i_input = _find_col(header, set(), ("缓存未命中", "cache miss", "cache_miss"))
+    if i_input < 0:
+        i_input = _find_col(header, {"输入", "input"}, ("输入价格", "input price"), exclude=("缓存", "cache"))
+    if i_input < 0:
+        i_input = _find_col(header, set(), ("输入", "input"), exclude=("缓存", "cache"))
+    if i_model < 0 or i_input < 0 or i_output < 0:
+        return None
+    i_cache = _find_col(header, set(), ("缓存命中", "cache hit", "cache_hit", "cached input"))
+    i_ctx = _find_col(header, set(), ("上下文", "context window", "context"))
+    return {
+        "model": i_model,
+        "input": i_input,
+        "output": i_output,
+        "cache": i_cache,
+        "ctx": i_ctx,
+    }
+
 
 class KimiScraper(BaseScraper):
-    """解析 Kimi 平台模型价格表。"""
+    """解析 Kimi 平台模型价格表（单页多表 / 旧版多 URL 单表均可）。"""
 
     def parse(self, html: str) -> List[Dict[str, Any]]:
         from parsel import Selector
 
         sel = Selector(text=html)
-        tables = sel.css("table")
-        if not tables:
-            return []
-        rows = tables[0].css("tr")
-        if len(rows) < 2:
-            return []
-
-        header = [c.xpath("string(.)").get(default="").strip() for c in rows[0].css("td,th")]
-
-        def idx_of(*keywords: str) -> int:
-            for i, h in enumerate(header):
-                hl = h.lower()
-                if any(kw in h or kw in hl for kw in keywords):
-                    return i
-            return -1
-
-        i_model = idx_of("模型", "model")
-        i_cache = idx_of("缓存命中", "cache hit", "cache_hit")
-        # 输入价 = 输入价格（缓存未命中）。注意 col「输入价格（缓存命中）」也含
-        # 「输入价格」子串，若用 idx_of("输入价格") 会误匹配到缓存命中列，
-        # 必须用「缓存未命中」精确匹配（排除缓存命中列）。
-        i_input = idx_of("缓存未命中", "cache miss", "cache_miss")
-        if i_input < 0:
-            i_input = idx_of("输入价格", "input price")
-        i_output = idx_of("输出价格", "output price")
-        i_ctx = idx_of("上下文", "context window", "context")
-        if i_model < 0 or i_input < 0 or i_output < 0:
-            return []
-
         records: List[Dict[str, Any]] = []
-        for row in rows[1:]:
-            cells = [c.xpath("string(.)").get(default="").strip() for c in row.css("td,th")]
-            if len(cells) <= max(i_model, i_input, i_output):
+        seen: set = set()
+
+        for table in sel.css("table"):
+            rows = table.css("tr")
+            if len(rows) < 2:
                 continue
-            model = cells[i_model].strip()
-            if not model:
+            header_idx = -1
+            cols: Optional[Dict[str, int]] = None
+            for r_idx in range(min(4, len(rows))):
+                found = _locate_columns(_header_cells(rows[r_idx]))
+                if found is not None:
+                    header_idx = r_idx
+                    cols = found
+                    break
+            if cols is None or header_idx < 0:
                 continue
-            rec = self._rec(
-                model_raw=model,
-                input=clean_price(cells[i_input]),
-                output=clean_price(cells[i_output]),
-                cache_hit=clean_price(cells[i_cache]) if i_cache >= 0 else None,
-                context=cells[i_ctx].strip() if (i_ctx >= 0 and i_ctx < len(cells)) else None,
-                condition=None,
-            )
-            records.append(rec)
+
+            for row in rows[header_idx + 1:]:
+                cells = [
+                    " ".join(c.xpath("string(.)").get(default="").split())
+                    for c in row.css("td,th")
+                ]
+                max_idx = max(cols["model"], cols["input"], cols["output"])
+                if len(cells) <= max_idx:
+                    continue
+                model = cells[cols["model"]].strip()
+                if not model or model.lower() in _MODEL_EXACT or model in seen:
+                    continue
+                seen.add(model)
+                rec = self._rec(
+                    model_raw=model,
+                    input=clean_price(cells[cols["input"]]),
+                    output=clean_price(cells[cols["output"]]),
+                    cache_hit=clean_price(cells[cols["cache"]]) if 0 <= cols["cache"] < len(cells) else None,
+                    context=cells[cols["ctx"]].strip() if 0 <= cols["ctx"] < len(cells) else None,
+                    condition=None,
+                )
+                records.append(rec)
         return records
