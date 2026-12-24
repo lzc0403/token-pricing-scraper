@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23 14:14:38",
-  "today": "2026-12-23",
+  "generated_at": "2026-12-24 07:21:29",
+  "today": "2026-12-24",
   "warning_days": 30,
   "alerts": [
     {
       "model": "Gemini 3.6 Flash",
       "source": "gemini",
-      "source_label": "Google Gemini / Model Garden",
+      "source_label": "Google Gemini / Google Cloud 模型广场",
       "url": null,
       "until": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "urgency": "critical",
       "fields": [
         {
@@ -41,7 +41,7 @@
           "pct": 100.0
         }
       ],
-      "message": "Gemini 3.6 Flash（Google Gemini / Model Garden）优惠价截至 2026-12-31（剩 8 天），届时按官网标准价恢复",
+      "message": "Gemini 3.6 Flash（Google Gemini / Google Cloud 模型广场）优惠价截至 2026-12-31（剩 7 天），届时按官网标准价恢复",
       "also_sources": [
         "gemini",
         "model_garden"
@@ -50,10 +50,10 @@
     {
       "model": "Gemini 3.7 Flash",
       "source": "model_garden",
-      "source_label": "Model Garden",
+      "source_label": "Google Cloud 模型广场",
       "url": null,
       "until": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "urgency": "critical",
       "fields": [
         {
@@ -71,7 +71,7 @@
           "pct": 100.0
         }
       ],
-      "message": "Gemini 3.7 Flash（Model Garden）优惠价截至 2026-12-31（剩 8 天），届时按官网标准价恢复",
+      "message": "Gemini 3.7 Flash（Google Cloud 模型广场）优惠价截至 2026-12-31（剩 7 天），届时按官网标准价恢复",
       "also_sources": [
         "model_garden"
       ]
@@ -79,10 +79,10 @@
     {
       "model": "Gemini 3.8 Flash",
       "source": "gemini",
-      "source_label": "Google Gemini / Model Garden",
+      "source_label": "Google Gemini / Google Cloud 模型广场",
       "url": null,
       "until": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "urgency": "critical",
       "fields": [
         {
@@ -114,7 +114,7 @@
           "pct": 100.0
         }
       ],
-      "message": "Gemini 3.8 Flash（Google Gemini / Model Garden）优惠价截至 2026-12-31（剩 8 天），届时按官网标准价恢复",
+      "message": "Gemini 3.8 Flash（Google Gemini / Google Cloud 模型广场）优惠价截至 2026-12-31（剩 7 天），届时按官网标准价恢复",
       "also_sources": [
         "gemini",
         "model_garden"

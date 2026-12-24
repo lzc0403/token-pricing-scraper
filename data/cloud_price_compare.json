@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23 14:14:38",
+  "generated_at": "2026-12-24 07:21:29",
   "stats": {
-    "compared": 59,
-    "same": 57,
+    "compared": 60,
+    "same": 58,
     "higher": 0,
     "lower": 2,
-    "no_official_match": 21
+    "no_official_match": 20
   },
   "pairs": [
     {
@@ -2504,20 +2504,26 @@
       "cloud_source": "model_garden_partner",
       "cloud_label": "Model Garden 合作模型 (Global)",
       "official_source": "grok",
-      "status": "no_official_match",
+      "status": "same",
       "max_io_diff_pct": 0.0,
       "fields": {
         "input": {
           "cloud": 2.0,
-          "official": null
+          "official": 2.0,
+          "diff": 0.0,
+          "pct": 0.0
         },
         "output": {
           "cloud": 6.0,
-          "official": null
+          "official": 6.0,
+          "diff": 0.0,
+          "pct": 0.0
         },
         "cache_hit": {
           "cloud": 0.5,
-          "official": null
+          "official": 0.5,
+          "diff": 0.0,
+          "pct": 0.0
         },
         "cache_write": {
           "cloud": null,

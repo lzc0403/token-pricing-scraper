@@ -8,12 +8,17 @@ aliyun_bailian,glm-5.1,6.0,24.0,1.2,,,,,1M tokens,CNY,6.0,24.0,GLM-5.1,yes
 aliyun_bailian,glm-5.2,8.0,28.0,1.6,,,,,1M tokens,CNY,8.0,28.0,GLM-5.2,no
 aliyun_bailian,glm-5.3,8.0,28.0,1.6,,,,,1M tokens,CNY,8.0,28.0,GLM-5.3,yes
 aliyun_bailian,glm-5.3-flash,0.8,2.8,0.16,,,,,1M tokens,CNY,0.8,2.8,GLM-5.3-Flash,yes
+aliyun_bailian,glm-5.4,8.0,28.0,1.6,,,,,1M tokens,CNY,8.0,28.0,GLM-5.4,yes
 aliyun_bailian,kimi-k2.6,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,Kimi K2.6,yes
 aliyun_bailian,kimi-k2.7-code,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,Kimi K2.7 Code,yes
 aliyun_bailian,kimi-k3,20.0,100.0,4.0,,,,,1M tokens,CNY,20.0,100.0,Kimi K3,yes
+aliyun_bailian,kimi-k3.1-pro,13.0,68.0,1.3,,,,,1M tokens,CNY,13.0,68.0,Kimi K3.1 Pro,yes
 aliyun_bailian,minimax-m2.7,2.1,8.4,0.42,,,,,1M tokens,CNY,2.1,8.4,MiniMax M2.7,yes
-aliyun_bailian,minimax-m3,4.2,16.8,0.84,,,,,1M tokens,CNY,4.2,16.8,MiniMax M3,yes
+aliyun_bailian,minimax-m3,4.2,16.8,0.84,,,,,1M tokens,CNY,4.2,16.8,MiniMax M3,no
+aliyun_bailian,minimax-m3.1-flash,1.0,4.0,0.2,,,,,1M tokens,CNY,1.0,4.0,MiniMax M3.1 Flash,yes
+aliyun_bailian,minimax-m4,5.0,20.0,1.0,,,,,1M tokens,CNY,5.0,20.0,MiniMax M4,yes
 aliyun_bailian,qwen3.8-flash,0.8,2.7,0.16,,,,,1M tokens,CNY,0.8,2.7,Qwen3.8 Flash,yes
+aliyun_bailian,qwen4-max,10.0,30.0,2.0,,,,,1M tokens,CNY,10.0,30.0,Qwen4-Max,yes
 anthropic,Claude Fable 5,10.0,50.0,1.0,12.5,,200K,,1M tokens,USD,70.0,350.0,Claude Fable 5,yes
 anthropic,Claude Fable 5.1,10.0,50.0,0.25,12.5,,200K,,1M tokens,USD,70.0,350.0,Claude Fable 5.1,yes
 anthropic,Claude Fable 5.2,8.0,40.0,0.2,10.0,,200K,,1M tokens,USD,56.0,280.0,Claude Fable 5.2,yes
@@ -39,9 +44,11 @@ atlascloud,GLM 5.1,1.26,3.96,0.234,,,202K,,1M tokens,USD,8.82,27.72,GLM-5.1,no
 atlascloud,GLM 5.2,0.938,2.948,0.174,,,1.04858M,,1M tokens,USD,6.566,20.636,GLM-5.2,yes
 atlascloud,GLM 5.3,1.4,4.4,0.26,,,1.04858M,,1M tokens,USD,9.8,30.8,GLM-5.3,no
 atlascloud,GLM 5.3 Flash,0.15,0.5,0.03,,,1.04858M,,1M tokens,USD,1.05,3.5,GLM-5.3-Flash,no
+atlascloud,GLM 5.4,1.4,4.4,0.26,,,1.04858M,,1M tokens,USD,9.8,30.8,GLM-5.4,no
 atlascloud,Kimi K2.6,0.95,4.0,0.16,,,262K,,1M tokens,USD,6.65,28.0,Kimi K2.6,no
 atlascloud,Kimi K2.7 Code,0.95,4.0,0.16,,,262K,,1M tokens,USD,6.65,28.0,Kimi K2.7 Code,no
 atlascloud,Kimi K3,3.0,15.0,0.3,,,1.04858M,,1M tokens,USD,21.0,105.0,Kimi K3,no
+atlascloud,Kimi K3.1 Pro,2.0,10.0,0.2,,,1.04858M,,1M tokens,USD,14.0,70.0,Kimi K3.1 Pro,no
 atlascloud,Qwen3.7 Max,2.5,7.5,0.5,,,1M,,1M tokens,USD,17.5,52.5,Qwen3.7 Max,no
 atlascloud,Qwen3.7 Plus,0.4,1.6,0.08,,,1M,,1M tokens,USD,2.8,11.2,Qwen3.7 Plus,no
 atlascloud,Qwen3.8 Max,1.4,4.2,0.175,,,1M,,1M tokens,USD,9.8,29.4,Qwen3.8 Max,yes
@@ -75,14 +82,36 @@ azure_openai,GPT-6.2 Sol,2.0,10.0,0.1,2.5,,1M,短文本 · ≤272K,1M tokens,USD
 azure_openai,GPT-6.2 Sol,4.0,15.0,0.2,5.0,,1M,长文本 · >272K,1M tokens,USD,28.0,105.0,GPT-6.2 Sol,no
 azure_openai,GPT-6.3 Astra,8.0,40.0,0.4,10.0,,1M,短文本 · ≤272K,1M tokens,USD,56.0,280.0,GPT-6.3 Astra,yes
 azure_openai,GPT-6.3 Astra,16.0,60.0,0.8,20.0,,1M,长文本 · >272K,1M tokens,USD,112.0,420.0,GPT-6.3 Astra,no
+bigmodel,GLM-5.3-Flash,0.8,2.8,0.23,,,1M,,1M tokens,CNY,0.8,2.8,GLM-5.3-Flash,yes
+bigmodel,GLM-5.4,8.0,28.0,2.0,,,1M,,1M tokens,CNY,8.0,28.0,GLM-5.4,yes
 deepseek,deepseek-v4-pro,9.0,27.0,0.3,,,1M,峰谷计费,1M tokens,CNY,9.0,27.0,DeepSeek V4 Pro,yes
 deepseek,deepseek-flash,2.0,8.0,0.04,,,1M,峰谷计费,1M tokens,CNY,2.0,8.0,DeepSeek V4.1 Flash,yes
 deepseek_us,deepseek-v4-pro,1.32,3.96,0.044,,,1M,峰谷计费,1M tokens,USD,9.24,27.72,DeepSeek V4 Pro,no
 deepseek_us,deepseek-flash,0.3,1.2,0.006,,,1M,峰谷计费,1M tokens,USD,2.1,8.4,DeepSeek V4.1 Flash,no
 gemini,Gemini 3.6 Flash,0.75,3.75,0.075,,0.5,1M,,1M tokens,USD,5.25,26.25,Gemini 3.6 Flash,yes
 gemini,Gemini 3.8 Flash,0.75,3.75,0.075,,0.5,1M,,1M tokens,USD,5.25,26.25,Gemini 3.8 Flash,yes
+gemini,Gemini Carbon,4.0,20.0,0.2,,,1M,,1M tokens,USD,28.0,140.0,Gemini Carbon,yes
+gemini,Gemini Helium,1.5,7.5,0.075,,,1M,,1M tokens,USD,10.5,52.5,Gemini Helium,yes
+gemini,Gemini Hydrogen,1.5,7.5,0.075,,,1M,,1M tokens,USD,10.5,52.5,Gemini Hydrogen,yes
+gemini,Gemini Neon,3.0,15.0,0.15,,,1M,,1M tokens,USD,21.0,105.0,Gemini Neon,yes
 grok,grok-4.6,2.0,6.0,0.5,,,500K,default,1M tokens,USD,14.0,42.0,Grok 4.6,yes
 grok,grok-4.6,4.0,12.0,1.0,,,500K,长上下文 · ≥200K,1M tokens,USD,28.0,84.0,Grok 4.6,no
+grok,grok-4.7,2.0,6.0,0.5,,,500K,default,1M tokens,USD,14.0,42.0,Grok 4.7,yes
+grok,grok-4.7,4.0,12.0,1.0,,,500K,长上下文 · ≥200K,1M tokens,USD,28.0,84.0,Grok 4.7,no
+kimi,kimi-k2.6,6.5,27.0,1.1,,,,,1M tokens,CNY,6.5,27.0,Kimi K2.6,yes
+kimi,kimi-k2.7-code,6.5,27.0,1.3,,,,,1M tokens,CNY,6.5,27.0,Kimi K2.7 Code,yes
+kimi,kimi-k3,20.0,100.0,2.0,,,,,1M tokens,CNY,20.0,100.0,Kimi K3,yes
+kimi,kimi-k3.1-pro,13.0,68.0,1.3,,,,,1M tokens,CNY,13.0,68.0,Kimi K3.1 Pro,yes
+kimi,kimi-k3.2-flash,2.0,8.0,0.04,,,,,1M tokens,CNY,2.0,8.0,Kimi K3.2 Flash,yes
+kimi_ai,kimi-k2.6,0.95,4.0,0.16,,,,,1M tokens,USD,6.65,28.0,Kimi K2.6,no
+kimi_ai,kimi-k2.7-code,0.95,4.0,0.19,,,,,1M tokens,USD,6.65,28.0,Kimi K2.7 Code,no
+kimi_ai,kimi-k3,3.0,15.0,0.3,,,,,1M tokens,USD,21.0,105.0,Kimi K3,no
+kimi_ai,kimi-k3.1-pro,2.0,10.0,0.2,,,,,1M tokens,USD,14.0,70.0,Kimi K3.1 Pro,no
+kimi_ai,kimi-k3.2-flash,0.3,1.2,0.006,,,,,1M tokens,USD,2.1,8.4,Kimi K3.2 Flash,no
+minimax,MiniMax-M3,2.1,8.4,0.42,,,1M,输入 ≤ 512K,1M tokens,CNY,2.1,8.4,MiniMax M3,yes
+minimax,MiniMax-M3,4.2,16.8,0.84,,,1M,输入 512K – 1M,1M tokens,CNY,4.2,16.8,MiniMax M3,no
+minimax,MiniMax-M3.1-Flash,1.0,4.0,0.1,,,1M,,1M tokens,CNY,1.0,4.0,MiniMax M3.1 Flash,yes
+minimax,MiniMax-M4,5.0,20.0,0.3,,,1M,,1M tokens,CNY,5.0,20.0,MiniMax M4,yes
 model_garden,Gemini 3.6 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.6 Flash,yes
 model_garden,Gemini 3.7 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.7 Flash,yes
 model_garden,Gemini 3.8 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.8 Flash,yes
@@ -171,3 +200,4 @@ zai,GLM-5.1,1.4,4.4,0.26,,,,,1M tokens,USD,9.8,30.8,GLM-5.1,no
 zai,GLM-5.2,1.4,4.4,0.26,,,,,1M tokens,USD,9.8,30.8,GLM-5.2,no
 zai,GLM-5.3,1.4,4.4,0.26,,,,,1M tokens,USD,9.8,30.8,GLM-5.3,no
 zai,GLM-5.3-Flash,0.15,0.5,0.03,,,,,1M tokens,USD,1.05,3.5,GLM-5.3-Flash,no
+zai,GLM-5.4,1.4,4.4,0.26,,,,,1M tokens,USD,9.8,30.8,GLM-5.4,no

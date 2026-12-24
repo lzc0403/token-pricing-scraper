@@ -1,18 +1,18 @@
 # 大模型 Token 定价周报
 
-> 生成时间：2026-12-23 14:14:39
+> 生成时间：2026-12-24 07:21:29
 
 ## ⏰ 官方优惠期到期提醒（需调价）
 
-🔴 **Gemini 3.6 Flash**（Google Gemini / Model Garden）｜优惠截至 2026-12-31（剩 8 天）
+🔴 **Gemini 3.6 Flash**（Google Gemini / Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 7 天）
 　　输入：$0.75 → $1.5 +100%
 　　输出：$3.75 → $7.5 +100%
 　　缓存命中：$0.075 → $0.15 +100%
 　　缓存存储（$/1M/小时）：$0.5 → $1 +100%
-🔴 **Gemini 3.7 Flash**（Model Garden）｜优惠截至 2026-12-31（剩 8 天）
+🔴 **Gemini 3.7 Flash**（Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 7 天）
 　　输入：$0.75 → $1.5 +100%
 　　输出：$3.75 → $7.5 +100%
-🔴 **Gemini 3.8 Flash**（Google Gemini / Model Garden）｜优惠截至 2026-12-31（剩 8 天）
+🔴 **Gemini 3.8 Flash**（Google Gemini / Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 7 天）
 　　输入：$0.75 → $1.5 +100%
 　　输出：$3.75 → $7.5 +100%
 　　缓存命中：$0.075 → $0.15 +100%
@@ -81,8 +81,13 @@
 | GLM-5.3 | zai | 9.8 ¥ | 30.8 ¥ | 0.26 USD | USD | 1.4 USD / 4.4 USD | - |
 | GLM-5.3-Flash | aliyun_bailian | 0.8 ¥ | 2.8 ¥ | 0.16 CNY | CNY | 0.8 CNY / 2.8 CNY | - |
 | GLM-5.3-Flash | atlascloud | 1.05 ¥ | 3.5 ¥ | 0.03 USD | USD | 0.15 USD / 0.5 USD | 1.04858M |
+| GLM-5.3-Flash | bigmodel | 0.8 ¥ | 2.8 ¥ | 0.23 CNY | CNY | 0.8 CNY / 2.8 CNY | 1M |
 | GLM-5.3-Flash | model_garden_partner | 1.05 ¥ | 3.5 ¥ | 0.03 USD | USD | 0.15 USD / 0.5 USD | 1M |
 | GLM-5.3-Flash | zai | 1.05 ¥ | 3.5 ¥ | 0.03 USD | USD | 0.15 USD / 0.5 USD | - |
+| GLM-5.4 | aliyun_bailian | 8 ¥ | 28 ¥ | 1.6 CNY | CNY | 8 CNY / 28 CNY | - |
+| GLM-5.4 | atlascloud | 9.8 ¥ | 30.8 ¥ | 0.26 USD | USD | 1.4 USD / 4.4 USD | 1.04858M |
+| GLM-5.4 | bigmodel | 8 ¥ | 28 ¥ | 2 CNY | CNY | 8 CNY / 28 CNY | 1M |
+| GLM-5.4 | zai | 9.8 ¥ | 30.8 ¥ | 0.26 USD | USD | 1.4 USD / 4.4 USD | - |
 | GPT-4o | azure_openai | 17.5 ¥ | 70 ¥ | 1.25 USD | USD | 2.5 USD / 10 USD | 1M |
 | GPT-4o | openai | 17.5 ¥ | 70 ¥ | 1.25 USD | USD | 2.5 USD / 10 USD | 1M |
 | GPT-5.2 | azure_openai | 12.25 ¥ | 98 ¥ | 0.175 USD | USD | 1.75 USD / 14 USD | 1M |
@@ -165,6 +170,10 @@
 | Gemini 3.7 Flash | model_garden | 5.25 ¥ | 26.25 ¥ | 0.075 USD | USD | 0.75 USD / 3.75 USD | 1M |
 | Gemini 3.8 Flash | gemini | 5.25 ¥ | 26.25 ¥ | 0.075 USD | USD | 0.75 USD / 3.75 USD | 1M |
 | Gemini 3.8 Flash | model_garden | 5.25 ¥ | 26.25 ¥ | 0.075 USD | USD | 0.75 USD / 3.75 USD | 1M |
+| Gemini Carbon | gemini | 28 ¥ | 140 ¥ | 0.2 USD | USD | 4 USD / 20 USD | 1M |
+| Gemini Helium | gemini | 10.5 ¥ | 52.5 ¥ | 0.075 USD | USD | 1.5 USD / 7.5 USD | 1M |
+| Gemini Hydrogen | gemini | 10.5 ¥ | 52.5 ¥ | 0.075 USD | USD | 1.5 USD / 7.5 USD | 1M |
+| Gemini Neon | gemini | 21 ¥ | 105 ¥ | 0.15 USD | USD | 3 USD / 15 USD | 1M |
 | Grok 4.1 Fast Non-Reasoning | model_garden_partner | 1.4 ¥ | 3.5 ¥ | 0.05 USD | USD | 0.2 USD / 0.5 USD | 1M |
 | Grok 4.1 Fast Reasoning | model_garden_partner | 1.4 ¥ | 3.5 ¥ | 0.05 USD | USD | 0.2 USD / 0.5 USD | 1M |
 | Grok 4.20 Non-Reasoning | model_garden_partner | 8.75 ¥ | 17.5 ¥ | 0.2 USD | USD | 1.25 USD / 2.5 USD | 1M |
@@ -173,16 +182,36 @@
 | Grok 4.6 | grok | 14 ¥ | 42 ¥ | 0.5 USD | USD | 2 USD / 6 USD | 500K |
 | Grok 4.6 | grok | 28 ¥ | 84 ¥ | 1 USD | USD | 4 USD / 12 USD | 500K |
 | Grok 4.6 | model_garden_partner | 14 ¥ | 42 ¥ | 0.5 USD | USD | 2 USD / 6 USD | 1M |
+| Grok 4.7 | grok | 14 ¥ | 42 ¥ | 0.5 USD | USD | 2 USD / 6 USD | 500K |
+| Grok 4.7 | grok | 28 ¥ | 84 ¥ | 1 USD | USD | 4 USD / 12 USD | 500K |
 | Grok 4.7 | model_garden_partner | 14 ¥ | 42 ¥ | 0.5 USD | USD | 2 USD / 6 USD | 1M |
 | Kimi K2.6 | aliyun_bailian | 6.5 ¥ | 27 ¥ | 1.3 CNY | CNY | 6.5 CNY / 27 CNY | - |
 | Kimi K2.6 | atlascloud | 6.65 ¥ | 28 ¥ | 0.16 USD | USD | 0.95 USD / 4 USD | 262K |
+| Kimi K2.6 | kimi | 6.5 ¥ | 27 ¥ | 1.1 CNY | CNY | 6.5 CNY / 27 CNY | - |
+| Kimi K2.6 | kimi_ai | 6.65 ¥ | 28 ¥ | 0.16 USD | USD | 0.95 USD / 4 USD | - |
 | Kimi K2.7 Code | aliyun_bailian | 6.5 ¥ | 27 ¥ | 1.3 CNY | CNY | 6.5 CNY / 27 CNY | - |
 | Kimi K2.7 Code | atlascloud | 6.65 ¥ | 28 ¥ | 0.16 USD | USD | 0.95 USD / 4 USD | 262K |
+| Kimi K2.7 Code | kimi | 6.5 ¥ | 27 ¥ | 1.3 CNY | CNY | 6.5 CNY / 27 CNY | - |
+| Kimi K2.7 Code | kimi_ai | 6.65 ¥ | 28 ¥ | 0.19 USD | USD | 0.95 USD / 4 USD | - |
 | Kimi K3 | aliyun_bailian | 20 ¥ | 100 ¥ | 4 CNY | CNY | 20 CNY / 100 CNY | - |
 | Kimi K3 | atlascloud | 21 ¥ | 105 ¥ | 0.3 USD | USD | 3 USD / 15 USD | 1.04858M |
+| Kimi K3 | kimi | 20 ¥ | 100 ¥ | 2 CNY | CNY | 20 CNY / 100 CNY | - |
+| Kimi K3 | kimi_ai | 21 ¥ | 105 ¥ | 0.3 USD | USD | 3 USD / 15 USD | - |
+| Kimi K3.1 Pro | aliyun_bailian | 13 ¥ | 68 ¥ | 1.3 CNY | CNY | 13 CNY / 68 CNY | - |
+| Kimi K3.1 Pro | atlascloud | 14 ¥ | 70 ¥ | 0.2 USD | USD | 2 USD / 10 USD | 1.04858M |
+| Kimi K3.1 Pro | kimi | 13 ¥ | 68 ¥ | 1.3 CNY | CNY | 13 CNY / 68 CNY | - |
+| Kimi K3.1 Pro | kimi_ai | 14 ¥ | 70 ¥ | 0.2 USD | USD | 2 USD / 10 USD | - |
+| Kimi K3.2 Flash | kimi | 2 ¥ | 8 ¥ | 0.04 CNY | CNY | 2 CNY / 8 CNY | - |
+| Kimi K3.2 Flash | kimi_ai | 2.1 ¥ | 8.4 ¥ | 0.006 USD | USD | 0.3 USD / 1.2 USD | - |
 | Kimi-K2-Thinking | model_garden_partner | 4.2 ¥ | 17.5 ¥ | 0.06 USD | USD | 0.6 USD / 2.5 USD | 1M |
 | MiniMax M2.7 | aliyun_bailian | 2.1 ¥ | 8.4 ¥ | 0.42 CNY | CNY | 2.1 CNY / 8.4 CNY | - |
 | MiniMax M3 | aliyun_bailian | 4.2 ¥ | 16.8 ¥ | 0.84 CNY | CNY | 4.2 CNY / 16.8 CNY | - |
+| MiniMax M3 | minimax | 2.1 ¥ | 8.4 ¥ | 0.42 CNY | CNY | 2.1 CNY / 8.4 CNY | 1M |
+| MiniMax M3 | minimax | 4.2 ¥ | 16.8 ¥ | 0.84 CNY | CNY | 4.2 CNY / 16.8 CNY | 1M |
+| MiniMax M3.1 Flash | aliyun_bailian | 1 ¥ | 4 ¥ | 0.2 CNY | CNY | 1 CNY / 4 CNY | - |
+| MiniMax M3.1 Flash | minimax | 1 ¥ | 4 ¥ | 0.1 CNY | CNY | 1 CNY / 4 CNY | 1M |
+| MiniMax M4 | aliyun_bailian | 5 ¥ | 20 ¥ | 1 CNY | CNY | 5 CNY / 20 CNY | - |
+| MiniMax M4 | minimax | 5 ¥ | 20 ¥ | 0.3 CNY | CNY | 5 CNY / 20 CNY | 1M |
 | MiniMax-M2 | model_garden_partner | 2.1 ¥ | 8.4 ¥ | 0.03 USD | USD | 0.3 USD / 1.2 USD | 1M |
 | Qwen3-235B-A22B-Instruct | model_garden_partner | 1.54 ¥ | 6.16 ¥ | - | USD | 0.22 USD / 0.88 USD | 1M |
 | Qwen3-Coder-480B-A35B-Instruct | model_garden_partner | 1.54 ¥ | 12.6 ¥ | 0.022 USD | USD | 0.22 USD / 1.8 USD | 1M |
@@ -194,6 +223,7 @@
 | Qwen3.7 Plus | atlascloud | 2.8 ¥ | 11.2 ¥ | 0.08 USD | USD | 0.4 USD / 1.6 USD | 1M |
 | Qwen3.8 Flash | aliyun_bailian | 0.8 ¥ | 2.7 ¥ | 0.16 CNY | CNY | 0.8 CNY / 2.7 CNY | - |
 | Qwen3.8 Max | atlascloud | 9.8 ¥ | 29.4 ¥ | 0.175 USD | USD | 1.4 USD / 4.2 USD | 1M |
+| Qwen4-Max | aliyun_bailian | 10 ¥ | 30 ¥ | 2 CNY | CNY | 10 CNY / 30 CNY | - |
 
 ## 二、周环比变动
 
@@ -203,50 +233,27 @@
 
 | 源 | 状态 | 记录数 | 说明 |
 | --- | --- | ---: | --- |
+| zai | 成功 | 16 | 抓取 16 条 |
 | deepseek | 成功 | 2 | 抓取 2 条 |
 | deepseek_us | 成功 | 2 | 抓取 2 条 |
-| zai | 成功 | 16 | 抓取 16 条 |
 | openai | 成功 | 33 | 抓取 33 条 |
 | anthropic | 成功 | 16 | 抓取 16 条 |
-| gemini | 成功 | 2 | 抓取 2 条 |
-| atlascloud | 成功 | 120 | 抓取 120 条 |
-| grok | 成功 | 2 | 抓取 2 条 |
-| model_garden | 成功 | 3 | 抓取 3 条 |
 | aliyun | 成功 | 2 | 抓取 2 条 |
-| aliyun_bailian | 成功 | 34 | 抓取 34 条 |
+| gemini | 成功 | 6 | 抓取 6 条 |
+| grok | 成功 | 4 | 抓取 4 条 |
+| aliyun_bailian | 成功 | 32 | 抓取 32 条 |
+| atlascloud | 成功 | 101 | 抓取 101 条 |
 | model_garden_partner | 成功 | 47 | 抓取 47 条 |
+| model_garden | 成功 | 3 | 抓取 3 条 |
 | azure_openai | 成功 | 30 | 抓取 30 条 |
 | aliyun_intl | 成功 | 0 | 抓取 0 条 |
 | volcengine | 成功 | 0 | 抓取 0 条 |
 | volcengine_intl | 成功 | 0 | 抓取 0 条 |
 | tencent | 成功 | 0 | 抓取 0 条 |
 | tencent_cn | 成功 | 0 | 抓取 0 条 |
-| bigmodel | 成功 | 0 | 抓取 0 条 |
-| minimax | 成功 | 0 | 抓取 0 条 |
-| kimi | 成功 | 0 | 抓取 0 条 |
-| kimi_ai | 成功 | 0 | 抓取 0 条 |
+| bigmodel | 成功 | 3 | 抓取 3 条 |
+| minimax | 成功 | 4 | 抓取 4 条 |
+| kimi | 成功 | 7 | 抓取 7 条 |
+| kimi_ai | 成功 | 7 | 抓取 7 条 |
 | mimo | 成功 | 0 | 抓取 0 条 |
 | mimo_intl | 成功 | 0 | 抓取 0 条 |
-
-## ✅ 本轮自动登记的新模型
-
-| 模型 | 厂商 | 登记日 | 输入 $/1M | 输出 $/1M | 价格来源 |
-|---|---|---|---:|---:|---|
-| GPT-6.3 Astra | GPT | 2026-12-23 | $8 | $40 | 官网原价 |
-| GPT-6.2 Sol | GPT | 2026-12-23 | $2 | $10 | 官网原价 |
-| GPT-6.1 Terra | GPT | 2026-12-23 | $1 | $5 | 官网原价 |
-| GPT-6 Luna | GPT | 2026-12-23 | $0.1 | $0.5 | 官网原价 |
-| GPT-6.2 Astra | GPT | 2026-12-23 | $8 | $40 | 官网原价 |
-| GPT-6.1 Sol | GPT | 2026-12-23 | $2 | $10 | 官网原价 |
-| GPT-6 Sol | GPT | 2026-12-23 | $2 | $10 | 官网原价 |
-| GPT-5.4 | GPT | 2026-12-23 | $2.5 | $15 | 官网原价 |
-| GPT-5.4 Pro | GPT | 2026-12-23 | $30 | $180 | 官网原价 |
-| GPT-5.2 | GPT | 2026-12-23 | $1.75 | $14 | 官网原价 |
-| GPT-5.2 Pro | GPT | 2026-12-23 | $21 | $168 | 官网原价 |
-| Claude Fable 5.2 | Claude | 2026-12-23 | $8 | $40 | 官网原价 |
-| Claude Opus 5.6 | Claude | 2026-12-23 | $4 | $20 | 官网原价 |
-| Claude Sonnet 5.6 | Claude | 2026-12-23 | $2 | $10 | 官网原价 |
-| Claude Haiku 5.5 | Claude | 2026-12-23 | $0.1 | $0.5 | 官网原价 |
-| Claude Fable 5.1 | Claude | 2026-12-23 | $10 | $50 | 官网原价 |
-| Claude Opus 5.5 | Claude | 2026-12-23 | $4 | $20 | 官网原价 |
-| Claude Sonnet 5.5 | Claude | 2026-12-23 | $2 | $10 | 官网原价 |
