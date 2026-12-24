@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T08:02:11",
+  "fetched_at": "2026-12-24T10:12:40",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -13588,6 +13588,84 @@
           },
           "origin": {
             "base_price": "0.112"
+          }
+        }
+      },
+      {
+        "uuid": "ms-41c9ac1c1998",
+        "model": "mureka/mureka-v9.6/text-to-song",
+        "type": "Audio",
+        "displayName": "Mureka V9.6 Text-to-Song",
+        "profile": "Generate a complete song with vocals from your own lyrics or a short description, with optional genre, vocal gender, length and reference music.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-mureka-v9.6-text-to-song.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-mureka-v9.6-text-to-song.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-mureka-v9.6-text-to-song.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-mureka-v9.6-text-to-song.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-mureka-v9.6-text-to-song.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-mureka-v9.6-text-to-song.json",
+        "priority": 2500,
+        "categories": [
+          "TEXT-TO-AUDIO"
+        ],
+        "tags": [
+          "TEXT-TO-AUDIO",
+          "MUSIC",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t2nmriofpmc",
+        "familyName": "mureka-v9.6",
+        "familyDisplayName": "Mureka V9.6 Complete Vocal Song Generation",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.165"
+          },
+          "origin": {
+            "base_price": "0.165"
+          }
+        }
+      },
+      {
+        "uuid": "ms-f6dfabc3c5b7",
+        "model": "mureka/mureka-v9.6/text-to-instrumental",
+        "type": "Audio",
+        "displayName": "Mureka V9.6 Text-to-Instrumental",
+        "profile": "Generate instrumental music with no vocals from a short description, or a new track in the style of a reference piece.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-mureka-v9.6-text-to-instrumental.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-mureka-v9.6-text-to-instrumental.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-mureka-v9.6-text-to-instrumental.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-mureka-v9.6-text-to-instrumental.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-mureka-v9.6-text-to-instrumental.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-mureka-v9.6-text-to-instrumental.json",
+        "priority": 2500,
+        "categories": [
+          "TEXT-TO-AUDIO"
+        ],
+        "tags": [
+          "TEXT-TO-AUDIO",
+          "MUSIC",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t2nmriofpmc",
+        "familyName": "mureka-v9.6",
+        "familyDisplayName": "Mureka V9.6 Complete Vocal Song Generation",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.165"
+          },
+          "origin": {
+            "base_price": "0.165"
           }
         }
       },
