@@ -972,7 +972,7 @@ sections:
           cache_input_price: 12.5
         currency: USD
         unit: per_million_tokens
-        source_url: https://platform.claude.com/docs/zh-TW/about-claude/models/overview
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
         verified_at: '2026-07-19T14:30:00+08:00'
         featured: true
       - canonical: Claude Opus 5
@@ -994,7 +994,7 @@ sections:
             cache_output_price: 0.5
         currency: USD
         unit: per_million_tokens
-        source_url: https://platform.claude.com/docs/zh-TW/about-claude/models/overview
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
         verified_at: '2026-08-15T00:00:00+08:00'
         featured: true
       - canonical: Claude Opus 4.8
@@ -1016,7 +1016,7 @@ sections:
           cache_input_price: 6.25
         currency: USD
         unit: per_million_tokens
-        source_url: https://platform.claude.com/docs/zh-TW/about-claude/models/overview
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
         verified_at: '2026-07-19T14:30:00+08:00'
         featured: true
       - canonical: Claude Opus 4.7
@@ -1170,7 +1170,7 @@ sections:
           cache_input_price: 1.25
         currency: USD
         unit: per_million_tokens
-        source_url: https://platform.claude.com/docs/zh-TW/about-claude/models/overview
+        source_url: https://platform.claude.com/docs/en/about-claude/pricing
         verified_at: '2026-07-19T14:30:00+08:00'
         featured: true
       - canonical: Claude Fable 5.2
