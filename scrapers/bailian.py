@@ -120,6 +120,7 @@ class BailianScraper(BaseScraper):
                 seen.add(norm)
                 explicit_cache = _PRICE_CELL.match(price_cells[-2])
                 exp_val = explicit_cache.group(2) if explicit_cache else None
+                cache: Optional[float]
                 if exp_val is not None:
                     cache = float(exp_val)
                 else:
