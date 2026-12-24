@@ -357,7 +357,7 @@ sections:
           cache_input_price: 2.0
         currency: CNY
         unit: per_million_tokens
-        source_url: https://platform.moonshot.cn/docs/pricing
+        source_url: https://platform.kimi.com/docs/pricing/chat
         verified_at: '2026-07-19T14:30:00+08:00'
       - canonical: Kimi K2.7 Code
         display_name: Kimi K2.7 Code
@@ -377,7 +377,7 @@ sections:
           cache_input_price: 1.3
         currency: CNY
         unit: per_million_tokens
-        source_url: https://platform.moonshot.cn/docs/pricing
+        source_url: https://platform.kimi.com/docs/pricing/chat
         verified_at: '2026-07-19T14:30:00+08:00'
       - canonical: Kimi K2.6
         display_name: Kimi K2.6
@@ -397,7 +397,7 @@ sections:
           cache_input_price: 1.1
         currency: CNY
         unit: per_million_tokens
-        source_url: https://platform.moonshot.cn/docs/pricing
+        source_url: https://platform.kimi.com/docs/pricing/chat
         verified_at: '2026-07-19T14:30:00+08:00'
     - id: minimax
       name: MiniMax
@@ -465,7 +465,7 @@ sections:
             cache_input_price: 0.84
         currency: CNY
         unit: per_million_tokens
-        source_url: https://platform.minimaxi.com/document/Price
+        source_url: https://platform.minimax.cn/docs/pricing/overview?tab=api-enterprise
         verified_at: '2026-07-19T14:30:00+08:00'
       - canonical: MiniMax M2.7
         display_name: MiniMax M2.7
@@ -485,7 +485,7 @@ sections:
           cache_input_price: 0.42
         currency: CNY
         unit: per_million_tokens
-        source_url: https://platform.minimaxi.com/document/Price
+        source_url: https://platform.minimax.cn/docs/pricing/overview?tab=api-enterprise
         verified_at: '2026-07-19T14:30:00+08:00'
   overseas:
     title: 海外主流大模型

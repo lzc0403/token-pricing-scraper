@@ -1116,8 +1116,8 @@ _OFFICIAL_PAGE_URL = {
     "deepseek_us": "https://api-docs.deepseek.com/quick_start/pricing",
     "bigmodel": "https://bigmodel.cn/pricing",
     "zai": "https://docs.z.ai/guides/overview/pricing",
-    "kimi": "https://platform.moonshot.cn/docs/pricing/chat",
-    "minimax": "https://platform.minimaxi.com/document/Price",
+    "kimi": "https://platform.kimi.com/docs/pricing/chat",
+    "minimax": "https://platform.minimax.cn/docs/pricing/overview?tab=api-enterprise",
 }
 
 
