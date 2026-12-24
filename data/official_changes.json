@@ -11,6 +11,20 @@
       "date": "2026-12-24"
     },
     {
+      "canonical": "Grok 4.7",
+      "source": "grok",
+      "source_label": "Grok官网",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-24"
+    },
+    {
+      "canonical": "Grok 4.7",
+      "source": "grok",
+      "source_label": "Grok官网",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-24"
+    },
+    {
       "canonical": "GPT-6.3 Astra",
       "source": "openai",
       "source_label": "OpenAI官网",
@@ -393,20 +407,6 @@
       "source": "gemini",
       "source_label": "Gemini官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
-    },
-    {
-      "canonical": "Grok 4.7",
-      "source": "grok",
-      "source_label": "Grok官网",
-      "first_seen": "2026-12-24",
-      "date": "2026-12-24"
-    },
-    {
-      "canonical": "Grok 4.7",
-      "source": "grok",
-      "source_label": "Grok官网",
-      "first_seen": "2026-12-24",
       "date": "2026-12-24"
     },
     {
