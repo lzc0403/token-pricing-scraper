@@ -30,15 +30,27 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Type check (mypy)
+        id: mypy
         run: python -m mypy core/ scrapers/ main.py
       - name: Install Playwright Chromium
         # 从微软 CDN 下载约 100MB，美国节点可能慢；本地已有缓存则秒过
         run: playwright install --with-deps chromium
       - name: Run scraper
         id: scrape
-        # ⛔ 门禁：main.py 检测到 Tier1 high 级数据错误会以非零码退出，
+        # ⛔ 门禁：main.py 检测到 Tier1 high 级数据错误会以退出码 2 终止，
         # 这里不再 continue-on-error，失败直接中止 workflow，不部署坏数据。
-        run: python main.py
+        # 记录退出码供失败告警区分「数据门禁拦截」与「抓取异常」。
+        run: |
+          set +e
+          python main.py
+          code=$?
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" -eq 2 ]; then
+            echo "gate_failed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "gate_failed=false" >> "$GITHUB_OUTPUT"
+          fi
+          exit "$code"
         env:
           USD_CNY_RATE: ${{ secrets.USD_CNY_RATE }}
           # 价格变动推送（飞书/企微；未配置 secrets 则 notifier 内部静默跳过，不阻断）
@@ -46,10 +58,13 @@ jobs:
           WECOM_WEBHOOK_URL: ${{ secrets.WECOM_WEBHOOK_URL }}
           PRICE_KEYWORD: ${{ vars.PRICE_KEYWORD }}
       - name: Commit results
+        id: commit
         if: steps.scrape.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          # 推送前同步远端：抓取耗时约 5 分钟，期间人工代码提交会导致 push 非快进拒绝
+          git pull --rebase --autostash origin main
           # config/ 需一并提交：新旗舰自动登记会写入 openrouter.yml / new_models.yml / mainstream_models.yml
           git add data/ site/ config/
           git commit -m "chore: daily pricing update $(date +%F)" || echo "no changes"
@@ -59,31 +74,74 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue create --title "🔔 Token 定价变动 $(date +%F)" --body-file data/issue_body.md --label pricing
-      - name: Alert issue on data gate failure
-        # 门禁拦截时开 issue 告警，提醒人工处理，而不是静默吞掉坏数据
+      - name: Diagnose failure
+        id: diagnose
+        if: failure()
+        # 按真实失败步骤分类，避免把 mypy / git push 冲突误报成「数据门禁拦截」
+        run: |
+          if [ "${{ steps.scrape.outputs.gate_failed }}" = "true" ]; then
+            echo "kind=gate" >> "$GITHUB_OUTPUT"
+          elif [ "${{ steps.scrape.outcome }}" = "failure" ]; then
+            echo "kind=scrape" >> "$GITHUB_OUTPUT"
+          elif [ "${{ steps.mypy.outcome }}" = "failure" ]; then
+            echo "kind=mypy" >> "$GITHUB_OUTPUT"
+          elif [ "${{ steps.commit.outcome }}" = "failure" ]; then
+            echo "kind=commit" >> "$GITHUB_OUTPUT"
+          else
+            echo "kind=other" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Alert issue on failure
+        # 失败时开 issue 告警，提醒人工处理，而不是静默吞掉坏数据
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
+          FAIL_KIND: ${{ steps.diagnose.outputs.kind }}
         run: |
-          if [ -f data/audit_report.md ]; then
-            gh issue create --title "⛔ 数据门禁拦截 $(date +%F)" --body-file data/audit_report.md --label pricing
-          else
-            gh issue create --title "⛔ 抓取失败 $(date +%F)" --body "main.py 运行失败，数据未更新，需人工排查。" --label pricing
-          fi
+          case "$FAIL_KIND" in
+            gate)
+              if [ -f data/audit_report.md ]; then
+                gh issue create --title "⛔ 数据门禁拦截 $(date +%F)" --body-file data/audit_report.md --label pricing
+              else
+                gh issue create --title "⛔ 数据门禁拦截 $(date +%F)" --body "main.py 检测到 Tier1 high 级结构性数据错误，数据未更新，请查看 GitHub Actions 日志。" --label pricing
+              fi
+              ;;
+            scrape)
+              gh issue create --title "⛔ 抓取失败 $(date +%F)" --body "main.py 抓取异常（非数据门禁拦截），数据未更新，需人工排查。" --label pricing
+              ;;
+            mypy)
+              gh issue create --title "⛔ 代码检查失败 $(date +%F)" --body "mypy 类型检查未通过，抓取未执行，数据未更新，需人工排查。" --label pricing
+              ;;
+            commit)
+              gh issue create --title "⛔ 云端提交失败 $(date +%F)" --body "抓取与数据门禁均通过，但推送 data/ site/ config/ 到 GitHub 失败（多为并发提交导致的非快进冲突），本次未部署站点，需人工排查。" --label pricing
+              ;;
+            *)
+              gh issue create --title "⛔ 工作流失败 $(date +%F)" --body "Token 定价工作流失败，数据未更新，需查看 GitHub Actions 日志。" --label pricing
+              ;;
+          esac
       - name: Alert Feishu on failure
-        # 抓取异常 / 门禁拦截时同步推送飞书（未配置 webhook 则跳过；关键词默认「官网价格」）
+        # 按失败步骤推送对应飞书告警（未配置 webhook 则跳过；关键词默认「官网价格」）
         if: failure()
         env:
           FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
           PRICE_KEYWORD: ${{ vars.PRICE_KEYWORD }}
+          FAIL_KIND: ${{ steps.diagnose.outputs.kind }}
         run: |
           python - <<'PY'
-          import json, os, urllib.request
+          import datetime, json, os, urllib.request
           url = os.environ.get("FEISHU_WEBHOOK_URL", "").strip()
           if not url:
               raise SystemExit(0)
           kw = os.environ.get("PRICE_KEYWORD") or "官网价格"
-          text = f"⛔ Token 定价抓取或数据门禁失败（{__import__('datetime').date.today()}），本次未更新站点数据，请查看 GitHub Actions 日志。\n[关键词：{kw}]"
+          kind = os.environ.get("FAIL_KIND", "other")
+          today = datetime.date.today()
+          messages = {
+              "gate": "⛔ Token 定价数据门禁拦截（{d}）：检测到 Tier1 high 级结构性数据错误，本次未更新站点数据，请查看 GitHub Actions 日志与最新 issue。",
+              "scrape": "⛔ Token 定价抓取失败（{d}）：抓取过程异常（非数据门禁拦截），本次未更新站点数据，请查看 GitHub Actions 日志。",
+              "mypy": "⛔ Token 定价代码检查失败（{d}）：mypy 类型检查未通过，抓取未执行，本次未更新站点数据，请查看 GitHub Actions 日志。",
+              "commit": "⛔ Token 定价云端提交失败（{d}）：抓取与数据门禁均通过，但推送云端数据失败（多为并发提交冲突），本次未部署站点，请查看 GitHub Actions 日志。",
+              "other": "⛔ Token 定价工作流失败（{d}）：本次未更新站点数据，请查看 GitHub Actions 日志。",
+          }
+          text = messages.get(kind, messages["other"]).format(d=today) + f"\n[关键词：{kw}]"
           req = urllib.request.Request(url, data=json.dumps({"msg_type": "text", "content": {"text": text}}, ensure_ascii=False).encode("utf-8"), headers={"Content-Type": "application/json"})
           try:
               with urllib.request.urlopen(req, timeout=15) as r:
