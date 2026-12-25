@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "lookback_days": 7,
   "changes": [],
   "new_models": [
@@ -8,518 +8,518 @@
       "source": "zai",
       "source_label": "智谱Z.ai",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Grok 4.7",
       "source": "grok",
       "source_label": "Grok官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Grok 4.7",
       "source": "grok",
       "source_label": "Grok官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6.3 Astra",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6.3 Astra",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6.2 Sol",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6.2 Sol",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6.1 Terra",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6.1 Terra",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6 Luna",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6 Luna",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6.2 Astra",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6.2 Astra",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6 Astra",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6 Astra",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6.1 Sol",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6.1 Sol",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6 Sol",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-6 Sol",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.6 Sol",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.6 Sol",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.6 Terra",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.6 Terra",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.6 Luna",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.6 Luna",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.5",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.5",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.5 Pro",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.5 Pro",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.4",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.4",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.4 Pro",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.4 Pro",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.2",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-5.2 Pro",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GPT-4o",
       "source": "openai",
       "source_label": "OpenAI官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Fable 5.2",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Opus 5.6",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Sonnet 5.6",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Haiku 5.5",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Fable 5.1",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Fable 5",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Opus 5.5",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Opus 5",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Opus 4.8",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Opus 4.7",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Opus 4.6",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Opus 4.5",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Sonnet 5.5",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-12-23",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Sonnet 5",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Sonnet 4.6",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Claude Haiku 4.5",
       "source": "anthropic",
       "source_label": "Anthropic官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Gemini Carbon",
       "source": "gemini",
       "source_label": "Gemini官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Gemini Neon",
       "source": "gemini",
       "source_label": "Gemini官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Gemini Helium",
       "source": "gemini",
       "source_label": "Gemini官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Gemini Hydrogen",
       "source": "gemini",
       "source_label": "Gemini官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Gemini 3.8 Flash",
       "source": "gemini",
       "source_label": "Gemini官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Gemini 3.6 Flash",
       "source": "gemini",
       "source_label": "Gemini官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GLM-5.4",
       "source": "bigmodel",
       "source_label": "智谱",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "GLM-5.3-Flash",
       "source": "bigmodel",
       "source_label": "智谱",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "MiniMax M4",
       "source": "minimax",
       "source_label": "MiniMax官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "MiniMax M3.1 Flash",
       "source": "minimax",
       "source_label": "MiniMax官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "MiniMax M3",
       "source": "minimax",
       "source_label": "MiniMax官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "MiniMax M3",
       "source": "minimax",
       "source_label": "MiniMax官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Kimi K3.2 Flash",
       "source": "kimi",
       "source_label": "Kimi官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Kimi K3.1 Pro",
       "source": "kimi",
       "source_label": "Kimi官网",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Kimi K3",
       "source": "kimi",
       "source_label": "Kimi官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Kimi K2.7 Code",
       "source": "kimi",
       "source_label": "Kimi官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Kimi K2.6",
       "source": "kimi",
       "source_label": "Kimi官网",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Kimi K3.2 Flash",
       "source": "kimi_ai",
       "source_label": "Kimi国际站",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Kimi K3.1 Pro",
       "source": "kimi_ai",
       "source_label": "Kimi国际站",
       "first_seen": "2026-12-24",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Kimi K3",
       "source": "kimi_ai",
       "source_label": "Kimi国际站",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Kimi K2.7 Code",
       "source": "kimi_ai",
       "source_label": "Kimi国际站",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
       "canonical": "Kimi K2.6",
       "source": "kimi_ai",
       "source_label": "Kimi国际站",
       "first_seen": "2026-09-05",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     }
   ],
   "known": {

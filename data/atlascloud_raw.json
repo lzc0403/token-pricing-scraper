@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T10:12:40",
+  "fetched_at": "2026-12-25T08:20:52",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -21809,6 +21809,346 @@
           },
           "origin": {
             "base_price": "0.4"
+          }
+        }
+      },
+      {
+        "uuid": "ms-7iwabuucmv3g",
+        "model": "google/nano-banana-3-developer/dense-perception",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Developer Dense Perception",
+        "profile": "The Developer edition of Google's Nano Banana 3 turns one image into a pixel-aligned instance segmentation, metric depth or surface normal map for compositing, relighting, AR, 3D effects and dataset labeling, at a price set by your request parameters alone.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-developer-dense-perception.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-developer-dense-perception.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-developer-dense-perception.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-developer-dense-perception.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-developer-dense-perception.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-developer-dense-perception.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.01",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-pp5xllqjrzrh",
+        "model": "google/nano-banana-3-developer/segmentation",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Developer Segmentation",
+        "profile": "The Developer edition of Google's Nano Banana 3 isolates up to 100 objects you name, mark or describe in an image and returns each one as a separate transparent cutout, kept at its original position or centered on the canvas, at a price set by your request parameters alone.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-developer-segmentation.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-developer-segmentation.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-developer-segmentation.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-developer-segmentation.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-developer-segmentation.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-developer-segmentation.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.01",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-3p2uam9t54nv",
+        "model": "google/nano-banana-3-developer/layer-decomposition",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Developer Layer Decomposition",
+        "profile": "The Developer edition of Google's Nano Banana 3 splits one flat image into 3-6 layers, an inpainted background plus transparent PNGs at their original position and scale, so you can move, remove or restyle elements without regenerating the scene, at a price set by your request parameters alone.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-developer-layer-decomposition.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-developer-layer-decomposition.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-developer-layer-decomposition.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-developer-layer-decomposition.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-developer-layer-decomposition.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-developer-layer-decomposition.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.01",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-k2lfo4lplro3",
+        "model": "google/nano-banana-3-developer/svg-layering",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Developer SVG Layering",
+        "profile": "The Developer edition of Google's Nano Banana 3 generates a poster, banner, logo or social post from a prompt and optional reference images as an editable layered SVG with separate image layers and live text, plus a flattened PNG preview, at a price set by your request parameters alone.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-developer-svg-layering.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-developer-svg-layering.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-developer-svg-layering.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-developer-svg-layering.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-developer-svg-layering.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-developer-svg-layering.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-IMAGE"
+        ],
+        "tags": [
+          "TEXT-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.01",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-8js12bbq3tds",
+        "model": "google/nano-banana-3-developer/upscale",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Developer Upscale",
+        "profile": "The Developer edition of Google's Nano Banana 3 upscales 1-14 existing images to 2K, 4K or 8K without a prompt, keeping each image's aspect ratio and returning one output per input, at a price set by your request parameters alone.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-developer-upscale.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-developer-upscale.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-developer-upscale.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-developer-upscale.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-developer-upscale.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-developer-upscale.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "UPSCALE",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.015",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.05",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-djaowjsib6t9",
+        "model": "google/nano-banana-3-developer/reference-to-image",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Developer Reference-to-Image",
+        "profile": "The Developer edition of Google's Nano Banana 3 creates a new 1K-8K image from a prompt plus any mix of up to 14 reference images, 10 video clips and 10 PDF documents, such as a video thumbnail, a report infographic or new artwork with the same characters and style, at a price set by your request parameters alone.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-developer-reference-to-image.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-developer-reference-to-image.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-developer-reference-to-image.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-developer-reference-to-image.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-developer-reference-to-image.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-developer-reference-to-image.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.01",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-b3ip5xuyhino",
+        "model": "google/nano-banana-3-developer/edit",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Developer Edit",
+        "profile": "The Developer edition of Google's Nano Banana 3 edits 1-14 input images from a natural-language instruction, changing only the region you name, doodle or mask while the rest stays intact, with 1K-8K output and consistency for up to 4 characters and 10 objects, at a price set by your request parameters alone.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-developer-edit.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-developer-edit.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-developer-edit.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-developer-edit.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-developer-edit.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-developer-edit.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.01",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-14hqh9w2o1zp",
+        "model": "google/nano-banana-3-developer/text-to-image",
+        "type": "Image",
+        "displayName": "Nano Banana 3 Developer Text-to-Image",
+        "profile": "The Developer edition of Google's Nano Banana 3 turns a text prompt into a 1K-8K image in 14 aspect ratios, with legible quoted text, exact hex colors, font-guided typography, transparent backgrounds and optional Google Web and Image Search grounding, at a price set by your request parameters alone.",
+        "logo": "https://static.atlascloud.ai/model/logo/google-nano-banana-3-developer-text-to-image.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/GOOGLE.png",
+        "background": "https://static.atlascloud.ai/model/background/google-nano-banana-3-developer-text-to-image.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/google-nano-banana-3-developer-text-to-image.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/google-nano-banana-3-developer-text-to-image.json",
+        "readme": "https://static.atlascloud.ai/model/readme/google-nano-banana-3-developer-text-to-image.md",
+        "organization": "GOOGLE",
+        "example": "https://static.atlascloud.ai/model/example/google-nano-banana-3-developer-text-to-image.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-IMAGE"
+        ],
+        "tags": [
+          "TEXT-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2sgvry4xyucx",
+        "familyName": "nano-banana-3",
+        "familyDisplayName": "Nano Banana 3: Edit Any Object Precisely",
+        "parentFamilyUUID": "mf-2bsfpxmyfqk8",
+        "parentFamilyName": "google",
+        "parentFamilyDisplayName": "Google Models on Atlas Cloud | Gemini, Nano Bananas & Veo",
+        "display_console": true,
+        "price": {
+          "discount": "30",
+          "actual": {
+            "base_price": "0.01",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.034",
+            "unit": "image"
           }
         }
       },
