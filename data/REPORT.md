@@ -1,18 +1,18 @@
 # 大模型 Token 定价周报
 
-> 生成时间：2026-12-25 08:25:11
+> 生成时间：2026-12-26 08:05:08
 
 ## ⏰ 官方优惠期到期提醒（需调价）
 
-🔴 **Gemini 3.6 Flash**（Google Gemini / Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 6 天）
+🔴 **Gemini 3.6 Flash**（Google Gemini / Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 5 天）
 　　输入：$0.75 → $1.5 +100%
 　　输出：$3.75 → $7.5 +100%
 　　缓存命中：$0.075 → $0.15 +100%
 　　缓存存储（$/1M/小时）：$0.5 → $1 +100%
-🔴 **Gemini 3.7 Flash**（Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 6 天）
+🔴 **Gemini 3.7 Flash**（Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 5 天）
 　　输入：$0.75 → $1.5 +100%
 　　输出：$3.75 → $7.5 +100%
-🔴 **Gemini 3.8 Flash**（Google Gemini / Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 6 天）
+🔴 **Gemini 3.8 Flash**（Google Gemini / Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 5 天）
 　　输入：$0.75 → $1.5 +100%
 　　输出：$3.75 → $7.5 +100%
 　　缓存命中：$0.075 → $0.15 +100%
@@ -234,15 +234,15 @@
 | 源 | 状态 | 记录数 | 说明 |
 | --- | --- | ---: | --- |
 | zai | 成功 | 16 | 抓取 16 条 |
-| deepseek_us | 成功 | 2 | 抓取 2 条 |
-| deepseek | 成功 | 2 | 抓取 2 条 |
-| grok | 成功 | 4 | 抓取 4 条 |
 | openai | 成功 | 33 | 抓取 33 条 |
 | anthropic | 成功 | 16 | 抓取 16 条 |
-| gemini | 成功 | 6 | 抓取 6 条 |
-| model_garden | 成功 | 3 | 抓取 3 条 |
+| grok | 成功 | 4 | 抓取 4 条 |
 | aliyun | 成功 | 2 | 抓取 2 条 |
+| gemini | 成功 | 6 | 抓取 6 条 |
+| deepseek | 成功 | 2 | 抓取 2 条 |
+| deepseek_us | 成功 | 2 | 抓取 2 条 |
 | aliyun_bailian | 成功 | 32 | 抓取 32 条 |
+| model_garden | 成功 | 3 | 抓取 3 条 |
 | model_garden_partner | 成功 | 47 | 抓取 47 条 |
 | atlascloud | 成功 | 101 | 抓取 101 条 |
 | azure_openai | 成功 | 30 | 抓取 30 条 |

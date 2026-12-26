@@ -15,14 +15,6 @@ zai,GLM-4.5-X,2.2,8.9,0.45,,,,,1M tokens,USD,15.4,62.3,
 zai,GLM-4.5-Air,0.2,1.1,0.03,,,,,1M tokens,USD,1.4,7.7,
 zai,GLM-4.5-AirX,1.1,4.5,0.22,,,,,1M tokens,USD,7.7,31.5,
 zai,GLM-4-32B-0414-128K,0.1,0.1,,,,,,1M tokens,USD,0.7,0.7,
-deepseek_us,deepseek-flash,0.3,1.2,0.006,,,1M,峰谷计费,1M tokens,USD,2.1,8.4,DeepSeek V4.1 Flash
-deepseek_us,deepseek-v4-pro,1.32,3.96,0.044,,,1M,峰谷计费,1M tokens,USD,9.24,27.72,DeepSeek V4 Pro
-deepseek,deepseek-flash,2.0,8.0,0.04,,,1M,峰谷计费,1M tokens,CNY,2.0,8.0,DeepSeek V4.1 Flash
-deepseek,deepseek-v4-pro,9.0,27.0,0.3,,,1M,峰谷计费,1M tokens,CNY,9.0,27.0,DeepSeek V4 Pro
-grok,grok-4.6,2.0,6.0,0.5,,,500K,default,1M tokens,USD,14.0,42.0,Grok 4.6
-grok,grok-4.6,4.0,12.0,1.0,,,500K,长上下文 · ≥200K,1M tokens,USD,28.0,84.0,Grok 4.6
-grok,grok-4.7,2.0,6.0,0.5,,,500K,default,1M tokens,USD,14.0,42.0,Grok 4.7
-grok,grok-4.7,4.0,12.0,1.0,,,500K,长上下文 · ≥200K,1M tokens,USD,28.0,84.0,Grok 4.7
 openai,gpt-6.3-astra,8.0,40.0,0.4,10.0,,1M,短文本 · ≤272K,1M tokens,USD,56.0,280.0,GPT-6.3 Astra
 openai,gpt-6.3-astra,16.0,60.0,0.8,20.0,,1M,长文本 · >272K,1M tokens,USD,112.0,420.0,GPT-6.3 Astra
 openai,gpt-6.2-sol,2.0,10.0,0.1,2.5,,1M,短文本 · ≤272K,1M tokens,USD,14.0,70.0,GPT-6.2 Sol
@@ -72,17 +64,22 @@ anthropic,Claude Sonnet 5.5,2.0,10.0,0.1,2.5,,200K,,1M tokens,USD,14.0,70.0,Clau
 anthropic,Claude Sonnet 5,2.0,10.0,0.2,2.5,,200K,,1M tokens,USD,14.0,70.0,Claude Sonnet 5
 anthropic,Claude Sonnet 4.6,3.0,15.0,0.3,3.75,,200K,,1M tokens,USD,21.0,105.0,Claude Sonnet 4.6
 anthropic,Claude Haiku 4.5,1.0,5.0,0.1,1.25,,200K,,1M tokens,USD,7.0,35.0,Claude Haiku 4.5
+grok,grok-4.6,2.0,6.0,0.5,,,500K,default,1M tokens,USD,14.0,42.0,Grok 4.6
+grok,grok-4.6,4.0,12.0,1.0,,,500K,长上下文 · ≥200K,1M tokens,USD,28.0,84.0,Grok 4.6
+grok,grok-4.7,2.0,6.0,0.5,,,500K,default,1M tokens,USD,14.0,42.0,Grok 4.7
+grok,grok-4.7,4.0,12.0,1.0,,,500K,长上下文 · ≥200K,1M tokens,USD,28.0,84.0,Grok 4.7
+aliyun,Qwen3.7-Max,14.4,43.2,2.88,,,,,1M tokens,CNY,14.4,43.2,Qwen3.7 Max
+aliyun,Qwen3.7-Plus,2.4,9.6,0.48,,,,,1M tokens,CNY,2.4,9.6,Qwen3.7 Plus
 gemini,Gemini Carbon,4.0,20.0,0.2,,,1M,,1M tokens,USD,28.0,140.0,Gemini Carbon
 gemini,Gemini Neon,3.0,15.0,0.15,,,1M,,1M tokens,USD,21.0,105.0,Gemini Neon
 gemini,Gemini Helium,1.5,7.5,0.075,,,1M,,1M tokens,USD,10.5,52.5,Gemini Helium
 gemini,Gemini Hydrogen,1.5,7.5,0.075,,,1M,,1M tokens,USD,10.5,52.5,Gemini Hydrogen
 gemini,Gemini 3.8 Flash,0.75,3.75,0.075,,0.5,1M,,1M tokens,USD,5.25,26.25,Gemini 3.8 Flash
 gemini,Gemini 3.6 Flash,0.75,3.75,0.075,,0.5,1M,,1M tokens,USD,5.25,26.25,Gemini 3.6 Flash
-model_garden,Gemini 3.8 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.8 Flash
-model_garden,Gemini 3.7 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.7 Flash
-model_garden,Gemini 3.6 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.6 Flash
-aliyun,Qwen3.7-Max,14.4,43.2,2.88,,,,,1M tokens,CNY,14.4,43.2,Qwen3.7 Max
-aliyun,Qwen3.7-Plus,2.4,9.6,0.48,,,,,1M tokens,CNY,2.4,9.6,Qwen3.7 Plus
+deepseek,deepseek-flash,2.0,8.0,0.04,,,1M,峰谷计费,1M tokens,CNY,2.0,8.0,DeepSeek V4.1 Flash
+deepseek,deepseek-v4-pro,9.0,27.0,0.3,,,1M,峰谷计费,1M tokens,CNY,9.0,27.0,DeepSeek V4 Pro
+deepseek_us,deepseek-flash,0.3,1.2,0.006,,,1M,峰谷计费,1M tokens,USD,2.1,8.4,DeepSeek V4.1 Flash
+deepseek_us,deepseek-v4-pro,1.32,3.96,0.044,,,1M,峰谷计费,1M tokens,USD,9.24,27.72,DeepSeek V4 Pro
 aliyun_bailian,qwen4-max,10.0,30.0,2.0,,,,,1M tokens,CNY,10.0,30.0,Qwen4-Max
 aliyun_bailian,qwen3.8-flash,0.8,2.7,0.16,,,,,1M tokens,CNY,0.8,2.7,Qwen3.8 Flash
 aliyun_bailian,deepseek-v4-pro,12.0,24.0,2.4,,,,阿里云自部署,1M tokens,CNY,12.0,24.0,DeepSeek V4 Pro
@@ -115,6 +112,9 @@ aliyun_bailian,minimax-m3.1-flash,1.0,4.0,0.2,,,,,1M tokens,CNY,1.0,4.0,MiniMax 
 aliyun_bailian,minimax-m3,4.2,16.8,0.84,,,,,1M tokens,CNY,4.2,16.8,MiniMax M3
 aliyun_bailian,minimax-m2.7,2.1,8.4,0.42,,,,,1M tokens,CNY,2.1,8.4,MiniMax M2.7
 aliyun_bailian,minimax-m2.1,2.1,8.4,0.42,,,,,1M tokens,CNY,2.1,8.4,
+model_garden,Gemini 3.8 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.8 Flash
+model_garden,Gemini 3.7 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.7 Flash
+model_garden,Gemini 3.6 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.6 Flash
 model_garden_partner,Claude Opus 5.6,4.0,20.0,0.2,5.0,,1M,,1M tokens,USD,28.0,140.0,Claude Opus 5.6
 model_garden_partner,Claude Sonnet 5.6,2.0,10.0,0.1,2.5,,1M,,1M tokens,USD,14.0,70.0,Claude Sonnet 5.6
 model_garden_partner,Claude Fable 5.2,8.0,40.0,0.2,10.0,,1M,,1M tokens,USD,56.0,280.0,Claude Fable 5.2

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T08:20:52",
+  "fetched_at": "2026-12-26T08:00:26",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -13588,6 +13588,208 @@
           },
           "origin": {
             "base_price": "0.112"
+          }
+        }
+      },
+      {
+        "uuid": "ms-815438c44bf9",
+        "model": "mureka/skyaudio-v1/voice-design",
+        "type": "Audio",
+        "displayName": "Mureka SkyAudio V1 Voice Design",
+        "profile": "Describe a voice in words, such as age, gender, accent and mood, and hear your text spoken in it.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-skyaudio-v1-voice-design.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-skyaudio-v1-voice-design.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-skyaudio-v1-voice-design.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-skyaudio-v1-voice-design.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-skyaudio-v1-voice-design.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-skyaudio-v1-voice-design.json",
+        "priority": 2500,
+        "categories": [
+          "TEXT-TO-SPEECH"
+        ],
+        "tags": [
+          "TEXT-TO-SPEECH",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t45eqz1ktis",
+        "familyName": "mureka-skyaudio-v1",
+        "familyDisplayName": "Mureka SkyAudio V1 Expressive Speech Generation",
+        "display_console": true,
+        "price": {
+          "discount": "70",
+          "actual": {
+            "base_price": "0.116",
+            "unit": "minute"
+          },
+          "origin": {
+            "base_price": "0.165",
+            "unit": "minute"
+          }
+        }
+      },
+      {
+        "uuid": "ms-e1a41cb92476",
+        "model": "mureka/skyaudio-v1/text-to-audio",
+        "type": "Audio",
+        "displayName": "Mureka SkyAudio V1 Text-to-Audio",
+        "profile": "Generate audio scenes from a description: narration, multi-speaker dialogue, dialects, emotions, sound effects and music, with optional reference audio.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-skyaudio-v1-text-to-audio.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-skyaudio-v1-text-to-audio.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-skyaudio-v1-text-to-audio.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-skyaudio-v1-text-to-audio.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-skyaudio-v1-text-to-audio.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-skyaudio-v1-text-to-audio.json",
+        "priority": 2500,
+        "categories": [
+          "TEXT-TO-AUDIO"
+        ],
+        "tags": [
+          "TEXT-TO-AUDIO",
+          "SOUND-EFFECTS",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t45eqz1ktis",
+        "familyName": "mureka-skyaudio-v1",
+        "familyDisplayName": "Mureka SkyAudio V1 Expressive Speech Generation",
+        "display_console": true,
+        "price": {
+          "discount": "70",
+          "actual": {
+            "base_price": "0.116",
+            "unit": "minute"
+          },
+          "origin": {
+            "base_price": "0.165",
+            "unit": "minute"
+          }
+        }
+      },
+      {
+        "uuid": "ms-7d9bc70c394d",
+        "model": "mureka/skyaudio-v1/audio-edit",
+        "type": "Audio",
+        "displayName": "Mureka SkyAudio V1 Audio Edit",
+        "profile": "Edit an existing recording with an instruction: add effects or ambience, insert sounds, change the emotion or pacing, or rearrange music.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-skyaudio-v1-audio-edit.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-skyaudio-v1-audio-edit.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-skyaudio-v1-audio-edit.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-skyaudio-v1-audio-edit.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-skyaudio-v1-audio-edit.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-skyaudio-v1-audio-edit.json",
+        "priority": 2500,
+        "categories": [
+          "AUDIO-TO-AUDIO"
+        ],
+        "tags": [
+          "AUDIO-TO-AUDIO",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t45eqz1ktis",
+        "familyName": "mureka-skyaudio-v1",
+        "familyDisplayName": "Mureka SkyAudio V1 Expressive Speech Generation",
+        "display_console": true,
+        "price": {
+          "discount": "70",
+          "actual": {
+            "base_price": "0.116",
+            "unit": "minute"
+          },
+          "origin": {
+            "base_price": "0.165",
+            "unit": "minute"
+          }
+        }
+      },
+      {
+        "uuid": "ms-5c5dd7de9f0f",
+        "model": "mureka/skyaudio-v1/text-to-speech",
+        "type": "Audio",
+        "displayName": "Mureka SkyAudio V1 Text-to-Speech",
+        "profile": "Turn text into natural speech in 1,000+ preset voices across Mandarin, Chinese dialects, English, Japanese, Korean and more, with expressive delivery.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-skyaudio-v1-text-to-speech.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-skyaudio-v1-text-to-speech.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-skyaudio-v1-text-to-speech.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-skyaudio-v1-text-to-speech.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-skyaudio-v1-text-to-speech.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-skyaudio-v1-text-to-speech.json",
+        "priority": 2500,
+        "categories": [
+          "TEXT-TO-SPEECH"
+        ],
+        "tags": [
+          "TEXT-TO-SPEECH",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t45eqz1ktis",
+        "familyName": "mureka-skyaudio-v1",
+        "familyDisplayName": "Mureka SkyAudio V1 Expressive Speech Generation",
+        "display_console": true,
+        "price": {
+          "discount": "70",
+          "actual": {
+            "base_price": "0.116",
+            "unit": "minute"
+          },
+          "origin": {
+            "base_price": "0.165",
+            "unit": "minute"
+          }
+        }
+      },
+      {
+        "uuid": "ms-7104a2378f80",
+        "model": "mureka/skyaudio-v1/voice-clone",
+        "type": "Audio",
+        "displayName": "Mureka SkyAudio V1 Voice Clone",
+        "profile": "Speak any text in the voice of a short recording you provide, keeping its timbre and speaking style.",
+        "logo": "https://static.atlascloud.ai/model/logo/mureka-skyaudio-v1-voice-clone.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MUREKA.png",
+        "background": "https://static.atlascloud.ai/model/background/mureka-skyaudio-v1-voice-clone.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/mureka-skyaudio-v1-voice-clone.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/mureka-skyaudio-v1-voice-clone.json",
+        "readme": "https://static.atlascloud.ai/model/readme/mureka-skyaudio-v1-voice-clone.md",
+        "organization": "MUREKA",
+        "example": "https://static.atlascloud.ai/model/example/mureka-skyaudio-v1-voice-clone.json",
+        "priority": 2500,
+        "categories": [
+          "TEXT-TO-SPEECH"
+        ],
+        "tags": [
+          "TEXT-TO-SPEECH",
+          "VOICE-CLONE",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t45eqz1ktis",
+        "familyName": "mureka-skyaudio-v1",
+        "familyDisplayName": "Mureka SkyAudio V1 Expressive Speech Generation",
+        "display_console": true,
+        "price": {
+          "discount": "70",
+          "actual": {
+            "base_price": "0.116",
+            "unit": "minute"
+          },
+          "origin": {
+            "base_price": "0.165",
+            "unit": "minute"
           }
         }
       },
