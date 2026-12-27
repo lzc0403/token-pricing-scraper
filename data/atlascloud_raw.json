@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T08:00:26",
+  "fetched_at": "2026-12-27T07:59:01",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -9324,96 +9324,6 @@
             "type": "flat",
             "input_price": "0.4",
             "output_price": "3.2"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_sampling_parameters": [
-          "temperature",
-          "top_p",
-          "top_k",
-          "min_p",
-          "frequency_penalty",
-          "presence_penalty",
-          "repetition_penalty",
-          "seed",
-          "max_tokens",
-          "logit_bias"
-        ],
-        "supported_features": [
-          "json_mode",
-          "structured_outputs",
-          "tools",
-          "reasoning"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ],
-        "coreStrengths": [
-          "Balanced capability and accessibility",
-          "Versatile task handling",
-          "Efficient operation mode",
-          "Reliable consistent performance"
-        ],
-        "useCases": [
-          "General AI applications",
-          "Cost-effective solutions",
-          "Production environment deployments",
-          "Diverse workload handling"
-        ]
-      },
-      {
-        "uuid": "ms-sj7j8r17dvv3",
-        "model": "qwen/qwen3.5-35b-a3b",
-        "type": "Text",
-        "displayName": "Qwen3.5 35B A3B",
-        "profile": "Qwen3.5 represents a significant leap forward, integrating breakthroughs in multimodal learning, architectural efficiency, reinforcement learning scale, and global accessibility to empower developers and enterprises with unprecedented capability and efficiency.",
-        "logo": "https://static.atlascloud.ai/uploads/models/62be1c12-5cf0-44e7-ba7e-d3971293aa1b.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
-        "background": "https://static.atlascloud.ai/model/background/qwen-qwen3.5-35b-a3b.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/f4b6f2ca-8258-47a7-8e84-3254810bc4e1.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/qwen-qwen3.5-35b-a3b.json",
-        "readme": "https://static.atlascloud.ai/model/readme/qwen-qwen3.5-35b-a3b.md",
-        "organization": "QWEN",
-        "example": "https://static.atlascloud.ai/model/example/qwen-qwen3-35b.json",
-        "priority": 33005,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "FP8",
-          "NEW"
-        ],
-        "familyUUID": "mf-2bqya858j62l",
-        "familyName": "qwen",
-        "familyDisplayName": "Qwen API from Flash to Flagship",
-        "parentFamilyUUID": "mf-2bqy3lixq16l",
-        "parentFamilyName": "qwen-wan",
-        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
-        "contextLength": 262144,
-        "maxCompletionTokens": 65536,
-        "avgTotalTPS": "68.86",
-        "avgLatency": "0.34",
-        "display_console": true,
-        "price": {
-          "discount": "90",
-          "actual": {
-            "type": "flat",
-            "input_price": "0.225",
-            "output_price": "1.8"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.25",
-            "output_price": "2"
           }
         },
         "input_modalities": [
