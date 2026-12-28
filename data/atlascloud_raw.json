@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T07:59:01",
+  "fetched_at": "2026-12-28T09:02:19",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -21925,6 +21925,402 @@
         }
       },
       {
+        "uuid": "ms-159a4351270e",
+        "model": "black-forest-labs/flux-3.1-fast/text-to-video",
+        "type": "Video",
+        "displayName": "BLACKFORESTLABS FLUX 3.1 Fast Text-to-Video",
+        "profile": "Generate a video with sound from a text prompt using FLUX 3.1 Fast, the lower-cost FLUX 3.1 tier, in 720p up to 4K and 5 to 20 seconds long.",
+        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-3.1-fast-text-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
+        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-3.1-fast-text-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-3.1-fast-text-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-3.1-fast-text-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-3.1-fast-text-to-video.md",
+        "organization": "BLACK-FOREST-LABS",
+        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-3.1-fast-text-to-video.json",
+        "priority": 100,
+        "categories": null,
+        "tags": [
+          "TEXT_TO_VIDEO",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.1"
+          },
+          "origin": {
+            "base_price": "0.1"
+          }
+        }
+      },
+      {
+        "uuid": "ms-ff74bf9a9378",
+        "model": "black-forest-labs/flux-3.1-fast/image-to-video",
+        "type": "Video",
+        "displayName": "BLACKFORESTLABS FLUX 3.1 Fast Image-to-Video",
+        "profile": "Animate a starting image into a video with sound using FLUX 3.1 Fast, the lower-cost FLUX 3.1 tier, in 720p up to 4K and 5 to 20 seconds long.",
+        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-3.1-fast-image-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
+        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-3.1-fast-image-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-3.1-fast-image-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-3.1-fast-image-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-3.1-fast-image-to-video.md",
+        "organization": "BLACK-FOREST-LABS",
+        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-3.1-fast-image-to-video.json",
+        "priority": 100,
+        "categories": null,
+        "tags": [
+          "IMAGE_TO_VIDEO",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.1"
+          },
+          "origin": {
+            "base_price": "0.1"
+          }
+        }
+      },
+      {
+        "uuid": "ms-fa06451fd92b",
+        "model": "black-forest-labs/flux-3.1-fast/reference-to-video",
+        "type": "Video",
+        "displayName": "BLACKFORESTLABS FLUX 3.1 Fast Reference-to-Video",
+        "profile": "Generate or edit a video with sound from up to 8 reference images, video clips and audio clips using FLUX 3.1 Fast, the lower-cost FLUX 3.1 tier, in 720p up to 4K and 5 to 20 seconds long.",
+        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-3.1-fast-reference-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
+        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-3.1-fast-reference-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-3.1-fast-reference-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-3.1-fast-reference-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-3.1-fast-reference-to-video.md",
+        "organization": "BLACK-FOREST-LABS",
+        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-3.1-fast-reference-to-video.json",
+        "priority": 100,
+        "categories": null,
+        "tags": [
+          "REFERENCE-TO-VIDEO",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.11"
+          },
+          "origin": {
+            "base_price": "0.11"
+          }
+        }
+      },
+      {
+        "uuid": "ms-20722144c8da",
+        "model": "recraft/vectorize",
+        "type": "Image",
+        "displayName": "Recraft Vectorize",
+        "profile": "Recraft Vectorize turns a raster image (PNG, JPG or WEBP) into an editable SVG vector file.",
+        "logo": "https://static.atlascloud.ai/model/logo/recraft-vectorize.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/RECRAFT.png",
+        "background": "https://static.atlascloud.ai/model/background/recraft-vectorize.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/recraft-vectorize.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/recraft-vectorize.json",
+        "readme": "https://static.atlascloud.ai/model/readme/recraft-vectorize.md",
+        "organization": "RECRAFT",
+        "example": "https://static.atlascloud.ai/model/example/recraft-vectorize.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TOOLS"
+        ],
+        "tags": [
+          "IMAGE-TOOLS",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.011"
+          },
+          "origin": {
+            "base_price": "0.011"
+          }
+        }
+      },
+      {
+        "uuid": "ms-15d835d06eed",
+        "model": "recraft/vectorize-pro",
+        "type": "Image",
+        "displayName": "Recraft Vectorize Pro",
+        "profile": "Recraft Vectorize Pro turns a raster image into an editable SVG with cleaner curves, straight lines and sharp corners, and can output non-overlapping shapes for cutting and printing.",
+        "logo": "https://static.atlascloud.ai/model/logo/recraft-vectorize-pro.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/RECRAFT.png",
+        "background": "https://static.atlascloud.ai/model/background/recraft-vectorize-pro.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/recraft-vectorize-pro.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/recraft-vectorize-pro.json",
+        "readme": "https://static.atlascloud.ai/model/readme/recraft-vectorize-pro.md",
+        "organization": "RECRAFT",
+        "example": "https://static.atlascloud.ai/model/example/recraft-vectorize-pro.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TOOLS"
+        ],
+        "tags": [
+          "IMAGE-TOOLS",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.044"
+          },
+          "origin": {
+            "base_price": "0.044"
+          }
+        }
+      },
+      {
+        "uuid": "ms-54f952706bc5",
+        "model": "black-forest-labs/flux-3.1/edit",
+        "type": "Image",
+        "displayName": "BLACKFORESTLABS FLUX 3.1 Edit Image",
+        "profile": "Make precise local edits without changing the rest of the image, and keep people and objects consistent across up to 10 reference images, with FLUX 3.1.",
+        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-3.1-edit.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
+        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-3.1-edit.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-3.1-edit.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-3.1-edit.json",
+        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-3.1-edit.md",
+        "organization": "BLACK-FOREST-LABS",
+        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-3.1-edit.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.03"
+          },
+          "origin": {
+            "base_price": "0.03"
+          }
+        }
+      },
+      {
+        "uuid": "ms-cf12d91035d3",
+        "model": "black-forest-labs/flux-3.1/text-to-video",
+        "type": "Video",
+        "displayName": "BLACKFORESTLABS FLUX 3.1 Text-to-Video",
+        "profile": "Generate a video with sound from a text prompt using FLUX 3.1, in 720p up to 4K and 5 to 20 seconds long.",
+        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-3.1-text-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
+        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-3.1-text-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-3.1-text-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-3.1-text-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-3.1-text-to-video.md",
+        "organization": "BLACK-FOREST-LABS",
+        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-3.1-text-to-video.json",
+        "priority": 100,
+        "categories": null,
+        "tags": [
+          "TEXT_TO_VIDEO",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.12"
+          },
+          "origin": {
+            "base_price": "0.12"
+          }
+        }
+      },
+      {
+        "uuid": "ms-971f080969dd",
+        "model": "black-forest-labs/flux-3.1/image-to-video",
+        "type": "Video",
+        "displayName": "BLACKFORESTLABS FLUX 3.1 Image-to-Video",
+        "profile": "Animate a starting image into a video with sound using FLUX 3.1, in 720p up to 4K and 5 to 20 seconds long.",
+        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-3.1-image-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
+        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-3.1-image-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-3.1-image-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-3.1-image-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-3.1-image-to-video.md",
+        "organization": "BLACK-FOREST-LABS",
+        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-3.1-image-to-video.json",
+        "priority": 100,
+        "categories": null,
+        "tags": [
+          "IMAGE_TO_VIDEO",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.12"
+          },
+          "origin": {
+            "base_price": "0.12"
+          }
+        }
+      },
+      {
+        "uuid": "ms-a957a864e047",
+        "model": "black-forest-labs/flux-3.1/reference-to-video",
+        "type": "Video",
+        "displayName": "BLACKFORESTLABS FLUX 3.1 Reference-to-Video",
+        "profile": "Generate or edit a video with sound from up to 8 reference images, video clips and audio clips using FLUX 3.1, in 720p up to 4K and 5 to 20 seconds long.",
+        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-3.1-reference-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
+        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-3.1-reference-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-3.1-reference-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-3.1-reference-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-3.1-reference-to-video.md",
+        "organization": "BLACK-FOREST-LABS",
+        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-3.1-reference-to-video.json",
+        "priority": 100,
+        "categories": null,
+        "tags": [
+          "REFERENCE-TO-VIDEO",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.13"
+          },
+          "origin": {
+            "base_price": "0.13"
+          }
+        }
+      },
+      {
+        "uuid": "ms-a7b0865b9d61",
+        "model": "black-forest-labs/flux-3.1-fast/text-to-image",
+        "type": "Image",
+        "displayName": "BLACKFORESTLABS FLUX 3.1 Fast Text-to-Image",
+        "profile": "Generate images from a text prompt with FLUX 3.1 Fast, the lower-cost, faster FLUX 3.1 tier, in 1K, 2K and 4K.",
+        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-3.1-fast-text-to-image.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
+        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-3.1-fast-text-to-image.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-3.1-fast-text-to-image.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-3.1-fast-text-to-image.json",
+        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-3.1-fast-text-to-image.md",
+        "organization": "BLACK-FOREST-LABS",
+        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-3.1-fast-text-to-image.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-IMAGE"
+        ],
+        "tags": [
+          "TEXT-TO-IMAGE",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.015"
+          },
+          "origin": {
+            "base_price": "0.015"
+          }
+        }
+      },
+      {
+        "uuid": "ms-2647e9869fb2",
+        "model": "black-forest-labs/flux-3.1-fast/edit",
+        "type": "Image",
+        "displayName": "BLACKFORESTLABS FLUX 3.1 Fast Edit Image",
+        "profile": "Edit images and combine up to 10 reference images with FLUX 3.1 Fast, the lower-cost, faster FLUX 3.1 tier, in 1K, 2K and 4K.",
+        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-3.1-fast-edit.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
+        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-3.1-fast-edit.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-3.1-fast-edit.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-3.1-fast-edit.json",
+        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-3.1-fast-edit.md",
+        "organization": "BLACK-FOREST-LABS",
+        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-3.1-fast-edit.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.015"
+          },
+          "origin": {
+            "base_price": "0.015"
+          }
+        }
+      },
+      {
+        "uuid": "ms-ed8353dee2a7",
+        "model": "black-forest-labs/flux-3.1/text-to-image",
+        "type": "Image",
+        "displayName": "BLACKFORESTLABS FLUX 3.1 Text-to-Image",
+        "profile": "Generate detailed images from a text prompt with FLUX 3.1, in 1K, 2K and 4K with precise layout control, lifelike textures and improved text rendering.",
+        "logo": "https://static.atlascloud.ai/model/logo/black-forest-labs-flux-3.1-text-to-image.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BLACK-FOREST-LABS.png",
+        "background": "https://static.atlascloud.ai/model/background/black-forest-labs-flux-3.1-text-to-image.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/black-forest-labs-flux-3.1-text-to-image.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/black-forest-labs-flux-3.1-text-to-image.json",
+        "readme": "https://static.atlascloud.ai/model/readme/black-forest-labs-flux-3.1-text-to-image.md",
+        "organization": "BLACK-FOREST-LABS",
+        "example": "https://static.atlascloud.ai/model/example/black-forest-labs-flux-3.1-text-to-image.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-IMAGE"
+        ],
+        "tags": [
+          "TEXT-TO-IMAGE",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.03"
+          },
+          "origin": {
+            "base_price": "0.03"
+          }
+        }
+      },
+      {
         "uuid": "ms-7iwabuucmv3g",
         "model": "google/nano-banana-3-developer/dense-perception",
         "type": "Image",
@@ -22261,6 +22657,44 @@
           "origin": {
             "base_price": "0.034",
             "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-61c58b49cbb4",
+        "model": "depth-anything/video-depth-anything-small/depth-estimation",
+        "type": "Video",
+        "displayName": "Video Depth Anything Small",
+        "profile": "Video Depth Anything (CVPR 2025), Small model: temporally consistent relative depth for a whole video, returned as a depth video (near is bright) with the input frame rate and frame count. Choose a colormap, an output resolution up to 1080p, or a side-by-side view.",
+        "logo": "https://static.atlascloud.ai/model/logo/depth-anything-video-depth-anything-small-depth-estimation.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BYTEDANCE.png",
+        "background": "https://static.atlascloud.ai/model/background/depth-anything-video-depth-anything-small-depth-estimation.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/depth-anything-video-depth-anything-small-depth-estimation.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/depth-anything-video-depth-anything-small-depth-estimation.json",
+        "readme": "https://static.atlascloud.ai/model/readme/depth-anything-video-depth-anything-small-depth-estimation.md",
+        "organization": "BYTEDANCE",
+        "example": "https://static.atlascloud.ai/model/example/depth-anything-video-depth-anything-small-depth-estimation.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "VIDEO-TOOLS",
+          "TOOLS",
+          "NEW"
+        ],
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.044",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.044",
+            "unit": "second"
           }
         }
       },

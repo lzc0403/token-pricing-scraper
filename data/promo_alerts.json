@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27 08:02:56",
-  "today": "2026-12-27",
+  "generated_at": "2026-12-28 09:06:26",
+  "today": "2026-12-28",
   "warning_days": 30,
   "alerts": [
     {
@@ -9,7 +9,7 @@
       "source_label": "Google Gemini / Google Cloud 模型广场",
       "url": null,
       "until": "2026-12-31",
-      "days_left": 4,
+      "days_left": 3,
       "urgency": "critical",
       "fields": [
         {
@@ -41,9 +41,8 @@
           "pct": 100.0
         }
       ],
-      "message": "Gemini 3.6 Flash（Google Gemini / Google Cloud 模型广场）优惠价截至 2026-12-31（剩 4 天），届时按官网标准价恢复",
+      "message": "Gemini 3.6 Flash（Google Gemini / Google Cloud 模型广场）优惠价截至 2026-12-31（剩 3 天），届时按官网标准价恢复",
       "also_sources": [
-        "gemini",
         "model_garden"
       ]
     },
@@ -53,7 +52,7 @@
       "source_label": "Google Cloud 模型广场",
       "url": null,
       "until": "2026-12-31",
-      "days_left": 4,
+      "days_left": 3,
       "urgency": "critical",
       "fields": [
         {
@@ -71,7 +70,7 @@
           "pct": 100.0
         }
       ],
-      "message": "Gemini 3.7 Flash（Google Cloud 模型广场）优惠价截至 2026-12-31（剩 4 天），届时按官网标准价恢复",
+      "message": "Gemini 3.7 Flash（Google Cloud 模型广场）优惠价截至 2026-12-31（剩 3 天），届时按官网标准价恢复",
       "also_sources": [
         "model_garden"
       ]
@@ -82,7 +81,7 @@
       "source_label": "Google Gemini / Google Cloud 模型广场",
       "url": null,
       "until": "2026-12-31",
-      "days_left": 4,
+      "days_left": 3,
       "urgency": "critical",
       "fields": [
         {
@@ -114,9 +113,8 @@
           "pct": 100.0
         }
       ],
-      "message": "Gemini 3.8 Flash（Google Gemini / Google Cloud 模型广场）优惠价截至 2026-12-31（剩 4 天），届时按官网标准价恢复",
+      "message": "Gemini 3.8 Flash（Google Gemini / Google Cloud 模型广场）优惠价截至 2026-12-31（剩 3 天），届时按官网标准价恢复",
       "also_sources": [
-        "gemini",
         "model_garden"
       ]
     }
