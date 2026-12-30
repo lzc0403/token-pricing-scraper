@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T08:57:35",
+  "fetched_at": "2026-12-30T08:49:26",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -5517,10 +5517,10 @@
         "price": {
           "discount": "80",
           "actual": {
-            "base_price": "0.056"
+            "base_price": "0.09"
           },
           "origin": {
-            "base_price": "0.07"
+            "base_price": "0.112"
           }
         }
       },
@@ -19517,6 +19517,86 @@
           },
           "origin": {
             "base_price": "0.4"
+          }
+        }
+      },
+      {
+        "uuid": "ms-1247f53b43f7",
+        "model": "elevenlabs/dubbing",
+        "type": "Audio",
+        "displayName": "ElevenLabs Dubbing",
+        "profile": "Dub audio into one of 92 languages with ElevenLabs Dubbing v2. Speakers are detected and translated automatically and keep their original voices. Returns WAV audio and translated subtitles.",
+        "logo": "https://static.atlascloud.ai/model/logo/elevenlabs-dubbing.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/ELEVENLABS.png",
+        "background": "https://static.atlascloud.ai/model/background/elevenlabs-dubbing.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/elevenlabs-dubbing.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/elevenlabs-dubbing.json",
+        "readme": "https://static.atlascloud.ai/model/readme/elevenlabs-dubbing.md",
+        "organization": "ELEVENLABS",
+        "example": "https://static.atlascloud.ai/model/example/elevenlabs-dubbing.json",
+        "priority": 100,
+        "categories": [
+          "AUDIO-TO-AUDIO"
+        ],
+        "tags": [
+          "AUDIO-TO-AUDIO",
+          "DUBBING",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2ta5ygww830v",
+        "familyName": "elevenlabs-dubbing ",
+        "familyDisplayName": "ElevenLabs Dubbing ",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "2.75",
+            "unit": "minute"
+          },
+          "origin": {
+            "base_price": "2.75",
+            "unit": "minute"
+          }
+        }
+      },
+      {
+        "uuid": "ms-d2e4571de513",
+        "model": "elevenlabs/voice-clone",
+        "type": "Audio",
+        "displayName": "ElevenLabs Instant Voice Clone",
+        "profile": "Create a private ElevenLabs voice from one recording of a speaker you are authorized to clone. Returns a voice ID that only your account can use with Eleven v4, v4 Turbo and v3. Free to create; synthesis is billed by the TTS model.",
+        "logo": "https://static.atlascloud.ai/model/logo/elevenlabs-voice-clone.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/ELEVENLABS.png",
+        "background": "https://static.atlascloud.ai/model/background/elevenlabs-voice-clone.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/elevenlabs-voice-clone.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/elevenlabs-voice-clone.json",
+        "readme": "https://static.atlascloud.ai/model/readme/elevenlabs-voice-clone.md",
+        "organization": "ELEVENLABS",
+        "example": "https://static.atlascloud.ai/model/example/elevenlabs-voice-clone.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-SPEECH"
+        ],
+        "tags": [
+          "TEXT-TO-SPEECH",
+          "VOICE-CLONE",
+          "AUDIO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2ta5xdfg07db",
+        "familyName": "elevenlabs-instant-voice-clone",
+        "familyDisplayName": "ElevenLabs Instant Voice Clone",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "unit": "call"
+          },
+          "origin": {
+            "unit": "call"
           }
         }
       },
