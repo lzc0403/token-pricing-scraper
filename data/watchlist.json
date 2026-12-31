@@ -609,22 +609,6 @@
   },
   {
     "source": "atlascloud",
-    "model_raw": "DeepSeek V4 Flash",
-    "input": 0.14,
-    "output": 0.28,
-    "cache_hit": 0.028,
-    "cache_write": null,
-    "context": "1.04858M",
-    "condition": null,
-    "unit": "1M tokens",
-    "currency": "USD",
-    "input_rmb": 0.98,
-    "output_rmb": 1.96,
-    "canonical": "DeepSeek V4 Flash",
-    "is_lowest_input": "yes"
-  },
-  {
-    "source": "atlascloud",
     "model_raw": "DeepSeek V4 Pro",
     "input": 1.68,
     "output": 3.38,
@@ -829,6 +813,22 @@
     "input_rmb": 14.0,
     "output_rmb": 70.0,
     "canonical": "Kimi K3.1 Pro",
+    "is_lowest_input": "no"
+  },
+  {
+    "source": "atlascloud",
+    "model_raw": "Kimi K3.2 Flash",
+    "input": 0.3,
+    "output": 1.2,
+    "cache_hit": 0.006,
+    "cache_write": null,
+    "context": "1.04858M",
+    "condition": null,
+    "unit": "1M tokens",
+    "currency": "USD",
+    "input_rmb": 2.1,
+    "output_rmb": 8.4,
+    "canonical": "Kimi K3.2 Flash",
     "is_lowest_input": "no"
   },
   {

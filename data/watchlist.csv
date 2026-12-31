@@ -35,7 +35,6 @@ anthropic,Claude Sonnet 4.6,3.0,15.0,0.3,3.75,,200K,,1M tokens,USD,21.0,105.0,Cl
 anthropic,Claude Sonnet 5,2.0,10.0,0.2,2.5,,200K,,1M tokens,USD,14.0,70.0,Claude Sonnet 5,yes
 anthropic,Claude Sonnet 5.5,2.0,10.0,0.1,2.5,,200K,,1M tokens,USD,14.0,70.0,Claude Sonnet 5.5,yes
 anthropic,Claude Sonnet 5.6,2.0,10.0,0.1,2.5,,200K,,1M tokens,USD,14.0,70.0,Claude Sonnet 5.6,yes
-atlascloud,DeepSeek V4 Flash,0.14,0.28,0.028,,,1.04858M,,1M tokens,USD,0.98,1.96,DeepSeek V4 Flash,yes
 atlascloud,DeepSeek V4 Pro,1.68,3.38,0.13,,,1.04858M,,1M tokens,USD,11.76,23.66,DeepSeek V4 Pro,no
 atlascloud,DeepSeek V4.1 Flash,0.3,1.2,0.03,,,1.04858M,,1M tokens,USD,2.1,8.4,DeepSeek V4.1 Flash,no
 atlascloud,Doubao Seed 2.1 Pro,0.9,4.5,0.18,,,262K,,1M tokens,USD,6.3,31.5,Doubao Seed 2.1 Pro,yes
@@ -49,6 +48,7 @@ atlascloud,Kimi K2.6,0.95,4.0,0.16,,,262K,,1M tokens,USD,6.65,28.0,Kimi K2.6,no
 atlascloud,Kimi K2.7 Code,0.95,4.0,0.16,,,262K,,1M tokens,USD,6.65,28.0,Kimi K2.7 Code,no
 atlascloud,Kimi K3,3.0,15.0,0.3,,,1.04858M,,1M tokens,USD,21.0,105.0,Kimi K3,no
 atlascloud,Kimi K3.1 Pro,2.0,10.0,0.2,,,1.04858M,,1M tokens,USD,14.0,70.0,Kimi K3.1 Pro,no
+atlascloud,Kimi K3.2 Flash,0.3,1.2,0.006,,,1.04858M,,1M tokens,USD,2.1,8.4,Kimi K3.2 Flash,no
 atlascloud,Qwen3.7 Max,2.5,7.5,0.5,,,1M,,1M tokens,USD,17.5,52.5,Qwen3.7 Max,no
 atlascloud,Qwen3.7 Plus,0.4,1.6,0.08,,,1M,,1M tokens,USD,2.8,11.2,Qwen3.7 Plus,no
 atlascloud,Qwen3.8 Max,1.4,4.2,0.175,,,1M,,1M tokens,USD,9.8,29.4,Qwen3.8 Max,yes

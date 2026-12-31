@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T08:49:26",
+  "fetched_at": "2026-12-31T08:48:13",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -555,6 +555,98 @@
             "cache_creation_price": "4",
             "cache_creation_1h_price": "8",
             "cache_price": "0.2"
+          }
+        },
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "supported_sampling_parameters": [
+          "temperature",
+          "top_p",
+          "top_k",
+          "min_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "seed",
+          "max_tokens",
+          "logit_bias"
+        ],
+        "supported_features": [
+          "json_mode",
+          "structured_outputs",
+          "tools",
+          "reasoning"
+        ],
+        "supported_protocols": [
+          "openai.chat.completions"
+        ],
+        "coreStrengths": [
+          "Strong coding abilities",
+          "Efficient 1T MoE (32B active)",
+          "Long context support",
+          "Versatile task capabilities"
+        ],
+        "useCases": [
+          "Software development assistance",
+          "Agent development with tools",
+          "Technical content creation",
+          "Analytical problem solving"
+        ]
+      },
+      {
+        "uuid": "ms-v7u6u3xv3p63",
+        "model": "moonshotai/kimi-k3.2-flash",
+        "type": "Text",
+        "displayName": "Kimi K3.2 Flash",
+        "profile": "High-speed Kimi model built for agile reasoning, rapid tool use, and efficient agentic workflows.",
+        "logo": "https://static.atlascloud.ai/model/logo/moonshotai-kimi-k2-thinking.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/MOONSHOTAI.png",
+        "background": "https://static.atlascloud.ai/model/background/moonshotai-kimi-k3.2-flash.png",
+        "coverUrl": "https://static.atlascloud.ai/uploads/models/7433dc24-f64b-42ae-9733-11cfa566878e.png",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/moonshotai-kimi-k3.2-flash.json",
+        "readme": "https://static.atlascloud.ai/model/readme/moonshotai-kimi-k3.2-flash.md",
+        "organization": "MOONSHOTAI",
+        "example": "https://static.atlascloud.ai/model/example/moonshotai-kimi-k2.5.json",
+        "priority": 200000,
+        "categories": [
+          "LLM"
+        ],
+        "tags": [
+          "LLM",
+          "INT4",
+          "NEW",
+          "HOT",
+          "CODE"
+        ],
+        "contextLength": 1048576,
+        "maxCompletionTokens": 1048576,
+        "avgTotalTPS": "50.75",
+        "avgLatency": "0.50",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "type": "flat",
+            "input_price": "0.3",
+            "output_price": "1.2",
+            "cache_creation_price": "0.3",
+            "cache_creation_1h_price": "0.6",
+            "cache_price": "0.006"
+          },
+          "origin": {
+            "type": "flat",
+            "input_price": "0.3",
+            "output_price": "1.2",
+            "cache_creation_price": "0.3",
+            "cache_creation_1h_price": "0.6",
+            "cache_price": "0.006"
           }
         },
         "input_modalities": [
@@ -6410,85 +6502,6 @@
         }
       },
       {
-        "uuid": "ms-fzamtb84ao6x",
-        "model": "deepseek-ai/deepseek-v4-flash",
-        "type": "Text",
-        "displayName": "DeepSeek V4 Flash",
-        "profile": "DeepSeek V4 Flash is a state-of-the-art large language model combining efficient sparse attention, strong reasoning, and integrated agent capabilities for robust long-context understanding and versatile AI applications.",
-        "logo": "https://static.atlascloud.ai/model/logo/deepseek-ai-deepseek-v3.2-exp.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/DEEPSEEK.png",
-        "background": "https://static.atlascloud.ai/model/background/deepseek-ai-deepseek-v4-flash.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/63c708b2-631e-424f-b28a-c40d9a4e44a8.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/deepseek-ai-deepseek-v4-flash.json",
-        "readme": "https://static.atlascloud.ai/model/readme/deepseek-ai-deepseek-v3.2-exp.md",
-        "organization": "DEEPSEEK",
-        "example": "https://static.atlascloud.ai/model/example/deepseek-ai-deepseek-v3.2-exp.json",
-        "priority": 88888,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "NEW",
-          "HOT"
-        ],
-        "familyUUID": "mf-2bsoh80kj708",
-        "familyName": "deepseek",
-        "familyDisplayName": "DeepSeek API: Access V4, R1 & More Models with One OpenAI-Compatible Endpoint",
-        "parentFamilyUUID": "mf-2l826tbukl8m",
-        "parentFamilyName": "deepseek-ai",
-        "parentFamilyDisplayName": "DeepSeek AI Models on AtlasCloud",
-        "contextLength": 1048576,
-        "maxCompletionTokens": 393216,
-        "avgTotalTPS": "22.56",
-        "avgLatency": "0.26",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "actual": {
-            "type": "flat",
-            "input_price": "0.14",
-            "output_price": "0.28",
-            "cache_price": "0.028"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.14",
-            "output_price": "0.28",
-            "cache_price": "0.028"
-          }
-        },
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_sampling_parameters": [
-          "temperature",
-          "top_p",
-          "top_k",
-          "min_p",
-          "frequency_penalty",
-          "presence_penalty",
-          "repetition_penalty",
-          "stop",
-          "seed",
-          "max_tokens",
-          "logit_bias"
-        ],
-        "supported_features": [
-          "json_mode",
-          "tools",
-          "structured_outputs"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ],
-        "architectureType": "Mixture-of-Experts (MoE)"
-      },
-      {
         "uuid": "ms-seedasr20",
         "model": "bytedance/seed-asr-2.0",
         "type": "Audio",
@@ -9204,280 +9217,6 @@
             "base_price": "0.08"
           }
         }
-      },
-      {
-        "uuid": "ms-vbb77mqxh4om",
-        "model": "qwen/qwen3.5-122b-a10b",
-        "type": "Text",
-        "displayName": "Qwen3.5 122B A10B",
-        "profile": "Qwen3.5 represents a significant leap forward, integrating breakthroughs in multimodal learning, architectural efficiency, reinforcement learning scale, and global accessibility to empower developers and enterprises with unprecedented capability and efficiency.",
-        "logo": "https://static.atlascloud.ai/model/logo/qwen-qwen3-32b.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
-        "background": "https://static.atlascloud.ai/model/background/qwen-qwen3.5-122b-a10b.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/7f0d7e25-4b77-408b-b5bb-92ddfd57ae70.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/qwen-qwen3.5-122b-a10b.json",
-        "readme": "https://static.atlascloud.ai/model/readme/qwen-qwen3.5-122b-a10b.md",
-        "organization": "QWEN",
-        "example": "https://static.atlascloud.ai/model/example/qwen-qwen3-32b.json",
-        "priority": 33006,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "FP8",
-          "NEW"
-        ],
-        "familyUUID": "mf-2bqya858j62l",
-        "familyName": "qwen",
-        "familyDisplayName": "Qwen API from Flash to Flagship",
-        "parentFamilyUUID": "mf-2bqy3lixq16l",
-        "parentFamilyName": "qwen-wan",
-        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
-        "contextLength": 262144,
-        "maxCompletionTokens": 65536,
-        "avgTotalTPS": "68.86",
-        "avgLatency": "0.34",
-        "display_console": true,
-        "price": {
-          "discount": "75",
-          "actual": {
-            "type": "flat",
-            "input_price": "0.3",
-            "output_price": "2.4"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.4",
-            "output_price": "3.2"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_sampling_parameters": [
-          "temperature",
-          "top_p",
-          "top_k",
-          "min_p",
-          "frequency_penalty",
-          "presence_penalty",
-          "repetition_penalty",
-          "seed",
-          "max_tokens",
-          "logit_bias"
-        ],
-        "supported_features": [
-          "json_mode",
-          "structured_outputs",
-          "tools",
-          "reasoning"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ],
-        "coreStrengths": [
-          "Balanced capability and accessibility",
-          "Versatile task handling",
-          "Efficient operation mode",
-          "Reliable consistent performance"
-        ],
-        "useCases": [
-          "General AI applications",
-          "Cost-effective solutions",
-          "Production environment deployments",
-          "Diverse workload handling"
-        ]
-      },
-      {
-        "uuid": "ms-4481owiwayxj",
-        "model": "qwen/qwen3.5-27b",
-        "type": "Text",
-        "displayName": "Qwen3.5 27B",
-        "profile": "Qwen3.5 represents a significant leap forward, integrating breakthroughs in multimodal learning, architectural efficiency, reinforcement learning scale, and global accessibility to empower developers and enterprises with unprecedented capability and efficiency.",
-        "logo": "https://static.atlascloud.ai/model/logo/qwen-qwen3-32b.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
-        "background": "https://static.atlascloud.ai/model/background/qwen-qwen3.5-27b.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/8de8112f-c3ff-443a-aebb-08810572846b.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/qwen-qwen3.5-27b.json",
-        "readme": "https://static.atlascloud.ai/model/readme/qwen-qwen3.5-27b.md",
-        "organization": "QWEN",
-        "example": "https://static.atlascloud.ai/model/example/qwen-qwen3-32b.json",
-        "priority": 33004,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "FP8",
-          "NEW"
-        ],
-        "familyUUID": "mf-2bqya858j62l",
-        "familyName": "qwen",
-        "familyDisplayName": "Qwen API from Flash to Flagship",
-        "parentFamilyUUID": "mf-2bqy3lixq16l",
-        "parentFamilyName": "qwen-wan",
-        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
-        "contextLength": 262144,
-        "maxCompletionTokens": 65536,
-        "avgTotalTPS": "68.86",
-        "avgLatency": "0.34",
-        "display_console": true,
-        "price": {
-          "discount": "90",
-          "actual": {
-            "type": "flat",
-            "input_price": "0.27",
-            "output_price": "2.16"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.3",
-            "output_price": "2.4"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_sampling_parameters": [
-          "temperature",
-          "top_p",
-          "top_k",
-          "min_p",
-          "frequency_penalty",
-          "presence_penalty",
-          "repetition_penalty",
-          "seed",
-          "max_tokens",
-          "logit_bias"
-        ],
-        "supported_features": [
-          "json_mode",
-          "structured_outputs",
-          "tools",
-          "reasoning"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ],
-        "coreStrengths": [
-          "Balanced capability and accessibility",
-          "Versatile task handling",
-          "Efficient operation mode",
-          "Reliable consistent performance"
-        ],
-        "useCases": [
-          "General AI applications",
-          "Cost-effective solutions",
-          "Production environment deployments",
-          "Diverse workload handling"
-        ]
-      },
-      {
-        "uuid": "ms-ygoxc8xc12ee",
-        "model": "qwen/qwen3.5-397b-a17b",
-        "type": "Text",
-        "displayName": "Qwen3.5 397BA17B",
-        "profile": "Qwen3.5 represents a significant leap forward, integrating breakthroughs in multimodal learning, architectural efficiency, reinforcement learning scale, and global accessibility to empower developers and enterprises with unprecedented capability and efficiency.",
-        "logo": "https://static.atlascloud.ai/model/logo/qwen-qwen3-32b.png",
-        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
-        "background": "https://static.atlascloud.ai/model/background/qwen-qwen3.5-397b-a17b.png",
-        "coverUrl": "https://static.atlascloud.ai/uploads/models/3d7b9815-df8d-4ec9-9316-331b3b57cf1b.png",
-        "coverVideo": "",
-        "schema": "https://static.atlascloud.ai/model/schema/qwen-qwen3.5-397b-a17b.json",
-        "readme": "https://static.atlascloud.ai/model/readme/qwen-qwen3.5-397b-a17b.md",
-        "organization": "QWEN",
-        "example": "https://static.atlascloud.ai/model/example/qwen-qwen3-32b.json",
-        "priority": 33002,
-        "categories": [
-          "LLM"
-        ],
-        "tags": [
-          "LLM",
-          "FP8",
-          "NEW"
-        ],
-        "familyUUID": "mf-2bqya858j62l",
-        "familyName": "qwen",
-        "familyDisplayName": "Qwen API from Flash to Flagship",
-        "parentFamilyUUID": "mf-2bqy3lixq16l",
-        "parentFamilyName": "qwen-wan",
-        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
-        "contextLength": 262144,
-        "maxCompletionTokens": 65536,
-        "avgTotalTPS": "68.86",
-        "avgLatency": "0.34",
-        "display_console": true,
-        "price": {
-          "discount": "100",
-          "dynamic_discount": true,
-          "actual": {
-            "type": "flat",
-            "input_price": "0.55",
-            "output_price": "3.5",
-            "cache_price": "0.55"
-          },
-          "origin": {
-            "type": "flat",
-            "input_price": "0.6",
-            "output_price": "3.6",
-            "cache_price": "0.6"
-          }
-        },
-        "input_modalities": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "supported_sampling_parameters": [
-          "temperature",
-          "top_p",
-          "top_k",
-          "min_p",
-          "frequency_penalty",
-          "presence_penalty",
-          "repetition_penalty",
-          "stop",
-          "seed",
-          "max_tokens",
-          "logit_bias"
-        ],
-        "supported_features": [
-          "json_mode",
-          "structured_outputs",
-          "tools",
-          "reasoning"
-        ],
-        "supported_protocols": [
-          "openai.chat.completions"
-        ],
-        "coreStrengths": [
-          "Balanced capability and accessibility",
-          "Versatile task handling",
-          "Efficient operation mode",
-          "Reliable consistent performance"
-        ],
-        "useCases": [
-          "General AI applications",
-          "Cost-effective solutions",
-          "Production environment deployments",
-          "Diverse workload handling"
-        ]
       },
       {
         "uuid": "ms-s7d0tzwz41iz",
@@ -19521,6 +19260,251 @@
         }
       },
       {
+        "uuid": "ms-c9e613e85da0",
+        "model": "sand-ai/magi-2.5/text-to-video",
+        "type": "Video",
+        "displayName": "MAGI-2.5 Text-to-Video",
+        "profile": "Sand AI's MAGI-2.5 turns a text prompt into a 4-30 second 1080p video with synchronized audio.",
+        "logo": "https://static.atlascloud.ai/model/logo/sand-ai-magi-2.5-text-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/SAND-AI.png",
+        "background": "https://static.atlascloud.ai/model/background/sand-ai-magi-2.5-text-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/sand-ai-magi-2.5-text-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/sand-ai-magi-2.5-text-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/sand-ai-magi-2.5-text-to-video.md",
+        "organization": "SAND-AI",
+        "example": "https://static.atlascloud.ai/model/example/sand-ai-magi-2.5-text-to-video.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-VIDEO"
+        ],
+        "tags": [
+          "TEXT-TO-VIDEO",
+          "VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2tcmk64lkpdk",
+        "familyName": "magi-2.5",
+        "familyDisplayName": "MAGI 2.5 API",
+        "display_console": true,
+        "price": {
+          "discount": "90",
+          "actual": {
+            "base_price": "0.072",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.08",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-bf5e21741721",
+        "model": "sand-ai/magi-2.5/image-to-video",
+        "type": "Video",
+        "displayName": "MAGI-2.5 Image-to-Video",
+        "profile": "Sand AI's MAGI-2.5 animates a first frame, with an optional last frame, into a 4-30 second 1080p video with synchronized audio.",
+        "logo": "https://static.atlascloud.ai/model/logo/sand-ai-magi-2.5-image-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/SAND-AI.png",
+        "background": "https://static.atlascloud.ai/model/background/sand-ai-magi-2.5-image-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/sand-ai-magi-2.5-image-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/sand-ai-magi-2.5-image-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/sand-ai-magi-2.5-image-to-video.md",
+        "organization": "SAND-AI",
+        "example": "https://static.atlascloud.ai/model/example/sand-ai-magi-2.5-image-to-video.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-VIDEO"
+        ],
+        "tags": [
+          "IMAGE-TO-VIDEO",
+          "VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2tcmk64lkpdk",
+        "familyName": "magi-2.5",
+        "familyDisplayName": "MAGI 2.5 API",
+        "display_console": true,
+        "price": {
+          "discount": "90",
+          "actual": {
+            "base_price": "0.072",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.08",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-17f8c7062305",
+        "model": "sand-ai/magi-2.5/reference-to-video",
+        "type": "Video",
+        "displayName": "MAGI-2.5 Reference-to-Video",
+        "profile": "Sand AI's MAGI-2.5 directs a 4-30 second 1080p video with synchronized audio from up to 50 reference images, 10 videos and 10 audio clips.",
+        "logo": "https://static.atlascloud.ai/model/logo/sand-ai-magi-2.5-reference-to-video.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/SAND-AI.png",
+        "background": "https://static.atlascloud.ai/model/background/sand-ai-magi-2.5-reference-to-video.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/sand-ai-magi-2.5-reference-to-video.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/sand-ai-magi-2.5-reference-to-video.json",
+        "readme": "https://static.atlascloud.ai/model/readme/sand-ai-magi-2.5-reference-to-video.md",
+        "organization": "SAND-AI",
+        "example": "https://static.atlascloud.ai/model/example/sand-ai-magi-2.5-reference-to-video.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-VIDEO"
+        ],
+        "tags": [
+          "IMAGE-TO-VIDEO",
+          "REFERENCE-TO-VIDEO",
+          "NEW"
+        ],
+        "familyUUID": "mf-2tcmk64lkpdk",
+        "familyName": "magi-2.5",
+        "familyDisplayName": "MAGI 2.5 API",
+        "display_console": true,
+        "price": {
+          "discount": "90",
+          "actual": {
+            "base_price": "0.072",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.08",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-b1e31c24b3e6",
+        "model": "bria/vrmbg-3.0/remove-background",
+        "type": "Video",
+        "displayName": "Bria VRMBG 3.0",
+        "profile": "Bria VRMBG 3.0 removes the background from a video without a green screen or prompt. Get a transparent WebM or MOV ready for compositing, or a solid background color, with the original audio kept.",
+        "logo": "https://static.atlascloud.ai/model/logo/bria-vrmbg-3.0-remove-background.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/BRIA.png",
+        "background": "https://static.atlascloud.ai/model/background/bria-vrmbg-3.0-remove-background.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/bria-vrmbg-3.0-remove-background.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/bria-vrmbg-3.0-remove-background.json",
+        "readme": "https://static.atlascloud.ai/model/readme/bria-vrmbg-3.0-remove-background.md",
+        "organization": "BRIA",
+        "example": "https://static.atlascloud.ai/model/example/bria-vrmbg-3.0-remove-background.json",
+        "priority": 100,
+        "categories": [
+          "VIDEO-TO-VIDEO"
+        ],
+        "tags": [
+          "VIDEO-TO-VIDEO",
+          "VIDEO-TOOLS",
+          "TOOLS",
+          "NEW"
+        ],
+        "familyUUID": "mf-2tcmpik1zdcl",
+        "familyName": "bria-vrmbg-3.0",
+        "familyDisplayName": "Bria VRMBG 3.0 API",
+        "display_console": true,
+        "price": {
+          "discount": "100",
+          "actual": {
+            "base_price": "0.055",
+            "unit": "second"
+          },
+          "origin": {
+            "base_price": "0.055",
+            "unit": "second"
+          }
+        }
+      },
+      {
+        "uuid": "ms-p2exupk6vrn1",
+        "model": "alibaba/qwen-image-3.5/edit",
+        "type": "Image",
+        "displayName": "Qwen Image 3.5 Edit",
+        "profile": "Edits and combines 1 to 10 reference images with a natural-language instruction, offering consistent editing that preserves the areas you do not mention, optional RGBA output, and sizes up to 2048×2048.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-qwen-image-3.5-edit.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-qwen-image-3.5-edit.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/alibaba-qwen-image-3.5-edit.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-qwen-image-3.5-edit.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-qwen-image-3.5-edit.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-qwen-image-3.5-edit.json",
+        "priority": 100,
+        "categories": [
+          "IMAGE-TO-IMAGE"
+        ],
+        "tags": [
+          "IMAGE-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t8f255wnipk",
+        "familyName": "qwen-image-3.5",
+        "familyDisplayName": "Qwen Image 3.5 Edits That Preserve Detail",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "75",
+          "actual": {
+            "base_price": "0.009",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.012",
+            "unit": "image"
+          }
+        }
+      },
+      {
+        "uuid": "ms-mzp5svbwmaxw",
+        "model": "alibaba/qwen-image-3.5/text-to-image",
+        "type": "Image",
+        "displayName": "Qwen Image 3.5 Text-to-Image",
+        "profile": "Generates 1 to 6 images per request from a text prompt at flexible sizes up to 2048×2048, with optional RGBA output for transparent backgrounds and direct or agent-based prompt expansion.",
+        "logo": "https://static.atlascloud.ai/model/logo/alibaba-qwen-image-3.5-text-to-image.png",
+        "avatar": "https://static.atlascloud.ai/model/avatar/QWEN.png",
+        "background": "https://static.atlascloud.ai/model/background/alibaba-qwen-image-3.5-text-to-image.png",
+        "coverUrl": "https://static.atlascloud.ai/model/cover/alibaba-qwen-image-3.5-text-to-image.jpg",
+        "coverVideo": "",
+        "schema": "https://static.atlascloud.ai/model/schema/alibaba-qwen-image-3.5-text-to-image.json",
+        "readme": "https://static.atlascloud.ai/model/readme/alibaba-qwen-image-3.5-text-to-image.md",
+        "organization": "QWEN",
+        "example": "https://static.atlascloud.ai/model/example/alibaba-qwen-image-3.5-text-to-image.json",
+        "priority": 100,
+        "categories": [
+          "TEXT-TO-IMAGE"
+        ],
+        "tags": [
+          "TEXT-TO-IMAGE",
+          "NEW"
+        ],
+        "familyUUID": "mf-2t8f255wnipk",
+        "familyName": "qwen-image-3.5",
+        "familyDisplayName": "Qwen Image 3.5 Edits That Preserve Detail",
+        "parentFamilyUUID": "mf-2bqy3lixq16l",
+        "parentFamilyName": "qwen-wan",
+        "parentFamilyDisplayName": "Alibaba Models on Atlas Cloud | Wan & Qwen",
+        "display_console": true,
+        "price": {
+          "discount": "75",
+          "actual": {
+            "base_price": "0.009",
+            "unit": "image"
+          },
+          "origin": {
+            "base_price": "0.012",
+            "unit": "image"
+          }
+        }
+      },
+      {
         "uuid": "ms-1247f53b43f7",
         "model": "elevenlabs/dubbing",
         "type": "Audio",
@@ -19552,11 +19536,11 @@
         "price": {
           "discount": "100",
           "actual": {
-            "base_price": "2.75",
+            "base_price": "2.42",
             "unit": "minute"
           },
           "origin": {
-            "base_price": "2.75",
+            "base_price": "2.42",
             "unit": "minute"
           }
         }

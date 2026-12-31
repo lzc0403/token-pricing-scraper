@@ -1,18 +1,18 @@
 # 大模型 Token 定价周报
 
-> 生成时间：2026-12-30 08:53:14
+> 生成时间：2026-12-31 08:51:53
 
 ## ⏰ 官方优惠期到期提醒（需调价）
 
-🔴 **Gemini 3.6 Flash**（Google Gemini / Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 1 天）
+🔴 **Gemini 3.6 Flash**（Google Gemini / Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 0 天）
 　　输入：$0.75 → $1.5 +100%
 　　输出：$3.75 → $7.5 +100%
 　　缓存命中：$0.075 → $0.15 +100%
 　　缓存存储（$/1M/小时）：$0.5 → $1 +100%
-🔴 **Gemini 3.7 Flash**（Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 1 天）
+🔴 **Gemini 3.7 Flash**（Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 0 天）
 　　输入：$0.75 → $1.5 +100%
 　　输出：$3.75 → $7.5 +100%
-🔴 **Gemini 3.8 Flash**（Google Gemini / Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 1 天）
+🔴 **Gemini 3.8 Flash**（Google Gemini / Google Cloud 模型广场）｜优惠截至 2026-12-31（剩 0 天）
 　　输入：$0.75 → $1.5 +100%
 　　输出：$3.75 → $7.5 +100%
 　　缓存命中：$0.075 → $0.15 +100%
@@ -51,7 +51,6 @@
 | Claude Sonnet 5.6 | anthropic | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 200K |
 | Claude Sonnet 5.6 | model_garden_partner | 14 ¥ | 70 ¥ | 0.1 USD | USD | 2 USD / 10 USD | 1M |
 | DeepSeek V3.2 | aliyun_bailian | 2 ¥ | 3 ¥ | 0.4 CNY | CNY | 2 CNY / 3 CNY | - |
-| DeepSeek V4 Flash | atlascloud | 0.98 ¥ | 1.96 ¥ | 0.028 USD | USD | 0.14 USD / 0.28 USD | 1.04858M |
 | DeepSeek V4 Pro | aliyun_bailian | 12 ¥ | 24 ¥ | 2.4 CNY | CNY | 12 CNY / 24 CNY | - |
 | DeepSeek V4 Pro | atlascloud | 11.76 ¥ | 23.66 ¥ | 0.13 USD | USD | 1.68 USD / 3.38 USD | 1.04858M |
 | DeepSeek V4 Pro | deepseek | 9 ¥ | 27 ¥ | 0.3 CNY | CNY | 9 CNY / 27 CNY | 1M |
@@ -201,6 +200,7 @@
 | Kimi K3.1 Pro | atlascloud | 14 ¥ | 70 ¥ | 0.2 USD | USD | 2 USD / 10 USD | 1.04858M |
 | Kimi K3.1 Pro | kimi | 13 ¥ | 68 ¥ | 1.3 CNY | CNY | 13 CNY / 68 CNY | - |
 | Kimi K3.1 Pro | kimi_ai | 14 ¥ | 70 ¥ | 0.2 USD | USD | 2 USD / 10 USD | - |
+| Kimi K3.2 Flash | atlascloud | 2.1 ¥ | 8.4 ¥ | 0.006 USD | USD | 0.3 USD / 1.2 USD | 1.04858M |
 | Kimi K3.2 Flash | kimi | 2 ¥ | 8 ¥ | 0.04 CNY | CNY | 2 CNY / 8 CNY | - |
 | Kimi K3.2 Flash | kimi_ai | 2.1 ¥ | 8.4 ¥ | 0.006 USD | USD | 0.3 USD / 1.2 USD | - |
 | Kimi-K2-Thinking | model_garden_partner | 4.2 ¥ | 17.5 ¥ | 0.06 USD | USD | 0.6 USD / 2.5 USD | 1M |
@@ -233,15 +233,15 @@
 
 | 源 | 状态 | 记录数 | 说明 |
 | --- | --- | ---: | --- |
-| zai | 成功 | 16 | 抓取 16 条 |
 | openai | 成功 | 33 | 抓取 33 条 |
+| zai | 成功 | 16 | 抓取 16 条 |
 | deepseek_us | 成功 | 2 | 抓取 2 条 |
 | deepseek | 成功 | 2 | 抓取 2 条 |
 | grok | 成功 | 4 | 抓取 4 条 |
 | anthropic | 成功 | 16 | 抓取 16 条 |
+| atlascloud | 成功 | 74 | 抓取 74 条 |
 | gemini | 成功 | 6 | 抓取 6 条 |
 | model_garden | 成功 | 3 | 抓取 3 条 |
-| atlascloud | 成功 | 77 | 抓取 77 条 |
 | model_garden_partner | 成功 | 47 | 抓取 47 条 |
 | aliyun | 成功 | 2 | 抓取 2 条 |
 | aliyun_bailian | 成功 | 32 | 抓取 32 条 |
