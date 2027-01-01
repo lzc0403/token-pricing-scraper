@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 08:51:53",
+  "generated_at": "2027-01-01 09:05:28",
   "stats": {
     "compared": 60,
     "same": 58,
@@ -1078,20 +1078,20 @@
       "max_io_diff_pct": 0.0,
       "fields": {
         "input": {
-          "cloud": 0.75,
-          "official": 0.75,
+          "cloud": 1.5,
+          "official": 1.5,
           "diff": 0.0,
           "pct": 0.0
         },
         "output": {
-          "cloud": 3.75,
-          "official": 3.75,
+          "cloud": 7.5,
+          "official": 7.5,
           "diff": 0.0,
           "pct": 0.0
         },
         "cache_hit": {
-          "cloud": 0.075,
-          "official": 0.075,
+          "cloud": 0.15,
+          "official": 0.15,
           "diff": 0.0,
           "pct": 0.0
         },
@@ -1112,15 +1112,15 @@
       "max_io_diff_pct": 0.0,
       "fields": {
         "input": {
-          "cloud": 0.75,
+          "cloud": 1.5,
           "official": null
         },
         "output": {
-          "cloud": 3.75,
+          "cloud": 7.5,
           "official": null
         },
         "cache_hit": {
-          "cloud": 0.075,
+          "cloud": null,
           "official": null
         },
         "cache_write": {
@@ -1140,20 +1140,20 @@
       "max_io_diff_pct": 0.0,
       "fields": {
         "input": {
-          "cloud": 0.75,
-          "official": 0.75,
+          "cloud": 1.5,
+          "official": 1.5,
           "diff": 0.0,
           "pct": 0.0
         },
         "output": {
-          "cloud": 3.75,
-          "official": 3.75,
+          "cloud": 7.5,
+          "official": 7.5,
           "diff": 0.0,
           "pct": 0.0
         },
         "cache_hit": {
-          "cloud": 0.075,
-          "official": 0.075,
+          "cloud": 0.15,
+          "official": 0.15,
           "diff": 0.0,
           "pct": 0.0
         },

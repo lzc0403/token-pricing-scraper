@@ -88,8 +88,8 @@ deepseek,deepseek-v4-pro,9.0,27.0,0.3,,,1M,峰谷计费,1M tokens,CNY,9.0,27.0,D
 deepseek,deepseek-flash,2.0,8.0,0.04,,,1M,峰谷计费,1M tokens,CNY,2.0,8.0,DeepSeek V4.1 Flash,yes
 deepseek_us,deepseek-v4-pro,1.32,3.96,0.044,,,1M,峰谷计费,1M tokens,USD,9.24,27.72,DeepSeek V4 Pro,no
 deepseek_us,deepseek-flash,0.3,1.2,0.006,,,1M,峰谷计费,1M tokens,USD,2.1,8.4,DeepSeek V4.1 Flash,no
-gemini,Gemini 3.6 Flash,0.75,3.75,0.075,,0.5,1M,,1M tokens,USD,5.25,26.25,Gemini 3.6 Flash,yes
-gemini,Gemini 3.8 Flash,0.75,3.75,0.075,,0.5,1M,,1M tokens,USD,5.25,26.25,Gemini 3.8 Flash,yes
+gemini,Gemini 3.6 Flash,1.5,7.5,0.15,,1.0,1M,,1M tokens,USD,10.5,52.5,Gemini 3.6 Flash,yes
+gemini,Gemini 3.8 Flash,1.5,7.5,0.15,,1.0,1M,,1M tokens,USD,10.5,52.5,Gemini 3.8 Flash,yes
 gemini,Gemini Carbon,4.0,20.0,0.2,,,1M,,1M tokens,USD,28.0,140.0,Gemini Carbon,yes
 gemini,Gemini Helium,1.5,7.5,0.075,,,1M,,1M tokens,USD,10.5,52.5,Gemini Helium,yes
 gemini,Gemini Hydrogen,1.5,7.5,0.075,,,1M,,1M tokens,USD,10.5,52.5,Gemini Hydrogen,yes
@@ -112,9 +112,9 @@ minimax,MiniMax-M3,2.1,8.4,0.42,,,1M,输入 ≤ 512K,1M tokens,CNY,2.1,8.4,MiniM
 minimax,MiniMax-M3,4.2,16.8,0.84,,,1M,输入 512K – 1M,1M tokens,CNY,4.2,16.8,MiniMax M3,no
 minimax,MiniMax-M3.1-Flash,1.0,4.0,0.1,,,1M,,1M tokens,CNY,1.0,4.0,MiniMax M3.1 Flash,yes
 minimax,MiniMax-M4,5.0,20.0,0.3,,,1M,,1M tokens,CNY,5.0,20.0,MiniMax M4,yes
-model_garden,Gemini 3.6 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.6 Flash,yes
-model_garden,Gemini 3.7 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.7 Flash,yes
-model_garden,Gemini 3.8 Flash,0.75,3.75,0.075,,,1M,,1M tokens,USD,5.25,26.25,Gemini 3.8 Flash,yes
+model_garden,Gemini 3.6 Flash,1.5,7.5,0.15,,,1M,,1M tokens,USD,10.5,52.5,Gemini 3.6 Flash,yes
+model_garden,Gemini 3.7 Flash,1.5,7.5,,,,1M,,1M tokens,USD,10.5,52.5,Gemini 3.7 Flash,yes
+model_garden,Gemini 3.8 Flash,1.5,7.5,0.15,,,1M,,1M tokens,USD,10.5,52.5,Gemini 3.8 Flash,yes
 model_garden_partner,Claude Fable 5,10.0,50.0,1.0,12.5,,1M,,1M tokens,USD,70.0,350.0,Claude Fable 5,yes
 model_garden_partner,Claude Fable 5.1,10.0,50.0,0.25,12.5,,1M,,1M tokens,USD,70.0,350.0,Claude Fable 5.1,yes
 model_garden_partner,Claude Fable 5.2,8.0,40.0,0.2,10.0,,1M,,1M tokens,USD,56.0,280.0,Claude Fable 5.2,yes

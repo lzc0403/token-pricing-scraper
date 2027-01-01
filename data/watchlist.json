@@ -1596,15 +1596,15 @@
   {
     "source": "gemini",
     "model_raw": "Gemini 3.6 Flash",
-    "input": 0.75,
-    "output": 3.75,
-    "cache_hit": 0.075,
+    "input": 1.5,
+    "output": 7.5,
+    "cache_hit": 0.15,
     "cache_write": null,
     "context": "1M",
     "condition": null,
     "unit": "1M tokens",
     "currency": "USD",
-    "cache_storage": 0.5,
+    "cache_storage": 1.0,
     "openrouter_id": "google/gemini-3.6-flash",
     "promo_until": "2026-12-31",
     "promo_after": {
@@ -1619,23 +1619,23 @@
       "input",
       "output"
     ],
-    "input_rmb": 5.25,
-    "output_rmb": 26.25,
+    "input_rmb": 10.5,
+    "output_rmb": 52.5,
     "canonical": "Gemini 3.6 Flash",
     "is_lowest_input": "yes"
   },
   {
     "source": "gemini",
     "model_raw": "Gemini 3.8 Flash",
-    "input": 0.75,
-    "output": 3.75,
-    "cache_hit": 0.075,
+    "input": 1.5,
+    "output": 7.5,
+    "cache_hit": 0.15,
     "cache_write": null,
     "context": "1M",
     "condition": null,
     "unit": "1M tokens",
     "currency": "USD",
-    "cache_storage": 0.5,
+    "cache_storage": 1.0,
     "openrouter_id": "google/gemini-3.8-flash",
     "promo_until": "2026-12-31",
     "promo_after": {
@@ -1650,8 +1650,8 @@
       "input",
       "output"
     ],
-    "input_rmb": 5.25,
-    "output_rmb": 26.25,
+    "input_rmb": 10.5,
+    "output_rmb": 52.5,
     "canonical": "Gemini 3.8 Flash",
     "is_lowest_input": "yes"
   },
@@ -2022,9 +2022,9 @@
   {
     "source": "model_garden",
     "model_raw": "Gemini 3.6 Flash",
-    "input": 0.75,
-    "output": 3.75,
-    "cache_hit": 0.075,
+    "input": 1.5,
+    "output": 7.5,
+    "cache_hit": 0.15,
     "cache_write": null,
     "context": "1M",
     "condition": null,
@@ -2034,21 +2034,16 @@
     "openrouter_id": "google/gemini-3.6-flash",
     "official_featured": false,
     "deployment": "Global",
-    "promo_until": "2026-12-31",
-    "promo_after": {
-      "input": 1.5,
-      "output": 7.5
-    },
-    "input_rmb": 5.25,
-    "output_rmb": 26.25,
+    "input_rmb": 10.5,
+    "output_rmb": 52.5,
     "is_lowest_input": "yes"
   },
   {
     "source": "model_garden",
     "model_raw": "Gemini 3.7 Flash",
-    "input": 0.75,
-    "output": 3.75,
-    "cache_hit": 0.075,
+    "input": 1.5,
+    "output": 7.5,
+    "cache_hit": null,
     "cache_write": null,
     "context": "1M",
     "condition": null,
@@ -2058,21 +2053,16 @@
     "openrouter_id": "google/gemini-3.7-flash",
     "official_featured": false,
     "deployment": "Global",
-    "promo_until": "2026-12-31",
-    "promo_after": {
-      "input": 1.5,
-      "output": 7.5
-    },
-    "input_rmb": 5.25,
-    "output_rmb": 26.25,
+    "input_rmb": 10.5,
+    "output_rmb": 52.5,
     "is_lowest_input": "yes"
   },
   {
     "source": "model_garden",
     "model_raw": "Gemini 3.8 Flash",
-    "input": 0.75,
-    "output": 3.75,
-    "cache_hit": 0.075,
+    "input": 1.5,
+    "output": 7.5,
+    "cache_hit": 0.15,
     "cache_write": null,
     "context": "1M",
     "condition": null,
@@ -2082,13 +2072,8 @@
     "openrouter_id": "google/gemini-3.8-flash",
     "official_featured": false,
     "deployment": "Global",
-    "promo_until": "2026-12-31",
-    "promo_after": {
-      "input": 1.5,
-      "output": 7.5
-    },
-    "input_rmb": 5.25,
-    "output_rmb": 26.25,
+    "input_rmb": 10.5,
+    "output_rmb": 52.5,
     "is_lowest_input": "yes"
   },
   {

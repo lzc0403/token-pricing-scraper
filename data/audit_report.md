@@ -1,14 +1,14 @@
 # 数据核对报告（自我检查机制）
 
-> 生成时间：2026-12-31 08:51:54
+> 生成时间：2027-01-01 09:05:30
 
 ## 一、核对统计
 
 - 门禁状态：**✅ 通过**
 - 校验记录总数：**202**
-- 可疑项总数：**26**（high 4 / med 20 / low 2）
+- 可疑项总数：**21**（high 4 / med 15 / low 2）
 - Tier1 结构性校验可疑：**15**
-- Tier2 源页面核对可疑：**11**
+- Tier2 源页面核对可疑：**6**
 
 ## 二、核对维度
 
@@ -48,11 +48,6 @@
 | med | T1 | CACHE_RATIO_ANOMALY | minimax | MiniMax M3.1 Flash | 缓存/输入比率(10%) 偏离同模型基准(20%) 超 15%，疑似缓存价缺失/估算口径不一致 |
 | med | T1 | CACHE_RATIO_ANOMALY | minimax | MiniMax M4 | 缓存/输入比率(6%) 偏离同模型基准(20%) 超 15%，疑似缓存价缺失/估算口径不一致 |
 | med | T1 | CACHE_RATIO_ANOMALY | model_garden_partner | GLM-4.7 | 缓存/输入比率(10%) 偏离同模型基准(18%) 超 15%，疑似缓存价缺失/估算口径不一致 |
-| med | T2 | SRC_UNREACHABLE | kimi | Kimi K2.6 | 源页面抓取失败: https://platform.kimi.com/docs/pricing/chat |
-| med | T2 | SRC_UNREACHABLE | kimi | Kimi K2.7 Code | 源页面抓取失败: https://platform.kimi.com/docs/pricing/chat |
-| med | T2 | SRC_UNREACHABLE | kimi | Kimi K3 | 源页面抓取失败: https://platform.kimi.com/docs/pricing/chat |
-| med | T2 | SRC_UNREACHABLE | kimi | Kimi K3.1 Pro | 源页面抓取失败: https://platform.kimi.com/docs/pricing/chat |
-| med | T2 | SRC_UNREACHABLE | kimi | Kimi K3.2 Flash | 源页面抓取失败: https://platform.kimi.com/docs/pricing/chat |
 | low | T2 | SPA_NEED_RENDER | bigmodel | GLM-5.3-Flash | SPA 源静态 HTML 未含模型名「GLM-5.3-Flas」，需 Playwright 渲染核对 |
 | low | T2 | SPA_NEED_RENDER | bigmodel | GLM-5.4 | SPA 源静态 HTML 未含模型名「GLM-5.4」，需 Playwright 渲染核对 |
 

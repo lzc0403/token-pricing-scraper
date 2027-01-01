@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T08:48:13",
+  "fetched_at": "2027-01-01T09:01:38",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -307,12 +307,12 @@
         "maxCompletionTokens": 65536,
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "100",
           "actual": {
             "type": "flat",
-            "input_price": "0.417",
-            "output_price": "1.25",
-            "cache_price": "0.021"
+            "input_price": "0.834",
+            "output_price": "2.501",
+            "cache_price": "0.042"
           },
           "origin": {
             "type": "flat",
@@ -6109,14 +6109,14 @@
         "avgLatency": "0.36",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "100",
           "actual": {
             "type": "flat",
-            "input_price": "0.75",
-            "output_price": "3.75",
-            "cache_creation_price": "0.042",
-            "cache_creation_1h_price": "0.5",
-            "cache_price": "0.075"
+            "input_price": "1.5",
+            "output_price": "7.5",
+            "cache_creation_price": "0.083",
+            "cache_creation_1h_price": "1",
+            "cache_price": "0.15"
           },
           "origin": {
             "type": "flat",
@@ -6183,14 +6183,14 @@
         "avgLatency": "0.36",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "100",
           "actual": {
             "type": "flat",
-            "input_price": "0.75",
-            "output_price": "3.75",
-            "cache_creation_price": "0.042",
-            "cache_creation_1h_price": "0.5",
-            "cache_price": "0.075"
+            "input_price": "1.5",
+            "output_price": "7.5",
+            "cache_creation_price": "0.083",
+            "cache_creation_1h_price": "1",
+            "cache_price": "0.15"
           },
           "origin": {
             "type": "flat",
@@ -6337,14 +6337,14 @@
         "avgLatency": "0.36",
         "display_console": true,
         "price": {
-          "discount": "50",
+          "discount": "100",
           "actual": {
             "type": "flat",
-            "input_price": "0.75",
-            "output_price": "3.75",
-            "cache_creation_price": "0.042",
-            "cache_creation_1h_price": "0.5",
-            "cache_price": "0.075"
+            "input_price": "1.5",
+            "output_price": "7.5",
+            "cache_creation_price": "0.083",
+            "cache_creation_1h_price": "1",
+            "cache_price": "0.15"
           },
           "origin": {
             "type": "flat",
