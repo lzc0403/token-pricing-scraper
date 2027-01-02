@@ -1,15 +1,15 @@
 # 大模型 Token 定价周报
 
-> 生成时间：2027-01-01 09:05:28
+> 生成时间：2027-01-02 08:45:16
 
 ## ⏰ 官方优惠期到期提醒（需调价）
 
-🔴 **Gemini 3.6 Flash**（Google Gemini）｜优惠截至 2026-12-31（剩 -1 天）
+🔴 **Gemini 3.6 Flash**（Google Gemini）｜优惠截至 2026-12-31（剩 -2 天）
 　　输入：$1.5 → $1.5
 　　输出：$7.5 → $7.5
 　　缓存命中：$0.15 → $0.15
 　　缓存存储（$/1M/小时）：$1 → $1
-🔴 **Gemini 3.8 Flash**（Google Gemini）｜优惠截至 2026-12-31（剩 -1 天）
+🔴 **Gemini 3.8 Flash**（Google Gemini）｜优惠截至 2026-12-31（剩 -2 天）
 　　输入：$1.5 → $1.5
 　　输出：$7.5 → $7.5
 　　缓存命中：$0.15 → $0.15
@@ -224,18 +224,7 @@
 
 ## 二、周环比变动
 
-| 模型 | 源 | 口径 | 字段 | 旧值 | 新值 | 货币 |
-| --- | --- | --- | --- | ---: | ---: | --- |
-| Gemini 3.8 Flash | gemini | 官网 | 输入 | 0.75 | 1.5 | USD |
-| Gemini 3.8 Flash | gemini | 官网 | 输出 | 3.75 | 7.5 | USD |
-| Gemini 3.6 Flash | gemini | 官网 | 输入 | 0.75 | 1.5 | USD |
-| Gemini 3.6 Flash | gemini | 官网 | 输出 | 3.75 | 7.5 | USD |
-| Gemini 3.8 Flash | model_garden | 渠道 | 输入 | 0.75 | 1.5 | USD |
-| Gemini 3.8 Flash | model_garden | 渠道 | 输出 | 3.75 | 7.5 | USD |
-| Gemini 3.7 Flash | model_garden | 渠道 | 输入 | 0.75 | 1.5 | USD |
-| Gemini 3.7 Flash | model_garden | 渠道 | 输出 | 3.75 | 7.5 | USD |
-| Gemini 3.6 Flash | model_garden | 渠道 | 输入 | 0.75 | 1.5 | USD |
-| Gemini 3.6 Flash | model_garden | 渠道 | 输出 | 3.75 | 7.5 | USD |
+本周无变动。
 
 ## 三、抓取状态
 
@@ -243,15 +232,15 @@
 | --- | --- | ---: | --- |
 | zai | 成功 | 16 | 抓取 16 条 |
 | openai | 成功 | 33 | 抓取 33 条 |
-| deepseek_us | 成功 | 2 | 抓取 2 条 |
 | deepseek | 成功 | 2 | 抓取 2 条 |
-| aliyun | 成功 | 2 | 抓取 2 条 |
-| aliyun_bailian | 成功 | 32 | 抓取 32 条 |
+| deepseek_us | 成功 | 2 | 抓取 2 条 |
 | anthropic | 成功 | 16 | 抓取 16 条 |
-| grok | 成功 | 4 | 抓取 4 条 |
 | atlascloud | 成功 | 74 | 抓取 74 条 |
-| gemini | 成功 | 6 | 抓取 6 条 |
 | model_garden | 成功 | 3 | 抓取 3 条 |
+| gemini | 成功 | 6 | 抓取 6 条 |
+| aliyun_bailian | 成功 | 32 | 抓取 32 条 |
+| aliyun | 成功 | 2 | 抓取 2 条 |
+| grok | 成功 | 4 | 抓取 4 条 |
 | model_garden_partner | 成功 | 47 | 抓取 47 条 |
 | azure_openai | 成功 | 30 | 抓取 30 条 |
 | aliyun_intl | 成功 | 0 | 抓取 0 条 |

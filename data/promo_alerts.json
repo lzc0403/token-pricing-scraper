@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 09:05:28",
-  "today": "2027-01-01",
+  "generated_at": "2027-01-02 08:45:16",
+  "today": "2027-01-02",
   "warning_days": 30,
   "alerts": [
     {
@@ -9,7 +9,7 @@
       "source_label": "Google Gemini",
       "url": null,
       "until": "2026-12-31",
-      "days_left": -1,
+      "days_left": -2,
       "urgency": "expired",
       "fields": [
         {
@@ -52,7 +52,7 @@
       "source_label": "Google Gemini",
       "url": null,
       "until": "2026-12-31",
-      "days_left": -1,
+      "days_left": -2,
       "urgency": "expired",
       "fields": [
         {

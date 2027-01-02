@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T09:01:38",
+  "fetched_at": "2027-01-02T08:41:06",
   "url": "https://console.atlascloud.ai/api/v1/models",
   "body": {
     "code": "200",
@@ -23790,7 +23790,7 @@
         ],
         "display_console": true,
         "price": {
-          "discount": "58",
+          "discount": "62",
           "actual": {
             "base_price": "0.005",
             "unit": "call"
@@ -25739,9 +25739,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "58",
+          "discount": "62",
           "actual": {
-            "base_price": "0.091",
+            "base_price": "0.097",
             "unit": "second"
           },
           "origin": {
@@ -25782,9 +25782,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "58",
+          "discount": "62",
           "actual": {
-            "base_price": "0.091",
+            "base_price": "0.097",
             "unit": "second"
           },
           "origin": {
@@ -25824,9 +25824,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "58",
+          "discount": "62",
           "actual": {
-            "base_price": "0.091",
+            "base_price": "0.097",
             "unit": "second"
           },
           "origin": {
@@ -25866,9 +25866,9 @@
         "parentFamilyDisplayName": "Kwaivgi Models on Atlas Cloud | Kling Models",
         "display_console": true,
         "price": {
-          "discount": "58",
+          "discount": "62",
           "actual": {
-            "base_price": "0.091",
+            "base_price": "0.097",
             "unit": "second"
           },
           "origin": {
